@@ -1,0 +1,6 @@
+# 2026-10-19T17:55:52 $ '<HOME>\AppData\Local\dz\1-9\.venv\Scripts\python.exe' '<KOK>\deney_workspace\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\varyantlar\K5_test\h01_test.py' --alt-kume 1 --seed 1 --varyant H01_llm_kalib_u400-test --onbellek-test '<KOK>\deney_workspace\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\onbellek\llm0_test' --test-etiket 1 --out '<KOK>\deney_workspace\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\runs\20261019-175552_H01_llm_kalib_u400-test_s1'
+[k5-h01 k=1] sst2: test ham 0.7650 → kal 0.8655
+[k5-h01 k=1] cr: test ham 0.8459 → kal 0.8712
+[k5-h01 k=1] trec: test ham 0.6820 → kal 0.7500
+[k5-h01 k=1] agnews: test ham 0.5721 → kal 0.8462
+[k5-h01 k=1] val_acc_ort=0.7906 valrep_uyum_min=1.0000 test.jsonl erişim=4 test_acc_ort=0.8332 (ham 0.7163)

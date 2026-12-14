@@ -1,0 +1,51 @@
+{
+  "set": "agnews",
+  "tamam": true,
+  "imza": {
+    "model_rev": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "prompt_sha256": "73a16980f4bf0f9e8d0ab322a862271c731d5378982ce9d75fcf26f329820097",
+    "batch": 8,
+    "dtype": "float32",
+    "test_metin_sha256": "ab9d85fd427c51d3e6d4ad44b2140d140f2aa46a83bb2f2f69c3e44de95f8c41",
+    "idx_sha256": "c2b3766997aa387ede5b87e4221d653a72a65084e5f4ac41a5b97231f342e36e",
+    "n": 4
+  },
+  "sure_sn": 18.982,
+  "puanlama": "toplam log-olasılık (çok jetonlu etiket var)",
+  "etiketler": [
+    "World",
+    "Sports",
+    "Business",
+    "Sci/Tech"
+  ],
+  "verbalizer": [
+    "World",
+    "Sports",
+    "Business",
+    "Sci/Tech"
+  ],
+  "etiket_jeton_ids": [
+    [
+      10134
+    ],
+    [
+      40979
+    ],
+    [
+      22727
+    ],
+    [
+      90692,
+      16731,
+      4737
+    ]
+  ],
+  "ag_alt1000": true,
+  "test_limit": 4,
+  "dosya_sha256": {
+    "logp_agnews_test.npy": "2fe397d0720460daf19a0b15406d7eacc7c9c324bfea5ad2bb9cc06e8897fc37",
+    "idx_agnews_test.npy": "2075efc505f348221bce05bc7fbf312ceeffca0cca175834c46c2f57f27465c2"
+  },
+  "olusturan_run": "20261019-033939_H05_prompt_v2-test_s0",
+  "val_onbellek": "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\\onbellek\\llm0_p2"
+}

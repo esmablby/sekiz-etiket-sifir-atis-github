@@ -1,0 +1,66 @@
+{
+  "set": "sst2",
+  "tamam": true,
+  "imza": {
+    "model_rev": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "prompt_sha256": "73a16980f4bf0f9e8d0ab322a862271c731d5378982ce9d75fcf26f329820097",
+    "batch": 8,
+    "dtype": "float32",
+    "limit_val": 0,
+    "limit_u": 100,
+    "neg_n": 400,
+    "girdi_sha256": {
+      "val": "508527e9f59fa29aa1b35139351037780c09ac4e01b6379dadecc2fbea526a1d",
+      "u2000": "b03ea689f504b7ec65c0f7cd5adc162fb51bce81d6c67b12b3729f8a7b462644",
+      "icerikserbest": "e49f26f59983d44a4778c98f313624d76528187e376c52255b4682558d9f7116"
+    }
+  },
+  "sureler_sn": {
+    "val": 1683.425,
+    "u2000": 344.838,
+    "icerikserbest": 8.633
+  },
+  "puanlama": "toplam log-olasılık (çok jetonlu etiket var)",
+  "etiketler": [
+    "negative",
+    "positive"
+  ],
+  "verbalizer": [
+    "terrible",
+    "great"
+  ],
+  "etiket_jeton_ids": [
+    [
+      465,
+      12280
+    ],
+    [
+      46891
+    ]
+  ],
+  "n": {
+    "val": 500,
+    "u2000": 100,
+    "icerikserbest": 3
+  },
+  "dosya_sha256": {
+    "logp_sst2_val.npy": "ca3d961957a6eb504fb638dde97e451493204111772375eccbf083dd2ad08cf6",
+    "idx_sst2_val.npy": "44e9deb4b77534cc2039f5307edb9c19f72ed3d315538db870cd4d582e01e187",
+    "logp_sst2_u100.npy": "9cbbcf42671c41870eb1df9c3071726f48ab8a19ec2ba58c17665c0ab56484b3",
+    "idx_sst2_u100.npy": "aef84747b1905539e2dde4baf4d7f37a7d03ef2b6950d6898c5e9ab3456b2a1d",
+    "logp_sst2_icerikserbest.npy": "799afe4bb637f7d34a92265cc68172c4253fdd6ba1afcd2e8f5f3f3c5ab22a20",
+    "idx_sst2_icerikserbest.npy": "eed7c944a674e7e9a3f4baf8393c37b9f169123e13a884a08b151a39da2adef5"
+  },
+  "u2000_dosya_sha256": "c270953ce9e8e25fa4fcc116a21f61ce2550a78188531f70a1afdff8610a8cc9",
+  "val_dosya_sha256": "1f5b9ac7424557f045364df7c6eed3104fc9de244a3c48c9c09367c7d8b6bdcb",
+  "val_argmax_ebeveyn_uyum": 0.852,
+  "val_prob_maxfark_ebeveyn": 0.9997214845066849,
+  "ebeveyn_run": "20261018-052349_baseline_llm0_s0",
+  "olusturan_run": "20261018-213451_H05_prompt_v2_s0",
+  "icerik_serbest": [
+    "N/A",
+    "",
+    "[MASK]"
+  ],
+  "neg_kontrol": null
+}

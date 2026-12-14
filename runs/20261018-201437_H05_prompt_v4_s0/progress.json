@@ -1,0 +1,7 @@
+{
+  "adim": 15,
+  "set": "cr",
+  "asama": "set_bitti",
+  "val_acc": 0.625,
+  "val_sans_ustu": 0.125
+}

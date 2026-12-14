@@ -1,0 +1,21 @@
+# 2026-10-18T07:09:22 $ '<HOME>\AppData\Local\dz\1-9\.venv\Scripts\python.exe' '<KOK>\deney_workspace\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\varyantlar\llm_onbellek\llm_skor_onbellek.py' --seed 0 --limit-val 100 --limit-u 100 --out '<KOK>\deney_workspace\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\runs\20261018-070922_alt1_onbellek_s0'
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   5%|▌         | 17/338 [00:00<00:01, 167.42it/s]Loading weights:  10%|█         | 34/338 [00:00<00:01, 159.12it/s]Loading weights:  15%|█▍        | 50/338 [00:00<00:02, 132.50it/s]Loading weights:  19%|█▉        | 64/338 [00:00<00:02, 131.15it/s]Loading weights:  24%|██▍       | 82/338 [00:00<00:01, 139.43it/s]Loading weights:  29%|██▊       | 97/338 [00:00<00:01, 126.75it/s]Loading weights:  33%|███▎      | 110/338 [00:00<00:01, 127.19it/s]Loading weights:  37%|███▋      | 124/338 [00:00<00:01, 127.09it/s]Loading weights:  42%|████▏     | 142/338 [00:01<00:01, 134.25it/s]Loading weights:  46%|████▌     | 156/338 [00:01<00:01, 117.36it/s]Loading weights:  50%|█████     | 169/338 [00:01<00:01, 120.08it/s]Loading weights:  54%|█████▍    | 182/338 [00:01<00:01, 122.04it/s]Loading weights:  58%|█████▊    | 195/338 [00:01<00:01, 123.99it/s]Loading weights:  62%|██████▏   | 208/338 [00:01<00:01, 118.94it/s]Loading weights:  65%|██████▌   | 221/338 [00:01<00:00, 120.29it/s]Loading weights:  69%|██████▉   | 234/338 [00:01<00:00, 114.24it/s]Loading weights:  73%|███████▎  | 248/338 [00:01<00:00, 120.97it/s]Loading weights:  78%|███████▊  | 262/338 [00:02<00:00, 126.11it/s]Loading weights:  81%|████████▏ | 275/338 [00:02<00:00, 112.07it/s]Loading weights:  85%|████████▍ | 287/338 [00:02<00:00, 108.71it/s]Loading weights:  89%|████████▉ | 301/338 [00:02<00:00, 115.13it/s]Loading weights:  93%|█████████▎| 313/338 [00:02<00:00, 113.01it/s]Loading weights:  96%|█████████▌| 325/338 [00:02<00:00, 107.38it/s]Loading weights: 100%|██████████| 338/338 [00:02<00:00, 124.73it/s]
+[alt1] transformers 5.20.1 torch 2.14.1+cpu threads=4 yükleme=3.9s prompt_sha256=f957129e6505 önbellek=<KOK>\deney_workspace\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\runs\20261018-070922_alt1_onbellek_s0\onbellek limit_val=100 limit_u=100
+[alt1] sst2/val: n=100 147.6s (1475.7 ms/örnek)
+[alt1] sst2/u2000: n=100 142.6s (1425.6 ms/örnek)
+[alt1] sst2/icerikserbest: n=3 3.4s (1139.7 ms/örnek)
+[alt1] sst2: val_acc=0.7700 ebeveyn_uyum=1.0000 max|Δp|=1.36e-05 kütle=1.0000 val 1476 ms/örn · U 1426 ms/örn
+[alt1] cr/val: n=100 156.1s (1560.5 ms/örnek)
+[alt1] cr/u2000: n=100 155.4s (1553.9 ms/örnek)
+[alt1] cr/icerikserbest: n=3 3.7s (1245.0 ms/örnek)
+[alt1] cr: val_acc=0.7900 ebeveyn_uyum=1.0000 max|Δp|=2.17e-05 kütle=1.0000 val 1561 ms/örn · U 1554 ms/örn
+[alt1] trec/val: n=100 226.1s (2260.9 ms/örnek)
+[alt1] trec/u2000: n=100 224.7s (2246.8 ms/örnek)
+[alt1] trec/icerikserbest: n=3 6.9s (2312.7 ms/örnek)
+[alt1] trec: val_acc=0.6300 ebeveyn_uyum=1.0000 max|Δp|=1.07e-05 kütle=0.9457 val 2261 ms/örn · U 2247 ms/örn
+[alt1] agnews/val: n=100 209.5s (2094.6 ms/örnek)
+[alt1] agnews/u2000: n=100 196.4s (1963.9 ms/örnek)
+[alt1] agnews/icerikserbest: n=3 3.8s (1265.3 ms/örnek)
+[alt1] agnews/negkontrol_sst2: n=100 158.7s (1586.9 ms/örnek)
+[alt1] agnews: val_acc=0.6000 ebeveyn_uyum=1.0000 max|Δp|=1.44e-05 kütle=0.9943 val 2095 ms/örn · U 1964 ms/örn
+[alt1] val_acc_ort=0.6975 uyum_min=1.0000 → <KOK>\deney_workspace\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\runs\20261018-070922_alt1_onbellek_s0\metrics.json

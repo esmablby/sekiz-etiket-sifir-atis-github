@@ -1,0 +1,21 @@
+{
+  "kuyruk": "k5-test-v5",
+  "toplam": 1,
+  "koşulan": 1,
+  "basarili": 1,
+  "basarisiz": 0,
+  "sure_sn": 8803.9,
+  "bitis": "2026-10-23T03:22:56",
+  "kademeli": true,
+  "durduruldu_asama": null,
+  "kapi_raporlari": [],
+  "sonuclar": [
+    {
+      "sira": 0,
+      "varyant": "H05_prompt_v2-test",
+      "seed": "0",
+      "asama": 3,
+      "rc": 0
+    }
+  ]
+}

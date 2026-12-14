@@ -1,0 +1,7 @@
+{
+  "adim": 2213,
+  "set": "agnews",
+  "asama": "set_bitti",
+  "val_acc": 0.792,
+  "val_sans_ustu": 0.542
+}

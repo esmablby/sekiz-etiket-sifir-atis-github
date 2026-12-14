@@ -1,0 +1,33 @@
+{
+  "run_id": "20261018-124923_H02_hibrit_pl8_s0",
+  "varyant": "H02_hibrit_pl8",
+  "seed": "0",
+  "etiket": "H02 on-ucus: 4 set, 100 val/set, egitim tam",
+  "ebeveyn": "20261018-031643_baseline_setfit_s0",
+  "hipotez": "H02",
+  "kuyruk": "tur1",
+  "asama": 2,
+  "kural": {
+    "nan_kes": true,
+    "min_adim": 0,
+    "alt_sinir": {
+      "val_sans_ustu": 0.0
+    },
+    "sabit_sn": 900
+  },
+  "komut": [
+    "<HOME>\\AppData\\Local\\dz\\1-9\\.venv\\Scripts\\python.exe",
+    "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\\varyantlar\\H02_hibrit_pl\\hibrit_kos.py",
+    "--mod",
+    "hibrit",
+    "--seed",
+    "0",
+    "--limit",
+    "100",
+    "--out",
+    "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\\runs\\20261018-124923_H02_hibrit_pl8_s0"
+  ],
+  "cwd": "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro",
+  "baslangic": "2026-10-18T12:49:23",
+  "makine": "<HOST>"
+}

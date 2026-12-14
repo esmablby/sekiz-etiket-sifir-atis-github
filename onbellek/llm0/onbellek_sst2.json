@@ -1,0 +1,65 @@
+{
+  "set": "sst2",
+  "tamam": true,
+  "imza": {
+    "model_rev": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "prompt_sha256": "f957129e65052d1381c403ae149353f6fc420b64ff3b587c6f1c66d7a25433e5",
+    "batch": 8,
+    "dtype": "float32",
+    "limit_val": 0,
+    "limit_u": 0,
+    "neg_n": 400,
+    "girdi_sha256": {
+      "val": "508527e9f59fa29aa1b35139351037780c09ac4e01b6379dadecc2fbea526a1d",
+      "u2000": "5fceb2042f881fd080cd3f7778d5dd9b70383631583310fd0cb51a87feb14dfa",
+      "icerikserbest": "e49f26f59983d44a4778c98f313624d76528187e376c52255b4682558d9f7116"
+    }
+  },
+  "sureler_sn": {
+    "val": 728.065,
+    "u2000": 2876.357,
+    "icerikserbest": 3.301
+  },
+  "puanlama": "ilk-jeton (tam etiket olasılığına eşit)",
+  "etiketler": [
+    "negative",
+    "positive"
+  ],
+  "verbalizer": [
+    "negative",
+    "positive"
+  ],
+  "etiket_jeton_ids": [
+    [
+      42224
+    ],
+    [
+      30487
+    ]
+  ],
+  "n": {
+    "val": 500,
+    "u2000": 2000,
+    "icerikserbest": 3
+  },
+  "dosya_sha256": {
+    "logp_sst2_val.npy": "b7313c49ad5d17f758c87705a184f01ee6e527389f56e51075d8370f54f6e313",
+    "idx_sst2_val.npy": "44e9deb4b77534cc2039f5307edb9c19f72ed3d315538db870cd4d582e01e187",
+    "logp_sst2_u2000.npy": "b90a62dfc13bcf3726936a81f52f08d2f239f7a010763bb2e53a217d244ce94d",
+    "idx_sst2_u2000.npy": "551322de316625ec7282eef8b421201dc1989fc4f29c1cd976b568b8c9f5d29e",
+    "logp_sst2_icerikserbest.npy": "d092fbd756b2032a523041a24bb2324807c1846ad1e0ca9abec5aa7b38cad1fd",
+    "idx_sst2_icerikserbest.npy": "eed7c944a674e7e9a3f4baf8393c37b9f169123e13a884a08b151a39da2adef5"
+  },
+  "u2000_dosya_sha256": "c270953ce9e8e25fa4fcc116a21f61ce2550a78188531f70a1afdff8610a8cc9",
+  "val_dosya_sha256": "1f5b9ac7424557f045364df7c6eed3104fc9de244a3c48c9c09367c7d8b6bdcb",
+  "val_argmax_ebeveyn_uyum": 1.0,
+  "val_prob_maxfark_ebeveyn": 4.985392844242265e-07,
+  "ebeveyn_run": "20261018-052349_baseline_llm0_s0",
+  "olusturan_run": "20261018-073755_alt1_onbellek_s0",
+  "icerik_serbest": [
+    "N/A",
+    "",
+    "[MASK]"
+  ],
+  "neg_kontrol": null
+}

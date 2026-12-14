@@ -1,0 +1,126 @@
+{
+  "sst2": {
+    "devir_gold_dagilim": {
+      "negative": 12,
+      "positive": 38
+    },
+    "devir_sfpred_dagilim": {
+      "negative": 30,
+      "positive": 20
+    },
+    "devir_llmpred_dagilim": {
+      "negative": 24,
+      "positive": 26
+    },
+    "val_gold_dagilim": {
+      "negative": 239,
+      "positive": 261
+    },
+    "yanlis_secim": {
+      "sf1_l1": 22,
+      "sf1_l0_zararli": 4,
+      "sf0_l1_yararli": 16,
+      "sf0_l0": 8
+    },
+    "esik": 0.699715
+  },
+  "cr": {
+    "devir_gold_dagilim": {
+      "negative": 7,
+      "positive": 23
+    },
+    "devir_sfpred_dagilim": {
+      "negative": 11,
+      "positive": 19
+    },
+    "devir_llmpred_dagilim": {
+      "negative": 20,
+      "positive": 10
+    },
+    "val_gold_dagilim": {
+      "negative": 108,
+      "positive": 193
+    },
+    "yanlis_secim": {
+      "sf1_l1": 11,
+      "sf1_l0_zararli": 11,
+      "sf0_l1_yararli": 4,
+      "sf0_l0": 4
+    },
+    "esik": 0.705331
+  },
+  "trec": {
+    "devir_gold_dagilim": {
+      "description and abstract concepts": 24,
+      "entities": 12,
+      "abbreviation": 0,
+      "human beings": 6,
+      "numeric values": 5,
+      "locations": 3
+    },
+    "devir_sfpred_dagilim": {
+      "description and abstract concepts": 14,
+      "entities": 15,
+      "abbreviation": 2,
+      "human beings": 1,
+      "numeric values": 6,
+      "locations": 12
+    },
+    "devir_llmpred_dagilim": {
+      "description and abstract concepts": 21,
+      "entities": 10,
+      "abbreviation": 4,
+      "human beings": 0,
+      "numeric values": 9,
+      "locations": 6
+    },
+    "val_gold_dagilim": {
+      "description and abstract concepts": 107,
+      "entities": 116,
+      "abbreviation": 8,
+      "human beings": 113,
+      "numeric values": 80,
+      "locations": 76
+    },
+    "yanlis_secim": {
+      "sf1_l1": 19,
+      "sf1_l0_zararli": 6,
+      "sf0_l1_yararli": 8,
+      "sf0_l0": 17
+    },
+    "esik": 0.494764
+  },
+  "agnews": {
+    "devir_gold_dagilim": {
+      "World": 10,
+      "Sports": 4,
+      "Business": 15,
+      "Sci/Tech": 21
+    },
+    "devir_sfpred_dagilim": {
+      "World": 14,
+      "Sports": 6,
+      "Business": 19,
+      "Sci/Tech": 11
+    },
+    "devir_llmpred_dagilim": {
+      "World": 23,
+      "Sports": 5,
+      "Business": 17,
+      "Sci/Tech": 5
+    },
+    "val_gold_dagilim": {
+      "World": 125,
+      "Sports": 125,
+      "Business": 125,
+      "Sci/Tech": 125
+    },
+    "yanlis_secim": {
+      "sf1_l1": 16,
+      "sf1_l0_zararli": 10,
+      "sf0_l1_yararli": 5,
+      "sf0_l0": 19
+    },
+    "esik": 0.553114
+  }
+}

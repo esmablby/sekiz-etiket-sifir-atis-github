@@ -1,0 +1,32 @@
+{
+  "surum": "v4",
+  "not": "H05 v4 (parafraz + metin-önce): system parafrazı; verbalizer ve etiket_aciklama v1; kullanıcı şablonu metni önce verir ve set başına 'soru' kullanır (talimat alanı şablonda kullanılmaz). Koşumdan önce donduruldu.",
+  "system": "You are an expert data annotator. Reply with a single label only.",
+  "setler": {
+    "sst2": {
+      "talimat": "Classify the sentiment of the following movie review sentence.",
+      "soru": "What sentiment does the movie review sentence above express?",
+      "etiket_aciklama": "negative = the sentence expresses a negative opinion; positive = the sentence expresses a positive opinion.",
+      "verbalizer": ["negative", "positive"]
+    },
+    "cr": {
+      "talimat": "Classify the sentiment of the following customer review of a product.",
+      "soru": "What sentiment does the product review above express?",
+      "etiket_aciklama": "negative = the reviewer is dissatisfied or criticizes the product; positive = the reviewer is satisfied or praises the product.",
+      "verbalizer": ["negative", "positive"]
+    },
+    "trec": {
+      "talimat": "Classify the following question by the type of answer it expects.",
+      "soru": "What kind of answer is the question above asking for?",
+      "etiket_aciklama": "description = a description, definition, reason or manner (abstract concepts); entity = an entity such as an object, animal, color, product, event or term; abbreviation = an abbreviation or its expansion; human = a person, group or organization; number = a numeric value such as a date, count, amount, distance or percentage; location = a place such as a city, country or mountain.",
+      "verbalizer": ["description", "entity", "abbreviation", "human", "number", "location"]
+    },
+    "agnews": {
+      "talimat": "Classify the topic of the following news article.",
+      "soru": "Which topic does the news article above belong to?",
+      "etiket_aciklama": "World = world news and politics; Sports = sports; Business = business, economy and finance; Technology = science and technology.",
+      "verbalizer": ["World", "Sports", "Business", "Technology"]
+    }
+  },
+  "kullanici_sablonu": "Text: {metin}\n\n{soru}\nPossible labels: {etiket_listesi}.\n{etiket_aciklama}\nReply with one label."
+}

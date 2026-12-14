@@ -1,0 +1,65 @@
+{
+  "set": "sst2",
+  "tamam": true,
+  "imza": {
+    "model_rev": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "prompt_sha256": "36936b951a311bd4ff87a20801fd96858b97072b3f31165a0087054f1f1f44e2",
+    "batch": 8,
+    "dtype": "float32",
+    "limit_val": 0,
+    "limit_u": 100,
+    "neg_n": 400,
+    "girdi_sha256": {
+      "val": "508527e9f59fa29aa1b35139351037780c09ac4e01b6379dadecc2fbea526a1d",
+      "u2000": "b03ea689f504b7ec65c0f7cd5adc162fb51bce81d6c67b12b3729f8a7b462644",
+      "icerikserbest": "e49f26f59983d44a4778c98f313624d76528187e376c52255b4682558d9f7116"
+    }
+  },
+  "sureler_sn": {
+    "val": 622.087,
+    "u2000": 123.95,
+    "icerikserbest": 2.714
+  },
+  "puanlama": "ilk-jeton (tam etiket olasılığına eşit)",
+  "etiketler": [
+    "negative",
+    "positive"
+  ],
+  "verbalizer": [
+    "negative",
+    "positive"
+  ],
+  "etiket_jeton_ids": [
+    [
+      42224
+    ],
+    [
+      30487
+    ]
+  ],
+  "n": {
+    "val": 500,
+    "u2000": 100,
+    "icerikserbest": 3
+  },
+  "dosya_sha256": {
+    "logp_sst2_val.npy": "71e23b24a88e779513c7ae99d794f261fd06789628cd6890e26f85bb8233956d",
+    "idx_sst2_val.npy": "44e9deb4b77534cc2039f5307edb9c19f72ed3d315538db870cd4d582e01e187",
+    "logp_sst2_u100.npy": "9931ffc2200dbc767ad5452c75288eebbd7fbccebc9e3b5ee521654d9b1ee6a8",
+    "idx_sst2_u100.npy": "aef84747b1905539e2dde4baf4d7f37a7d03ef2b6950d6898c5e9ab3456b2a1d",
+    "logp_sst2_icerikserbest.npy": "123a7c0966d9ebe04104458bf883649a3b3b461771b335b304e4830c8287158d",
+    "idx_sst2_icerikserbest.npy": "eed7c944a674e7e9a3f4baf8393c37b9f169123e13a884a08b151a39da2adef5"
+  },
+  "u2000_dosya_sha256": "c270953ce9e8e25fa4fcc116a21f61ce2550a78188531f70a1afdff8610a8cc9",
+  "val_dosya_sha256": "1f5b9ac7424557f045364df7c6eed3104fc9de244a3c48c9c09367c7d8b6bdcb",
+  "val_argmax_ebeveyn_uyum": 0.924,
+  "val_prob_maxfark_ebeveyn": 0.9979851871296872,
+  "ebeveyn_run": "20261018-052349_baseline_llm0_s0",
+  "olusturan_run": "20261019-005627_H05_prompt_v4_s0",
+  "icerik_serbest": [
+    "N/A",
+    "",
+    "[MASK]"
+  ],
+  "neg_kontrol": null
+}

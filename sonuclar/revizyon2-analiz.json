@@ -1,0 +1,1711 @@
+{
+ "_uretim": {
+  "betik": "varyantlar/K6_makale/revizyon2_analiz.py",
+  "etiket": "plan-disi-betimsel",
+  "beyan": "makale için sonradan eklendi — hakem tur 2, plan dışı betimsel; test kilidi açıldıktan sonra; seçim/ayar yok; ön-kayıtlı hükümler değişmez; model çağrısı yok",
+  "tarih": "2026-10-23 16:35",
+  "sure_sn": 2.2
+ },
+ "A_A1_dagilim": {
+  "tanim": "ham: argmax s; H01: argmax s − ort_{U400_k} s (log-ortalama; = softmax(s)/g, g = softmax(ort s) geometrik önsel); A1: argmax softmax(s)/p̄, p̄ = ort_{U400_k} softmax(s) (aritmetik önsel, ≈BC). Düzeltme genişliği = max_c log(önsel_c) − min_c log(önsel_c) [nat]: tahmini bir sınıftan ötekine çevirebilecek en büyük log-oran kayması. Doyum: max_c softmax ≥ 0.99.",
+  "set": {
+   "sst2": {
+    "sinif": [
+     "negative",
+     "positive"
+    ],
+    "n_test": 1821,
+    "altin_oran": [
+     0.500823723228995,
+     0.49917627677100496
+    ],
+    "ham": {
+     "oran": [
+      0.7347611202635914,
+      0.2652388797364086
+     ],
+     "acc": 0.7649643053267435,
+     "cogunluk": 0.7347611202635914,
+     "cogunluk_sinif": "negative",
+     "tv": 0.23393739703459637
+    },
+    "doyum_test_max_p_ge_099": 0.844041735310269,
+    "doyum_test_max_p_ge_0999": 0.7408017572762219,
+    "k": {
+     "k0": {
+      "H01": {
+       "oran": [
+        0.6326194398682042,
+        0.3673805601317957
+       ],
+       "cogunluk": 0.6326194398682042,
+       "cogunluk_sinif": "negative",
+       "tv": 0.13179571663920922,
+       "acc": 0.8638110928061504
+      },
+      "A1": {
+       "oran": [
+        0.71444261394838,
+        0.28555738605162
+       ],
+       "cogunluk": 0.71444261394838,
+       "cogunluk_sinif": "negative",
+       "tv": 0.21361889071938497,
+       "acc": 0.785282811641955
+      },
+      "onsel_aritmetik": [
+       0.7403447790229367,
+       0.2596552209770634
+      ],
+      "onsel_geometrik": [
+       0.9975284883508285,
+       0.0024715116491714636
+      ],
+      "genislik_aritmetik_nat": 1.0477613174535692,
+      "genislik_geometrik_nat": 6.000450740951271,
+      "degisen_A1_H01": 149,
+      "degisen_A1_ham": 37,
+      "degisen_H01_ham": 186,
+      "H01_cevirdigi_icinde_A1_de_ceviren_pay": 0.1989247311827957,
+      "A1_esit_ham_pay": 0.9796814936847886,
+      "doyum_U400_max_p_ge_099": 0.8225
+     },
+     "k1": {
+      "H01": {
+       "oran": [
+        0.6309719934102141,
+        0.36902800658978585
+       ],
+       "cogunluk": 0.6309719934102141,
+       "cogunluk_sinif": "negative",
+       "tv": 0.1301482701812191,
+       "acc": 0.8654585392641406
+      },
+      "A1": {
+       "oran": [
+        0.71444261394838,
+        0.28555738605162
+       ],
+       "cogunluk": 0.71444261394838,
+       "cogunluk_sinif": "negative",
+       "tv": 0.21361889071938497,
+       "acc": 0.785282811641955
+      },
+      "onsel_aritmetik": [
+       0.7372230608806801,
+       0.2627769391193202
+      ],
+      "onsel_geometrik": [
+       0.9978751946223683,
+       0.002124805377631714
+      ],
+      "genislik_aritmetik_nat": 1.0315849749493036,
+      "genislik_geometrik_nat": 6.15194800181757,
+      "degisen_A1_H01": 152,
+      "degisen_A1_ham": 37,
+      "degisen_H01_ham": 189,
+      "H01_cevirdigi_icinde_A1_de_ceviren_pay": 0.19576719576719576,
+      "A1_esit_ham_pay": 0.9796814936847886,
+      "doyum_U400_max_p_ge_099": 0.8475
+     },
+     "k2": {
+      "H01": {
+       "oran": [
+        0.6326194398682042,
+        0.3673805601317957
+       ],
+       "cogunluk": 0.6326194398682042,
+       "cogunluk_sinif": "negative",
+       "tv": 0.13179571663920922,
+       "acc": 0.8638110928061504
+      },
+      "A1": {
+       "oran": [
+        0.7138934651290499,
+        0.28610653487095
+       ],
+       "cogunluk": 0.7138934651290499,
+       "cogunluk_sinif": "negative",
+       "tv": 0.21306974190005493,
+       "acc": 0.785831960461285
+      },
+      "onsel_aritmetik": [
+       0.7429306441836174,
+       0.2570693558163813
+      ],
+      "onsel_geometrik": [
+       0.997368848071981,
+       0.0026311519280188913
+      ],
+      "genislik_aritmetik_nat": 1.0612567792354084,
+      "genislik_geometrik_nat": 5.937698913747977,
+      "degisen_A1_H01": 148,
+      "degisen_A1_ham": 38,
+      "degisen_H01_ham": 186,
+      "H01_cevirdigi_icinde_A1_de_ceviren_pay": 0.20430107526881722,
+      "A1_esit_ham_pay": 0.9791323448654585,
+      "doyum_U400_max_p_ge_099": 0.83
+     },
+     "k3": {
+      "H01": {
+       "oran": [
+        0.6326194398682042,
+        0.3673805601317957
+       ],
+       "cogunluk": 0.6326194398682042,
+       "cogunluk_sinif": "negative",
+       "tv": 0.13179571663920922,
+       "acc": 0.8638110928061504
+      },
+      "A1": {
+       "oran": [
+        0.71499176276771,
+        0.28500823723228996
+       ],
+       "cogunluk": 0.71499176276771,
+       "cogunluk_sinif": "negative",
+       "tv": 0.214168039538715,
+       "acc": 0.7847336628226249
+      },
+      "onsel_aritmetik": [
+       0.7345196022722817,
+       0.265480397727719
+      ],
+      "onsel_geometrik": [
+       0.9973598992758913,
+       0.0026401007241086435
+      ],
+      "genislik_aritmetik_nat": 1.017675676748769,
+      "genislik_geometrik_nat": 5.934294617544119,
+      "degisen_A1_H01": 150,
+      "degisen_A1_ham": 36,
+      "degisen_H01_ham": 186,
+      "H01_cevirdigi_icinde_A1_de_ceviren_pay": 0.1935483870967742,
+      "A1_esit_ham_pay": 0.9802306425041186,
+      "doyum_U400_max_p_ge_099": 0.82
+     },
+     "k4": {
+      "H01": {
+       "oran": [
+        0.6353651839648545,
+        0.3646348160351455
+       ],
+       "cogunluk": 0.6353651839648545,
+       "cogunluk_sinif": "negative",
+       "tv": 0.13454146073585946,
+       "acc": 0.8610653487095002
+      },
+      "A1": {
+       "oran": [
+        0.71499176276771,
+        0.28500823723228996
+       ],
+       "cogunluk": 0.71499176276771,
+       "cogunluk_sinif": "negative",
+       "tv": 0.214168039538715,
+       "acc": 0.7847336628226249
+      },
+      "onsel_aritmetik": [
+       0.7267178780691297,
+       0.2732821219308697
+      ],
+      "onsel_geometrik": [
+       0.9970210190417367,
+       0.0029789809582633094
+      ],
+      "genislik_aritmetik_nat": 0.9780336637920424,
+      "genislik_geometrik_nat": 5.813190570306986,
+      "degisen_A1_H01": 145,
+      "degisen_A1_ham": 36,
+      "degisen_H01_ham": 181,
+      "H01_cevirdigi_icinde_A1_de_ceviren_pay": 0.19889502762430938,
+      "A1_esit_ham_pay": 0.9802306425041186,
+      "doyum_U400_max_p_ge_099": 0.8475
+     }
+    },
+    "ort5": {
+     "H01": {
+      "oran": [
+       0.6328390993959363,
+       0.3671609006040637
+      ],
+      "cogunluk": 0.6328390993959363,
+      "cogunluk_std": 0.0015820824042710846,
+      "cogunluk_sinif_k": [
+       "negative",
+       "negative",
+       "negative",
+       "negative",
+       "negative"
+      ],
+      "tv": 0.13201537616694123,
+      "acc": 0.8635914332784184
+     },
+     "A1": {
+      "oran": [
+       0.7145524437122459,
+       0.285447556287754
+      ],
+      "cogunluk": 0.7145524437122459,
+      "cogunluk_std": 0.0004594508657518272,
+      "cogunluk_sinif_k": [
+       "negative",
+       "negative",
+       "negative",
+       "negative",
+       "negative"
+      ],
+      "tv": 0.21372872048325098,
+      "acc": 0.785172981878089
+     },
+     "genislik_aritmetik_nat": 1.0272624824358185,
+     "genislik_geometrik_nat": 5.9675165688735845,
+     "degisen_A1_H01": 148.8,
+     "degisen_A1_ham": 36.8,
+     "degisen_H01_ham": 185.6,
+     "H01_cevirdigi_icinde_A1_de_ceviren_pay": 0.19828728338797844,
+     "A1_esit_ham_pay": 0.9797913234486545,
+     "doyum_U400_max_p_ge_099": 0.8334999999999999,
+     "onsel_aritmetik": [
+      0.7363471928857291,
+      0.2636528071142707
+     ],
+     "onsel_geometrik": [
+      0.9974306898725611,
+      0.0025693101274388047
+     ],
+     "degisen_A1_H01_pay": 0.08171334431630972
+    }
+   },
+   "cr": {
+    "sinif": [
+     "negative",
+     "positive"
+    ],
+    "n_test": 753,
+    "altin_oran": [
+     0.3798140770252324,
+     0.6201859229747676
+    ],
+    "ham": {
+     "oran": [
+      0.5126162018592297,
+      0.48738379814077026
+     ],
+     "acc": 0.8459495351925631,
+     "cogunluk": 0.5126162018592297,
+     "cogunluk_sinif": "negative",
+     "tv": 0.13280212483399734
+    },
+    "doyum_test_max_p_ge_099": 0.799468791500664,
+    "doyum_test_max_p_ge_0999": 0.6879150066401063,
+    "k": {
+     "k0": {
+      "H01": {
+       "oran": [
+        0.5033200531208499,
+        0.49667994687915007
+       ],
+       "cogunluk": 0.5033200531208499,
+       "cogunluk_sinif": "negative",
+       "tv": 0.12350597609561753,
+       "acc": 0.852589641434263
+      },
+      "A1": {
+       "oran": [
+        0.5152722443559097,
+        0.4847277556440903
+       ],
+       "cogunluk": 0.5152722443559097,
+       "cogunluk_sinif": "negative",
+       "tv": 0.13545816733067728,
+       "acc": 0.8432934926958832
+      },
+      "onsel_aritmetik": [
+       0.46629655719441965,
+       0.5337034428055805
+      ],
+      "onsel_geometrik": [
+       0.568870981567655,
+       0.4311290184323449
+      ],
+      "genislik_aritmetik_nat": 0.13501851359924233,
+      "genislik_geometrik_nat": 0.2772462704695565,
+      "degisen_A1_H01": 9,
+      "degisen_A1_ham": 2,
+      "degisen_H01_ham": 7,
+      "H01_cevirdigi_icinde_A1_de_ceviren_pay": 0.0,
+      "A1_esit_ham_pay": 0.99734395750332,
+      "doyum_U400_max_p_ge_099": 0.8125
+     },
+     "k1": {
+      "H01": {
+       "oran": [
+        0.4847277556440903,
+        0.5152722443559097
+       ],
+       "cogunluk": 0.5152722443559097,
+       "cogunluk_sinif": "positive",
+       "tv": 0.10491367861885792,
+       "acc": 0.8711819389110226
+      },
+      "A1": {
+       "oran": [
+        0.5059760956175299,
+        0.4940239043824701
+       ],
+       "cogunluk": 0.5059760956175299,
+       "cogunluk_sinif": "negative",
+       "tv": 0.12616201859229748,
+       "acc": 0.849933598937583
+      },
+      "onsel_aritmetik": [
+       0.5285070238895403,
+       0.47149297611045937
+      ],
+      "onsel_geometrik": [
+       0.7783186032481312,
+       0.22168139675186874
+      ],
+      "genislik_aritmetik_nat": 0.11415189039759954,
+      "genislik_geometrik_nat": 1.255894754800674,
+      "degisen_A1_H01": 16,
+      "degisen_A1_ham": 5,
+      "degisen_H01_ham": 21,
+      "H01_cevirdigi_icinde_A1_de_ceviren_pay": 0.23809523809523808,
+      "A1_esit_ham_pay": 0.9933598937583001,
+      "doyum_U400_max_p_ge_099": 0.7975
+     },
+     "k2": {
+      "H01": {
+       "oran": [
+        0.48339973439575035,
+        0.5166002656042497
+       ],
+       "cogunluk": 0.5166002656042497,
+       "cogunluk_sinif": "positive",
+       "tv": 0.10358565737051795,
+       "acc": 0.8698539176626826
+      },
+      "A1": {
+       "oran": [
+        0.5059760956175299,
+        0.4940239043824701
+       ],
+       "cogunluk": 0.5059760956175299,
+       "cogunluk_sinif": "negative",
+       "tv": 0.12616201859229748,
+       "acc": 0.849933598937583
+      },
+      "onsel_aritmetik": [
+       0.5278648758687603,
+       0.47213512413123987
+      ],
+      "onsel_geometrik": [
+       0.7959231935617629,
+       0.20407680643823708
+      ],
+      "genislik_aritmetik_nat": 0.11157510948437277,
+      "genislik_geometrik_nat": 1.3610062655552886,
+      "degisen_A1_H01": 17,
+      "degisen_A1_ham": 5,
+      "degisen_H01_ham": 22,
+      "H01_cevirdigi_icinde_A1_de_ceviren_pay": 0.22727272727272727,
+      "A1_esit_ham_pay": 0.9933598937583001,
+      "doyum_U400_max_p_ge_099": 0.8375
+     },
+     "k3": {
+      "H01": {
+       "oran": [
+        0.48738379814077026,
+        0.5126162018592297
+       ],
+       "cogunluk": 0.5126162018592297,
+       "cogunluk_sinif": "positive",
+       "tv": 0.10756972111553786,
+       "acc": 0.8685258964143426
+      },
+      "A1": {
+       "oran": [
+        0.5126162018592297,
+        0.48738379814077026
+       ],
+       "cogunluk": 0.5126162018592297,
+       "cogunluk_sinif": "negative",
+       "tv": 0.13280212483399734,
+       "acc": 0.8459495351925631
+      },
+      "onsel_aritmetik": [
+       0.5008340152476204,
+       0.4991659847523796
+      ],
+      "onsel_geometrik": [
+       0.7254604912887184,
+       0.2745395087112816
+      ],
+      "genislik_aritmetik_nat": 0.0033360640844894984,
+      "genislik_geometrik_nat": 0.9717114332997745,
+      "degisen_A1_H01": 19,
+      "degisen_A1_ham": 0,
+      "degisen_H01_ham": 19,
+      "H01_cevirdigi_icinde_A1_de_ceviren_pay": 0.0,
+      "A1_esit_ham_pay": 1.0,
+      "doyum_U400_max_p_ge_099": 0.82
+     },
+     "k4": {
+      "H01": {
+       "oran": [
+        0.49269588313413015,
+        0.5073041168658698
+       ],
+       "cogunluk": 0.5073041168658698,
+       "cogunluk_sinif": "positive",
+       "tv": 0.11288180610889775,
+       "acc": 0.8632138114209827
+      },
+      "A1": {
+       "oran": [
+        0.5126162018592297,
+        0.48738379814077026
+       ],
+       "cogunluk": 0.5126162018592297,
+       "cogunluk_sinif": "negative",
+       "tv": 0.13280212483399734,
+       "acc": 0.8459495351925631
+      },
+      "onsel_aritmetik": [
+       0.4975182088235489,
+       0.502481791176451
+      ],
+      "onsel_geometrik": [
+       0.6712378838402472,
+       0.32876211615975276
+      ],
+      "genislik_aritmetik_nat": 0.00992724623269059,
+      "genislik_geometrik_nat": 0.7137891574636572,
+      "degisen_A1_H01": 15,
+      "degisen_A1_ham": 0,
+      "degisen_H01_ham": 15,
+      "H01_cevirdigi_icinde_A1_de_ceviren_pay": 0.0,
+      "A1_esit_ham_pay": 1.0,
+      "doyum_U400_max_p_ge_099": 0.78
+     }
+    },
+    "ort5": {
+     "H01": {
+      "oran": [
+       0.4903054448871182,
+       0.5096945551128818
+      ],
+      "cogunluk": 0.5110225763612217,
+      "cogunluk_std": 0.005587167056563775,
+      "cogunluk_sinif_k": [
+       "negative",
+       "positive",
+       "positive",
+       "positive",
+       "positive"
+      ],
+      "tv": 0.1104913678618858,
+      "acc": 0.8650730411686587
+     },
+     "A1": {
+      "oran": [
+       0.5104913678618858,
+       0.48950863213811424
+      ],
+      "cogunluk": 0.5104913678618858,
+      "cogunluk_std": 0.004262100009530198,
+      "cogunluk_sinif_k": [
+       "negative",
+       "negative",
+       "negative",
+       "negative",
+       "negative"
+      ],
+      "tv": 0.1306772908366534,
+      "acc": 0.847011952191235
+     },
+     "genislik_aritmetik_nat": 0.07480176475967895,
+     "genislik_geometrik_nat": 0.9159295763177902,
+     "degisen_A1_H01": 15.2,
+     "degisen_A1_ham": 2.4,
+     "degisen_H01_ham": 16.8,
+     "H01_cevirdigi_icinde_A1_de_ceviren_pay": 0.09307359307359306,
+     "A1_esit_ham_pay": 0.9968127490039841,
+     "doyum_U400_max_p_ge_099": 0.8094999999999999,
+     "onsel_aritmetik": [
+      0.504204136204778,
+      0.49579586379522206
+     ],
+     "onsel_geometrik": [
+      0.7079622307013029,
+      0.292037769298697
+     ],
+     "degisen_A1_H01_pay": 0.020185922974767595
+    }
+   },
+   "trec": {
+    "sinif": [
+     "DESC",
+     "ENTY",
+     "ABBR",
+     "HUM",
+     "NUM",
+     "LOC"
+    ],
+    "n_test": 500,
+    "altin_oran": [
+     0.276,
+     0.188,
+     0.018,
+     0.13,
+     0.226,
+     0.162
+    ],
+    "ham": {
+     "oran": [
+      0.35,
+      0.2,
+      0.018,
+      0.12,
+      0.084,
+      0.228
+     ],
+     "acc": 0.682,
+     "cogunluk": 0.35,
+     "cogunluk_sinif": "DESC",
+     "tv": 0.152
+    },
+    "doyum_test_max_p_ge_099": 0.26,
+    "doyum_test_max_p_ge_0999": 0.126,
+    "k": {
+     "k0": {
+      "H01": {
+       "oran": [
+        0.266,
+        0.148,
+        0.084,
+        0.108,
+        0.202,
+        0.192
+       ],
+       "cogunluk": 0.266,
+       "cogunluk_sinif": "DESC",
+       "tv": 0.096,
+       "acc": 0.76
+      },
+      "A1": {
+       "oran": [
+        0.316,
+        0.206,
+        0.028,
+        0.128,
+        0.094,
+        0.228
+       ],
+       "cogunluk": 0.316,
+       "cogunluk_sinif": "DESC",
+       "tv": 0.134,
+       "acc": 0.68
+      },
+      "onsel_aritmetik": [
+       0.33866535971346595,
+       0.20470289972444713,
+       0.01740361830545971,
+       0.15876359208459356,
+       0.09984029303724182,
+       0.18062423713479256
+      ],
+      "onsel_geometrik": [
+       0.24914848589029012,
+       0.2950950733543402,
+       0.00027047624600759593,
+       0.4422883760596082,
+       0.00013479689022585564,
+       0.013062791559527857
+      ],
+      "genislik_aritmetik_nat": 2.9683343471572785,
+      "genislik_geometrik_nat": 8.09594825416999,
+      "degisen_A1_H01": 100,
+      "degisen_A1_ham": 24,
+      "degisen_H01_ham": 103,
+      "H01_cevirdigi_icinde_A1_de_ceviren_pay": 0.1650485436893204,
+      "A1_esit_ham_pay": 0.952,
+      "doyum_U400_max_p_ge_099": 0.3
+     },
+     "k1": {
+      "H01": {
+       "oran": [
+        0.264,
+        0.136,
+        0.1,
+        0.106,
+        0.202,
+        0.192
+       ],
+       "cogunluk": 0.264,
+       "cogunluk_sinif": "DESC",
+       "tv": 0.11200000000000002,
+       "acc": 0.75
+      },
+      "A1": {
+       "oran": [
+        0.314,
+        0.21,
+        0.032,
+        0.122,
+        0.094,
+        0.228
+       ],
+       "cogunluk": 0.314,
+       "cogunluk_sinif": "DESC",
+       "tv": 0.13999999999999999,
+       "acc": 0.672
+      },
+      "onsel_aritmetik": [
+       0.32951242276592785,
+       0.17825158890050294,
+       0.005683618624159322,
+       0.2129730330361159,
+       0.10095140830629681,
+       0.1726279283669969
+      ],
+      "onsel_geometrik": [
+       0.18344878472446963,
+       0.23809460133387525,
+       0.0001486465126081051,
+       0.5679435683107953,
+       0.00010102791651151916,
+       0.010263371201740208
+      ],
+      "genislik_aritmetik_nat": 4.060025943500301,
+      "genislik_geometrik_nat": 8.634380461448432,
+      "degisen_A1_H01": 111,
+      "degisen_A1_ham": 25,
+      "degisen_H01_ham": 115,
+      "H01_cevirdigi_icinde_A1_de_ceviren_pay": 0.14782608695652175,
+      "A1_esit_ham_pay": 0.95,
+      "doyum_U400_max_p_ge_099": 0.2525
+     },
+     "k2": {
+      "H01": {
+       "oran": [
+        0.284,
+        0.132,
+        0.08,
+        0.108,
+        0.178,
+        0.218
+       ],
+       "cogunluk": 0.284,
+       "cogunluk_sinif": "DESC",
+       "tv": 0.126,
+       "acc": 0.752
+      },
+      "A1": {
+       "oran": [
+        0.32,
+        0.208,
+        0.028,
+        0.122,
+        0.092,
+        0.23
+       ],
+       "cogunluk": 0.32,
+       "cogunluk_sinif": "DESC",
+       "tv": 0.14200000000000002,
+       "acc": 0.676
+      },
+      "onsel_aritmetik": [
+       0.33128106952170877,
+       0.199279978462432,
+       0.014081299386842008,
+       0.19354913548727956,
+       0.12419275942271353,
+       0.1376157577190239
+      ],
+      "onsel_geometrik": [
+       0.18061664068973887,
+       0.2761366698215958,
+       0.0002610947218609528,
+       0.5375054555080628,
+       0.0001490399436318933,
+       0.005331099315109645
+      ],
+      "genislik_aritmetik_nat": 3.1581195352153864,
+      "genislik_geometrik_nat": 8.190479840629536,
+      "degisen_A1_H01": 97,
+      "degisen_A1_ham": 20,
+      "degisen_H01_ham": 99,
+      "H01_cevirdigi_icinde_A1_de_ceviren_pay": 0.13131313131313133,
+      "A1_esit_ham_pay": 0.96,
+      "doyum_U400_max_p_ge_099": 0.2725
+     },
+     "k3": {
+      "H01": {
+       "oran": [
+        0.26,
+        0.146,
+        0.094,
+        0.106,
+        0.178,
+        0.216
+       ],
+       "cogunluk": 0.26,
+       "cogunluk_sinif": "DESC",
+       "tv": 0.13,
+       "acc": 0.734
+      },
+      "A1": {
+       "oran": [
+        0.314,
+        0.21,
+        0.032,
+        0.122,
+        0.094,
+        0.228
+       ],
+       "cogunluk": 0.314,
+       "cogunluk_sinif": "DESC",
+       "tv": 0.13999999999999999,
+       "acc": 0.672
+      },
+      "onsel_aritmetik": [
+       0.346555886814899,
+       0.18805608903030965,
+       0.006205157465743936,
+       0.2028724265265688,
+       0.11309988649097813,
+       0.1432105536715005
+      ],
+      "onsel_geometrik": [
+       0.21677008767000444,
+       0.24926247605852633,
+       0.00019432129415119422,
+       0.5272601782886592,
+       0.00015945536479255575,
+       0.006353481323866247
+      ],
+      "genislik_aritmetik_nat": 4.022663299563595,
+      "genislik_geometrik_nat": 8.103685364137363,
+      "degisen_A1_H01": 95,
+      "degisen_A1_ham": 25,
+      "degisen_H01_ham": 99,
+      "H01_cevirdigi_icinde_A1_de_ceviren_pay": 0.1717171717171717,
+      "A1_esit_ham_pay": 0.95,
+      "doyum_U400_max_p_ge_099": 0.2475
+     },
+     "k4": {
+      "H01": {
+       "oran": [
+        0.294,
+        0.124,
+        0.082,
+        0.108,
+        0.176,
+        0.216
+       ],
+       "cogunluk": 0.294,
+       "cogunluk_sinif": "DESC",
+       "tv": 0.136,
+       "acc": 0.746
+      },
+      "A1": {
+       "oran": [
+        0.322,
+        0.204,
+        0.03,
+        0.122,
+        0.094,
+        0.228
+       ],
+       "cogunluk": 0.322,
+       "cogunluk_sinif": "DESC",
+       "tv": 0.13999999999999999,
+       "acc": 0.674
+      },
+      "onsel_aritmetik": [
+       0.29946411271310835,
+       0.2139234862693735,
+       0.010686167390559484,
+       0.21158113336442472,
+       0.10786742196579006,
+       0.15647767829674386
+      ],
+      "onsel_geometrik": [
+       0.13339547729726703,
+       0.3113017616277218,
+       0.0002114127055994781,
+       0.5485295288419502,
+       0.00015941340316410972,
+       0.0064024061242974085
+      ],
+      "genislik_aritmetik_nat": 3.333044448493749,
+      "genislik_geometrik_nat": 8.14349554496037,
+      "degisen_A1_H01": 97,
+      "degisen_A1_ham": 21,
+      "degisen_H01_ham": 102,
+      "H01_cevirdigi_icinde_A1_de_ceviren_pay": 0.14705882352941177,
+      "A1_esit_ham_pay": 0.958,
+      "doyum_U400_max_p_ge_099": 0.255
+     }
+    },
+    "ort5": {
+     "H01": {
+      "oran": [
+       0.2736,
+       0.13720000000000002,
+       0.088,
+       0.1072,
+       0.18719999999999998,
+       0.2068
+      ],
+      "cogunluk": 0.2736,
+      "cogunluk_std": 0.014656056768448993,
+      "cogunluk_sinif_k": [
+       "DESC",
+       "DESC",
+       "DESC",
+       "DESC",
+       "DESC"
+      ],
+      "tv": 0.12000000000000002,
+      "acc": 0.7484
+     },
+     "A1": {
+      "oran": [
+       0.31720000000000004,
+       0.2076,
+       0.03,
+       0.1232,
+       0.09359999999999999,
+       0.22840000000000002
+      ],
+      "cogunluk": 0.31720000000000004,
+      "cogunluk_std": 0.0036331804249169933,
+      "cogunluk_sinif_k": [
+       "DESC",
+       "DESC",
+       "DESC",
+       "DESC",
+       "DESC"
+      ],
+      "tv": 0.13920000000000002,
+      "acc": 0.6748000000000001
+     },
+     "genislik_aritmetik_nat": 3.508437514786062,
+     "genislik_geometrik_nat": 8.233597893069136,
+     "degisen_A1_H01": 100.0,
+     "degisen_A1_ham": 23.0,
+     "degisen_H01_ham": 103.6,
+     "H01_cevirdigi_icinde_A1_de_ceviren_pay": 0.1525927514411114,
+     "A1_esit_ham_pay": 0.9540000000000001,
+     "doyum_U400_max_p_ge_099": 0.2655,
+     "onsel_aritmetik": [
+      0.329095770305822,
+      0.19684280847741303,
+      0.01081197223455289,
+      0.19594786409979653,
+      0.10919035384460407,
+      0.15811123103781155
+     ],
+     "onsel_geometrik": [
+      0.192675895254354,
+      0.2739781164392119,
+      0.00021719029604546524,
+      0.5247054214018151,
+      0.0001407467036651867,
+      0.008282629904908273
+     ],
+     "degisen_A1_H01_pay": 0.2
+    }
+   },
+   "agnews": {
+    "sinif": [
+     "World",
+     "Sports",
+     "Business",
+     "Sci/Tech"
+    ],
+    "n_test": 7600,
+    "altin_oran": [
+     0.25,
+     0.25,
+     0.25,
+     0.25
+    ],
+    "ham": {
+     "oran": [
+      0.6192105263157894,
+      0.0968421052631579,
+      0.1531578947368421,
+      0.13078947368421054
+     ],
+     "acc": 0.5721052631578948,
+     "cogunluk": 0.6192105263157894,
+     "cogunluk_sinif": "World",
+     "tv": 0.36921052631578943
+    },
+    "doyum_test_max_p_ge_099": 0.3444736842105263,
+    "doyum_test_max_p_ge_0999": 0.24407894736842106,
+    "k": {
+     "k0": {
+      "H01": {
+       "oran": [
+        0.28,
+        0.27210526315789474,
+        0.2506578947368421,
+        0.19723684210526315
+       ],
+       "cogunluk": 0.28,
+       "cogunluk_sinif": "World",
+       "tv": 0.052763157894736845,
+       "acc": 0.8417105263157895
+      },
+      "A1": {
+       "oran": [
+        0.48078947368421054,
+        0.1636842105263158,
+        0.19092105263157894,
+        0.16460526315789473
+       ],
+       "cogunluk": 0.48078947368421054,
+       "cogunluk_sinif": "World",
+       "tv": 0.23078947368421054,
+       "acc": 0.6943421052631579
+      },
+      "onsel_aritmetik": [
+       0.6170978102947352,
+       0.10122403153479087,
+       0.14395130523356972,
+       0.13772685293690398
+      ],
+      "onsel_geometrik": [
+       0.9809336555709871,
+       0.00014707262176025864,
+       0.008600209037230924,
+       0.01031906277002161
+      ],
+      "genislik_aritmetik_nat": 1.8076913425191419,
+      "genislik_geometrik_nat": 8.80533361650489,
+      "degisen_A1_H01": 1616,
+      "degisen_A1_ham": 1058,
+      "degisen_H01_ham": 2642,
+      "H01_cevirdigi_icinde_A1_de_ceviren_pay": 0.39856169568508704,
+      "A1_esit_ham_pay": 0.8607894736842105,
+      "doyum_U400_max_p_ge_099": 0.345
+     },
+     "k1": {
+      "H01": {
+       "oran": [
+        0.2773684210526316,
+        0.2668421052631579,
+        0.2548684210526316,
+        0.20092105263157894
+       ],
+       "cogunluk": 0.2773684210526316,
+       "cogunluk_sinif": "World",
+       "tv": 0.049078947368421055,
+       "acc": 0.8461842105263158
+      },
+      "A1": {
+       "oran": [
+        0.4856578947368421,
+        0.15644736842105264,
+        0.18723684210526315,
+        0.1706578947368421
+       ],
+       "cogunluk": 0.4856578947368421,
+       "cogunluk_sinif": "World",
+       "tv": 0.23565789473684212,
+       "acc": 0.69
+      },
+      "onsel_aritmetik": [
+       0.6132629071556562,
+       0.11861297533555966,
+       0.14778515264855854,
+       0.12033896486022608
+      ],
+      "onsel_geometrik": [
+       0.9840776329578963,
+       0.00020478377196299623,
+       0.007121886301177358,
+       0.008595696968963389
+      ],
+      "genislik_aritmetik_nat": 1.6429278452944658,
+      "genislik_geometrik_nat": 8.477505416640849,
+      "degisen_A1_H01": 1690,
+      "degisen_A1_ham": 1040,
+      "degisen_H01_ham": 2654,
+      "H01_cevirdigi_icinde_A1_de_ceviren_pay": 0.38244159758854557,
+      "A1_esit_ham_pay": 0.8631578947368421,
+      "doyum_U400_max_p_ge_099": 0.3275
+     },
+     "k2": {
+      "H01": {
+       "oran": [
+        0.27052631578947367,
+        0.2707894736842105,
+        0.25684210526315787,
+        0.2018421052631579
+       ],
+       "cogunluk": 0.2707894736842105,
+       "cogunluk_sinif": "Sports",
+       "tv": 0.04815789473684208,
+       "acc": 0.8468421052631578
+      },
+      "A1": {
+       "oran": [
+        0.4748684210526316,
+        0.16447368421052633,
+        0.18592105263157896,
+        0.17473684210526316
+       ],
+       "cogunluk": 0.4748684210526316,
+       "cogunluk_sinif": "World",
+       "tv": 0.22486842105263155,
+       "acc": 0.6996052631578947
+      },
+      "onsel_aritmetik": [
+       0.6394303582745943,
+       0.09919175922618759,
+       0.14985161665658522,
+       0.111526265842633
+      ],
+      "onsel_geometrik": [
+       0.9871665794425835,
+       0.00012700753317616674,
+       0.005774890848037706,
+       0.006931522176202518
+      ],
+      "genislik_aritmetik_nat": 1.8635227762910724,
+      "genislik_geometrik_nat": 8.958347676625817,
+      "degisen_A1_H01": 1679,
+      "degisen_A1_ham": 1128,
+      "degisen_H01_ham": 2709,
+      "H01_cevirdigi_icinde_A1_de_ceviren_pay": 0.4049464747139166,
+      "A1_esit_ham_pay": 0.8515789473684211,
+      "doyum_U400_max_p_ge_099": 0.3725
+     },
+     "k3": {
+      "H01": {
+       "oran": [
+        0.2731578947368421,
+        0.27289473684210525,
+        0.2513157894736842,
+        0.2026315789473684
+       ],
+       "cogunluk": 0.2731578947368421,
+       "cogunluk_sinif": "World",
+       "tv": 0.047368421052631574,
+       "acc": 0.8448684210526316
+      },
+      "A1": {
+       "oran": [
+        0.47460526315789475,
+        0.1688157894736842,
+        0.1838157894736842,
+        0.17276315789473684
+       ],
+       "cogunluk": 0.47460526315789475,
+       "cogunluk_sinif": "World",
+       "tv": 0.22460526315789475,
+       "acc": 0.7011842105263157
+      },
+      "onsel_aritmetik": [
+       0.6310814986823756,
+       0.08579781773788106,
+       0.16257520189530786,
+       0.12054548168443556
+      ],
+      "onsel_geometrik": [
+       0.9851190896274075,
+       0.00011704885863956625,
+       0.007084870676785196,
+       0.007678990837167764
+      ],
+      "genislik_aritmetik_nat": 1.9954414402962495,
+      "genislik_geometrik_nat": 9.037926373181948,
+      "degisen_A1_H01": 1644,
+      "degisen_A1_ham": 1132,
+      "degisen_H01_ham": 2684,
+      "H01_cevirdigi_icinde_A1_de_ceviren_pay": 0.41020864381520117,
+      "A1_esit_ham_pay": 0.8510526315789474,
+      "doyum_U400_max_p_ge_099": 0.3625
+     },
+     "k4": {
+      "H01": {
+       "oran": [
+        0.2769736842105263,
+        0.2719736842105263,
+        0.25092105263157893,
+        0.2001315789473684
+       ],
+       "cogunluk": 0.2769736842105263,
+       "cogunluk_sinif": "World",
+       "tv": 0.049868421052631576,
+       "acc": 0.8439473684210527
+      },
+      "A1": {
+       "oran": [
+        0.47868421052631577,
+        0.16592105263157894,
+        0.18513157894736842,
+        0.17026315789473684
+       ],
+       "cogunluk": 0.47868421052631577,
+       "cogunluk_sinif": "World",
+       "tv": 0.2286842105263158,
+       "acc": 0.6975
+      },
+      "onsel_aritmetik": [
+       0.6205612722376324,
+       0.09418644311541272,
+       0.1584572610595628,
+       0.1267950235873919
+      ],
+      "onsel_geometrik": [
+       0.983664383122289,
+       0.00013475465156101673,
+       0.007575710559372199,
+       0.008625151666777912
+      ],
+      "genislik_aritmetik_nat": 1.8853480910717964,
+      "genislik_geometrik_nat": 8.895584314666047,
+      "degisen_A1_H01": 1642,
+      "degisen_A1_ham": 1096,
+      "degisen_H01_ham": 2659,
+      "H01_cevirdigi_icinde_A1_de_ceviren_pay": 0.40240691989469723,
+      "A1_esit_ham_pay": 0.8557894736842105,
+      "doyum_U400_max_p_ge_099": 0.38
+     }
+    },
+    "ort5": {
+     "H01": {
+      "oran": [
+       0.27560526315789474,
+       0.27092105263157895,
+       0.25292105263157894,
+       0.20055263157894734
+      ],
+      "cogunluk": 0.2756578947368421,
+      "cogunluk_std": 0.003655906313013118,
+      "cogunluk_sinif_k": [
+       "World",
+       "World",
+       "Sports",
+       "World",
+       "World"
+      ],
+      "tv": 0.049447368421052615,
+      "acc": 0.8447105263157895
+     },
+     "A1": {
+      "oran": [
+       0.4789210526315789,
+       0.16386842105263158,
+       0.18660526315789472,
+       0.17060526315789476
+      ],
+      "cogunluk": 0.4789210526315789,
+      "cogunluk_std": 0.004582084527260321,
+      "cogunluk_sinif_k": [
+       "World",
+       "World",
+       "World",
+       "World",
+       "World"
+      ],
+      "tv": 0.22892105263157894,
+      "acc": 0.6965263157894735
+     },
+     "genislik_aritmetik_nat": 1.8389862990945454,
+     "genislik_geometrik_nat": 8.83493947952391,
+     "degisen_A1_H01": 1654.2,
+     "degisen_A1_ham": 1090.8,
+     "degisen_H01_ham": 2669.6,
+     "H01_cevirdigi_icinde_A1_de_ceviren_pay": 0.39971306633948955,
+     "A1_esit_ham_pay": 0.8564736842105264,
+     "doyum_U400_max_p_ge_099": 0.35750000000000004,
+     "onsel_aritmetik": [
+      0.6242867693289986,
+      0.09980260538996637,
+      0.15252410749871684,
+      0.1233865177823181
+     ],
+     "onsel_geometrik": [
+      0.9841922681442327,
+      0.0001461334874200009,
+      0.007231513484520677,
+      0.008430084883826638
+     ],
+     "degisen_A1_H01_pay": 0.2176578947368421
+    }
+   }
+  }
+ },
+ "B_trec_Dk_kalip": {
+  "kalip_tanimi": {
+   "what_is": "^what (is|are|was|were)\\b",
+   "what_is_kisa": "^what (is|are|was|were) (an? |the )?\\S+( \\S+)? \\?$",
+   "stand_for": "\\bstands? for\\b",
+   "mean": "\\bmean(s|ing)?\\b",
+   "full_form_abbr": "full form|abbreviat|acronym"
+  },
+  "Dk": {
+   "s0": {
+    "ABBR": {
+     "what_is": 4,
+     "what_is_kisa": 2,
+     "stand_for": 2,
+     "mean": 1,
+     "full_form_abbr": 4,
+     "n": 8
+    },
+    "DESC": {
+     "what_is": 5,
+     "what_is_kisa": 2,
+     "stand_for": 1,
+     "mean": 0,
+     "full_form_abbr": 0,
+     "n": 8
+    },
+    "ABBR_metin": [
+     "What do the letters ZIP stand for in the phrase `` ZIP code '' ?",
+     "What is AFS ?",
+     "What does INRI stand for when used on Jesus ' cross ?",
+     "What is the abbreviated expression for the National Bureau of Investigation ?",
+     "What 's the abbreviation for trinitrotoluene ?",
+     "What does the acronym CPR mean ?",
+     "What is the abbreviation of the International Olympic Committee ?",
+     "What is RCD ?"
+    ],
+    "DESC_metin": [
+     "What does hazmat stand for ?",
+     "Define the Pheonix Club ?",
+     "What is the Bernoulli Principle ?",
+     "What is `` the computer for the rest of us '' ?",
+     "What is Butterfield 8 in Butterfield 8 ?",
+     "What is a plant supplement ?",
+     "How do you box train a cat ?",
+     "What are the seven deadly sins ?"
+    ],
+    "tum48": {
+     "what_is": 15,
+     "what_is_kisa": 4,
+     "stand_for": 3,
+     "mean": 1,
+     "full_form_abbr": 4,
+     "n": 48
+    }
+   },
+   "s1": {
+    "ABBR": {
+     "what_is": 2,
+     "what_is_kisa": 1,
+     "stand_for": 6,
+     "mean": 0,
+     "full_form_abbr": 1,
+     "n": 8
+    },
+    "DESC": {
+     "what_is": 3,
+     "what_is_kisa": 2,
+     "stand_for": 0,
+     "mean": 1,
+     "full_form_abbr": 0,
+     "n": 8
+    },
+    "ABBR_metin": [
+     "What does CNN stand for ?",
+     "What does pH stand for ?",
+     "What does RCA stand for ?",
+     "What is p.m. an abbreviation for , as in 5 p.m. ?",
+     "What does the `` c '' stand for in the equation E=mc2 ?",
+     "What does IQ stand for ?",
+     "What is SAP ?",
+     "What does the `` blue ribbon '' stand for ?"
+    ],
+    "DESC_metin": [
+     "What does `` antidisestablishmentarianism '' mean ?",
+     "What kind of greeting is appropriate to send on Yom Kippur ?",
+     "Why are the ears your center of balance ?",
+     "What is Sinn Fein ?",
+     "What is a leper ?",
+     "How do you make a computer chip ?",
+     "What exactly , specifically does sleep do for you ?",
+     "What is an example of an actual case of using the Fourteenth Amendment ?"
+    ],
+    "tum48": {
+     "what_is": 13,
+     "what_is_kisa": 3,
+     "stand_for": 6,
+     "mean": 1,
+     "full_form_abbr": 1,
+     "n": 48
+    }
+   },
+   "s2": {
+    "ABBR": {
+     "what_is": 5,
+     "what_is_kisa": 1,
+     "stand_for": 0,
+     "mean": 1,
+     "full_form_abbr": 5,
+     "n": 8
+    },
+    "DESC": {
+     "what_is": 4,
+     "what_is_kisa": 1,
+     "stand_for": 0,
+     "mean": 1,
+     "full_form_abbr": 0,
+     "n": 8
+    },
+    "ABBR_metin": [
+     "What is the abbreviation of General Motors ?",
+     "What is RAM in the computer ?",
+     "What is p.m. an abbreviation for , as in 5 p.m. ?",
+     "What does LOL mean ?",
+     "What is the correct way to abbreviate cc. at the bottom of a business letter ?",
+     "What 's the abbreviation for trinitrotoluene ?",
+     "What is DEET ?",
+     "CPR is the abbreviation for what ?"
+    ],
+    "DESC_metin": [
+     "What is a bourdon tube ?",
+     "What is the meaning of the name Kathryn ?",
+     "How is Easter Sunday 's date determined ?",
+     "Why are there Braille things on the ATM machines that people drive through ?",
+     "How does James Bond like his martinis ?",
+     "Why was Henry Ford 's first automobile calleda Model T & his second type of automobile , introduced in 1928 , called a Model A ?",
+     "What was a Mae West on a World War II battleship ?",
+     "What is meant by blood SED rate ?"
+    ],
+    "tum48": {
+     "what_is": 14,
+     "what_is_kisa": 2,
+     "stand_for": 0,
+     "mean": 3,
+     "full_form_abbr": 5,
+     "n": 48
+    }
+   },
+   "s3": {
+    "ABBR": {
+     "what_is": 3,
+     "what_is_kisa": 1,
+     "stand_for": 5,
+     "mean": 0,
+     "full_form_abbr": 2,
+     "n": 8
+    },
+    "DESC": {
+     "what_is": 5,
+     "what_is_kisa": 0,
+     "stand_for": 0,
+     "mean": 1,
+     "full_form_abbr": 0,
+     "n": 8
+    },
+    "ABBR_metin": [
+     "What is AFS ?",
+     "What does VCR stand for ?",
+     "What does e.g. stand for ?",
+     "What does HIV stand for ?",
+     "What does IQ stand for ?",
+     "What does INRI stand for when used on Jesus ' cross ?",
+     "What is the acronym for the rating system for air conditioner efficiency ?",
+     "What is the abbreviation of the company name ` General Motors ' ?"
+    ],
+    "DESC_metin": [
+     "What is the difference between optical and digital video ?",
+     "What 's the meaning of the name Tatiana ?",
+     "What is the origin of the word `` sideburns '' ?",
+     "What is Archimedes famous for ?",
+     "What is the difference between jazz and blues ?",
+     "What are the seven deadly sins ?",
+     "How do you get dates with the `` Hooters '' girls ?",
+     "How does ultraviolet light damage the DNA of skin cells ?"
+    ],
+    "tum48": {
+     "what_is": 14,
+     "what_is_kisa": 1,
+     "stand_for": 5,
+     "mean": 1,
+     "full_form_abbr": 2,
+     "n": 48
+    }
+   },
+   "s4": {
+    "ABBR": {
+     "what_is": 6,
+     "what_is_kisa": 2,
+     "stand_for": 1,
+     "mean": 1,
+     "full_form_abbr": 4,
+     "n": 8
+    },
+    "DESC": {
+     "what_is": 5,
+     "what_is_kisa": 2,
+     "stand_for": 0,
+     "mean": 0,
+     "full_form_abbr": 0,
+     "n": 8
+    },
+    "ABBR_metin": [
+     "What is SAP ?",
+     "What is the abbreviation of the International Olympic Committee ?",
+     "What is the abbreviation of the company name ` General Motors ' ?",
+     "What is DTMF ?",
+     "What is the abbreviation of General Motors ?",
+     "What is the abbreviated form of the National Bureau of Investigation ?",
+     "What does NECROSIS mean ?",
+     "What does HIV stand for ?"
+    ],
+    "DESC_metin": [
+     "What are the words to the song sung by `` Banana in Pajamas '' ?",
+     "What are manifest and latent function theories ?",
+     "What is an ecological niche ?",
+     "What is `` bloodhound '' ?",
+     "How did Rocky Marciano die ?",
+     "How did Jayne Mansfield die ?",
+     "What is gymnophobia ?",
+     "What 's the state motto of California ?"
+    ],
+    "tum48": {
+     "what_is": 18,
+     "what_is_kisa": 4,
+     "stand_for": 1,
+     "mean": 2,
+     "full_form_abbr": 4,
+     "n": 48
+    }
+   }
+  },
+  "val_desc": {
+   "what_is": 48,
+   "what_is_kisa": 11,
+   "stand_for": 1,
+   "mean": 7,
+   "full_form_abbr": 1,
+   "n": 107
+  },
+  "test_desc": {
+   "what_is": 122,
+   "what_is_kisa": 114,
+   "stand_for": 0,
+   "mean": 6,
+   "full_form_abbr": 0,
+   "n": 138
+  },
+  "sf_test_desc_abbr": {
+   "s0": {
+    "desc_to_abbr": 13,
+    "desc_to_abbr_what_is": 9,
+    "desc_n_what_is": 122,
+    "desc_n_diger": 16,
+    "desc_recall_what_is": 0.8852459016393442,
+    "desc_recall_diger": 0.6875,
+    "abbr_tahmin_toplam": 24
+   },
+   "s1": {
+    "desc_to_abbr": 11,
+    "desc_to_abbr_what_is": 5,
+    "desc_n_what_is": 122,
+    "desc_n_diger": 16,
+    "desc_recall_what_is": 0.9262295081967213,
+    "desc_recall_diger": 0.5625,
+    "abbr_tahmin_toplam": 19
+   },
+   "s2": {
+    "desc_to_abbr": 113,
+    "desc_to_abbr_what_is": 109,
+    "desc_n_what_is": 122,
+    "desc_n_diger": 16,
+    "desc_recall_what_is": 0.10655737704918032,
+    "desc_recall_diger": 0.6875,
+    "abbr_tahmin_toplam": 131
+   },
+   "s3": {
+    "desc_to_abbr": 92,
+    "desc_to_abbr_what_is": 86,
+    "desc_n_what_is": 122,
+    "desc_n_diger": 16,
+    "desc_recall_what_is": 0.26229508196721313,
+    "desc_recall_diger": 0.5625,
+    "abbr_tahmin_toplam": 116
+   },
+   "s4": {
+    "desc_to_abbr": 88,
+    "desc_to_abbr_what_is": 83,
+    "desc_n_what_is": 122,
+    "desc_n_diger": 16,
+    "desc_recall_what_is": 0.27049180327868855,
+    "desc_recall_diger": 0.5625,
+    "abbr_tahmin_toplam": 107
+   }
+  },
+  "val_abbr": {
+   "what_is": 2,
+   "what_is_kisa": 0,
+   "stand_for": 5,
+   "mean": 1,
+   "full_form_abbr": 2,
+   "n": 8
+  },
+  "test_abbr": {
+   "what_is": 2,
+   "what_is_kisa": 1,
+   "stand_for": 5,
+   "mean": 2,
+   "full_form_abbr": 3,
+   "n": 9
+  },
+  "sf_val_desc_abbr": {
+   "s0": {
+    "desc_to_abbr": 11,
+    "desc_to_abbr_what_is": 3,
+    "desc_recall_what_is": 0.7916666666666666,
+    "desc_recall_diger": 0.5084745762711864
+   },
+   "s1": {
+    "desc_to_abbr": 12,
+    "desc_to_abbr_what_is": 3,
+    "desc_recall_what_is": 0.5416666666666666,
+    "desc_recall_diger": 0.576271186440678
+   },
+   "s2": {
+    "desc_to_abbr": 20,
+    "desc_to_abbr_what_is": 15,
+    "desc_recall_what_is": 0.5625,
+    "desc_recall_diger": 0.6440677966101694
+   },
+   "s3": {
+    "desc_to_abbr": 20,
+    "desc_to_abbr_what_is": 12,
+    "desc_recall_what_is": 0.6458333333333334,
+    "desc_recall_diger": 0.6610169491525424
+   },
+   "s4": {
+    "desc_to_abbr": 20,
+    "desc_to_abbr_what_is": 11,
+    "desc_recall_what_is": 0.5833333333333334,
+    "desc_recall_diger": 0.5932203389830508
+   }
+  }
+ },
+ "C_ablasyon_etkin_n": {
+  "ham_ort": {
+   "anahtar": "val_acc_ham_{}",
+   "degerler": {
+    "sst2": [
+     0.778,
+     0.778,
+     0.778,
+     0.778,
+     0.778
+    ],
+    "cr": [
+     0.8073089700996677,
+     0.8073089700996677,
+     0.8073089700996677,
+     0.8073089700996677,
+     0.8073089700996677
+    ],
+    "trec": [
+     0.638,
+     0.638,
+     0.638,
+     0.638,
+     0.638
+    ],
+    "agnews": [
+     0.572,
+     0.572,
+     0.572,
+     0.572,
+     0.572
+    ]
+   },
+   "ozdes": true,
+   "etkin_n": 1
+  },
+  "abl_icerikserbest": {
+   "anahtar": "abl_icerikserbest_val_acc_{}",
+   "degerler": {
+    "sst2": [
+     0.866,
+     0.866,
+     0.866,
+     0.866,
+     0.866
+    ],
+    "cr": [
+     0.8803986710963455,
+     0.8803986710963455,
+     0.8803986710963455,
+     0.8803986710963455,
+     0.8803986710963455
+    ],
+    "trec": [
+     0.624,
+     0.624,
+     0.624,
+     0.624,
+     0.624
+    ],
+    "agnews": [
+     0.632,
+     0.632,
+     0.632,
+     0.632,
+     0.632
+    ]
+   },
+   "ozdes": true,
+   "etkin_n": 1
+  },
+  "abl_u2000": {
+   "anahtar": "abl_u2000_val_acc_{}",
+   "degerler": {
+    "sst2": [
+     0.86,
+     0.86,
+     0.86,
+     0.86,
+     0.86
+    ],
+    "cr": [
+     0.8272425249169435,
+     0.8272425249169435,
+     0.8272425249169435,
+     0.8272425249169435,
+     0.8272425249169435
+    ],
+    "trec": [
+     0.632,
+     0.632,
+     0.632,
+     0.632,
+     0.632
+    ],
+    "agnews": [
+     0.854,
+     0.854,
+     0.854,
+     0.854,
+     0.854
+    ]
+   },
+   "ozdes": true,
+   "etkin_n": 1
+  }
+ },
+ "_kontroller": {
+  "n": 24,
+  "max_fark": 1.1102230246251565e-16
+ }
+}

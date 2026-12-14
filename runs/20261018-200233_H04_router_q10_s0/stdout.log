@@ -1,0 +1,3 @@
+# 2026-10-18T20:02:33 $ '<HOME>\AppData\Local\dz\1-9\.venv\Scripts\python.exe' '<KOK>\deney_workspace\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\varyantlar\H04_router\router.py' --seed 0 --q 0.10 --setler sst2 --out '<KOK>\deney_workspace\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\runs\20261018-200233_H04_router_q10_s0'
+[H04 k=0 q=0.1 llm=kalibre] sst2: SF 0.8060 → router 0.8300 (Δ +2.40) LLM 0.8600 oracle 0.9020 devir=50/500 t=0.699715 eşit=1/0 yararlı=16 zararlı=4
+[H04 k=0] val_acc_ort SF 0.8060 → 0.8300 (Δ +2.40) oracle 0.9020 | (iii) q0 fark=0.0e+00 q1 fark=0.0e+00 geçti=1 | gold_erişim=0 → <KOK>\deney_workspace\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\runs\20261018-200233_H04_router_q10_s0\metrics.json

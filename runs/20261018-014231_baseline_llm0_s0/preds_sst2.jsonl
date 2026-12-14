@@ -1,0 +1,20 @@
+{"text": "the most repugnant adaptation of a classic text since roland joffé and demi moore 's the scarlet letter .", "gold": 0, "gold_ad": "negative", "pred": 0, "pred_ad": "negative", "skorlar": [0.999988, 1.2e-05]}
+{"text": "lurid and less than lucid work .", "gold": 0, "gold_ad": "negative", "pred": 0, "pred_ad": "negative", "skorlar": [0.999998, 2e-06]}
+{"text": "some body is a shaky , uncertain film that nevertheless touches a few raw nerves .", "gold": 1, "gold_ad": "positive", "pred": 0, "pred_ad": "negative", "skorlar": [0.999999, 1e-06]}
+{"text": "it 's unfortunate that wallace , who wrote gibson 's braveheart as well as the recent pearl harbor , has such an irrepressible passion for sappy situations and dialogue .", "gold": 0, "gold_ad": "negative", "pred": 0, "pred_ad": "negative", "skorlar": [0.999993, 7e-06]}
+{"text": "it has more than a few moments that are insightful enough to be fondly remembered in the endlessly challenging maze of moviegoing .", "gold": 1, "gold_ad": "positive", "pred": 1, "pred_ad": "positive", "skorlar": [0.018698, 0.981302]}
+{"text": "the movie is a negligible work of manipulation , an exploitation piece doing its usual worst to guilt-trip parents .", "gold": 0, "gold_ad": "negative", "pred": 0, "pred_ad": "negative", "skorlar": [0.999997, 3e-06]}
+{"text": "the three leads produce adequate performances , but what 's missing from this material is any depth of feeling .", "gold": 0, "gold_ad": "negative", "pred": 0, "pred_ad": "negative", "skorlar": [0.999997, 3e-06]}
+{"text": "the film is like sitting in a downtown café , overhearing a bunch of typical late-twenty-somethings natter on about nothing , and desperately wishing you could change tables .", "gold": 0, "gold_ad": "negative", "pred": 0, "pred_ad": "negative", "skorlar": [0.999987, 1.3e-05]}
+{"text": "raimi and his team could n't have done any better in bringing the story of spider-man to the big screen .", "gold": 1, "gold_ad": "positive", "pred": 1, "pred_ad": "positive", "skorlar": [0.001424, 0.998576]}
+{"text": "the modern-day characters are nowhere near as vivid as the 19th-century ones .", "gold": 0, "gold_ad": "negative", "pred": 0, "pred_ad": "negative", "skorlar": [0.999997, 3e-06]}
+{"text": "schrader examines crane 's decline with unblinking candor .", "gold": 1, "gold_ad": "positive", "pred": 0, "pred_ad": "negative", "skorlar": [0.999957, 4.3e-05]}
+{"text": "the director seems to take an unseemly pleasure in -lrb- the characters ' -rrb- misery and at the same time to congratulate himself for having the guts to confront it .", "gold": 0, "gold_ad": "negative", "pred": 0, "pred_ad": "negative", "skorlar": [0.999995, 5e-06]}
+{"text": "hart 's war seems to want to be a character study , but apparently ca n't quite decide which character .", "gold": 0, "gold_ad": "negative", "pred": 0, "pred_ad": "negative", "skorlar": [0.999994, 6e-06]}
+{"text": "it 's nice to see piscopo again after all these years , and chaykin and headly are priceless .", "gold": 1, "gold_ad": "positive", "pred": 1, "pred_ad": "positive", "skorlar": [7.5e-05, 0.999925]}
+{"text": "if the plot seems a bit on the skinny side , that 's because panic room is interested in nothing more than sucking you in ... and making you sweat .", "gold": 1, "gold_ad": "positive", "pred": 0, "pred_ad": "negative", "skorlar": [0.998612, 0.001388]}
+{"text": "a flawed but engrossing thriller .", "gold": 1, "gold_ad": "positive", "pred": 0, "pred_ad": "negative", "skorlar": [0.998742, 0.001258]}
+{"text": "i have to admit that i am baffled by jason x.", "gold": 0, "gold_ad": "negative", "pred": 0, "pred_ad": "negative", "skorlar": [0.999998, 2e-06]}
+{"text": "the most consistently funny of the austin powers films .", "gold": 1, "gold_ad": "positive", "pred": 1, "pred_ad": "positive", "skorlar": [0.001505, 0.998495]}
+{"text": "the plot has a number of holes , and at times it 's simply baffling .", "gold": 0, "gold_ad": "negative", "pred": 0, "pred_ad": "negative", "skorlar": [0.999997, 3e-06]}
+{"text": "-- but certainly hard to hate .", "gold": 1, "gold_ad": "positive", "pred": 0, "pred_ad": "negative", "skorlar": [0.979086, 0.020914]}

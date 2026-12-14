@@ -1,0 +1,30 @@
+{
+  "run_id": "20261018-014231_baseline_llm0_s0",
+  "varyant": "baseline_llm0",
+  "seed": "0",
+  "etiket": "Qwen2.5-1.5B sifir-atis duman (4 set x 20 val)",
+  "ebeveyn": null,
+  "hipotez": null,
+  "kuyruk": "k3-baseline",
+  "asama": 1,
+  "kural": null,
+  "komut": [
+    "<HOME>\\AppData\\Local\\dz\\1-9\\.venv\\Scripts\\python.exe",
+    "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\\scripts\\llm_zeroshot.py",
+    "--seed",
+    "0",
+    "--setler",
+    "sst2,cr,trec,agnews",
+    "--split",
+    "val",
+    "--limit",
+    "20",
+    "--dtype",
+    "float32",
+    "--out",
+    "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\\runs\\20261018-014231_baseline_llm0_s0"
+  ],
+  "cwd": "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro",
+  "baslangic": "2026-10-18T01:42:31",
+  "makine": "<HOST>"
+}

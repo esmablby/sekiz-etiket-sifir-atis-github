@@ -1,0 +1,80 @@
+{
+  "set": "agnews",
+  "tamam": true,
+  "imza": {
+    "model_rev": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "prompt_sha256": "f957129e65052d1381c403ae149353f6fc420b64ff3b587c6f1c66d7a25433e5",
+    "batch": 8,
+    "dtype": "float32",
+    "limit_val": 20,
+    "limit_u": 20,
+    "neg_n": 400,
+    "girdi_sha256": {
+      "val": "58247393bf73eb561040b4b70c289e0206b4ae2c94e386a145294a49883adf30",
+      "u2000": "58a1177fce46f27a054776f42738475d82b42a8f5d00a8a99b3c72c210756846",
+      "icerikserbest": "e49f26f59983d44a4778c98f313624d76528187e376c52255b4682558d9f7116",
+      "negkontrol_sst2": "c22e91d347640ef0c28faf098e4eff9b108b52b09f47d40f80725117904f648c"
+    }
+  },
+  "sureler_sn": {
+    "val": 41.647,
+    "u2000": 39.252,
+    "icerikserbest": 3.582,
+    "negkontrol_sst2": 29.45
+  },
+  "puanlama": "ilk-jeton (tam etiket olasılığına eşit)",
+  "etiketler": [
+    "World",
+    "Sports",
+    "Business",
+    "Sci/Tech"
+  ],
+  "verbalizer": [
+    "World",
+    "Sports",
+    "Business",
+    "Technology"
+  ],
+  "etiket_jeton_ids": [
+    [
+      10134
+    ],
+    [
+      40979
+    ],
+    [
+      22727
+    ],
+    [
+      62407
+    ]
+  ],
+  "n": {
+    "val": 20,
+    "u2000": 20,
+    "icerikserbest": 3,
+    "negkontrol_sst2": 20
+  },
+  "dosya_sha256": {
+    "logp_agnews_val.npy": "cd7fc057709c1ec265e848bc2c7017a3dd7972e2a801f28475913bf1d0f68d18",
+    "idx_agnews_val.npy": "65e4c818721902e3aff11347e6068e3bd931533a362054e08f25aa446deab548",
+    "logp_agnews_u2000.npy": "650e6ff46fd6296c176e8ed899b1ebc62813f734f411b1e37cb5c0ae41ecbd08",
+    "idx_agnews_u2000.npy": "0bc33153ea98697155d92d034637ae536b5ec3339200050b24aa59e0780b7762",
+    "logp_agnews_icerikserbest.npy": "7a9e1d5f3dd70113a84d3d08901368572e3c6bfc76d2aab7ca77b3bcc5c665f6",
+    "idx_agnews_icerikserbest.npy": "eed7c944a674e7e9a3f4baf8393c37b9f169123e13a884a08b151a39da2adef5",
+    "logp_agnews_negkontrol_sst2.npy": "915595c9f4d45d61d49a10a909b3fd6fe3f20f5fd8e867aeaf817d413976ce13",
+    "idx_agnews_negkontrol_sst2.npy": "52c71610084f298d1f76a7f07740280606ebcf87ed0c2ba4017a9ee75c52d28f"
+  },
+  "u2000_dosya_sha256": "53c3aefe684fdf098d821926991ae5622229fc68b8b5c822d894b7ee0ed1ed9a",
+  "val_dosya_sha256": "ea9ead6d81b592d9cae71cc0b92498809c977d2a3cbad415a5959bc81f32d69d",
+  "val_argmax_ebeveyn_uyum": 1.0,
+  "val_prob_maxfark_ebeveyn": 1.696260189409937e-05,
+  "ebeveyn_run": "20261018-052349_baseline_llm0_s0",
+  "olusturan_run": "20261018-070244_alt1_onbellek_s0",
+  "icerik_serbest": [
+    "N/A",
+    "",
+    "[MASK]"
+  ],
+  "neg_kontrol": "sst2"
+}

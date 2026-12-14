@@ -1,0 +1,292 @@
+{
+  "sst2": {
+    "set": "sst2",
+    "tamam": true,
+    "imza": {
+      "model_rev": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+      "prompt_sha256": "36936b951a311bd4ff87a20801fd96858b97072b3f31165a0087054f1f1f44e2",
+      "batch": 8,
+      "dtype": "float32",
+      "limit_val": 50,
+      "limit_u": 20,
+      "neg_n": 400,
+      "girdi_sha256": {
+        "val": "97730b151e8a517098428c0b09829d0b22c1501ff78180f07be96416a0ff5dcc",
+        "u2000": "c22e91d347640ef0c28faf098e4eff9b108b52b09f47d40f80725117904f648c",
+        "icerikserbest": "e49f26f59983d44a4778c98f313624d76528187e376c52255b4682558d9f7116"
+      }
+    },
+    "sureler_sn": {
+      "val": 59.484,
+      "u2000": 24.902,
+      "icerikserbest": 2.776
+    },
+    "puanlama": "ilk-jeton (tam etiket olasılığına eşit)",
+    "etiketler": [
+      "negative",
+      "positive"
+    ],
+    "verbalizer": [
+      "negative",
+      "positive"
+    ],
+    "etiket_jeton_ids": [
+      [
+        42224
+      ],
+      [
+        30487
+      ]
+    ],
+    "n": {
+      "val": 50,
+      "u2000": 20,
+      "icerikserbest": 3
+    },
+    "dosya_sha256": {
+      "logp_sst2_val.npy": "d7278e789cb5f1ec82b7f5e3fb9a4c56125ff1841cbc6a85da50833fca0912dd",
+      "idx_sst2_val.npy": "ef214b4b0ca7061304c10ed992e18a36c8b4556e8ea0b585cc4ebba5172633a5",
+      "logp_sst2_u20.npy": "898f56deccc638b0d87facb51bc585427dd7c1222f6a6dcb5e365c5951dd5f8a",
+      "idx_sst2_u20.npy": "52c71610084f298d1f76a7f07740280606ebcf87ed0c2ba4017a9ee75c52d28f",
+      "logp_sst2_icerikserbest.npy": "123a7c0966d9ebe04104458bf883649a3b3b461771b335b304e4830c8287158d",
+      "idx_sst2_icerikserbest.npy": "eed7c944a674e7e9a3f4baf8393c37b9f169123e13a884a08b151a39da2adef5"
+    },
+    "u2000_dosya_sha256": "c270953ce9e8e25fa4fcc116a21f61ce2550a78188531f70a1afdff8610a8cc9",
+    "val_dosya_sha256": "1f5b9ac7424557f045364df7c6eed3104fc9de244a3c48c9c09367c7d8b6bdcb",
+    "val_argmax_ebeveyn_uyum": 0.96,
+    "val_prob_maxfark_ebeveyn": 0.9618073302701264,
+    "ebeveyn_run": "20261018-052349_baseline_llm0_s0",
+    "olusturan_run": "20261018-211817_H05_prompt_v4_s0",
+    "icerik_serbest": [
+      "N/A",
+      "",
+      "[MASK]"
+    ],
+    "neg_kontrol": null
+  },
+  "cr": {
+    "set": "cr",
+    "tamam": true,
+    "imza": {
+      "model_rev": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+      "prompt_sha256": "36936b951a311bd4ff87a20801fd96858b97072b3f31165a0087054f1f1f44e2",
+      "batch": 8,
+      "dtype": "float32",
+      "limit_val": 50,
+      "limit_u": 20,
+      "neg_n": 400,
+      "girdi_sha256": {
+        "val": "5c11b942f1abb7401bc0353a267b1454242d0dec2bfffc1a54973557fed5df39",
+        "u2000": "f1dd74096a86277a89b172ceb90bd28e1152847bc9404cb01dd9066d537f37c7",
+        "icerikserbest": "e49f26f59983d44a4778c98f313624d76528187e376c52255b4682558d9f7116"
+      }
+    },
+    "sureler_sn": {
+      "val": 66.885,
+      "u2000": 29.152,
+      "icerikserbest": 3.074
+    },
+    "puanlama": "ilk-jeton (tam etiket olasılığına eşit)",
+    "etiketler": [
+      "negative",
+      "positive"
+    ],
+    "verbalizer": [
+      "negative",
+      "positive"
+    ],
+    "etiket_jeton_ids": [
+      [
+        42224
+      ],
+      [
+        30487
+      ]
+    ],
+    "n": {
+      "val": 50,
+      "u2000": 20,
+      "icerikserbest": 3
+    },
+    "dosya_sha256": {
+      "logp_cr_val.npy": "45741ec1cca7a84cd3ec1443b3141ecd8693c7dac91ed875dd3eb43baa29c01b",
+      "idx_cr_val.npy": "94621a40abcefe092a959612b4123bf7eb212bb2f7f70a48a5b9fc3d1661222a",
+      "logp_cr_u20.npy": "e5392a8fbd0e5e092ab969a663acfd36dbcce5d0f99c50fbc770baa4be296619",
+      "idx_cr_u20.npy": "52c71610084f298d1f76a7f07740280606ebcf87ed0c2ba4017a9ee75c52d28f",
+      "logp_cr_icerikserbest.npy": "674dcd7825fbb8471e96c5f168f7e604c8bec47be97b7fa0beaac073e2034f13",
+      "idx_cr_icerikserbest.npy": "eed7c944a674e7e9a3f4baf8393c37b9f169123e13a884a08b151a39da2adef5"
+    },
+    "u2000_dosya_sha256": "17ebb343484d18ed318f62d7ea91fb229af344e3e9ff24cf1777bae7516fc317",
+    "val_dosya_sha256": "64671a2587e2296eb32b4f9dfe87f52bd6fc115eb9555e085279ffa10dc95a95",
+    "val_argmax_ebeveyn_uyum": 0.86,
+    "val_prob_maxfark_ebeveyn": 0.9963618372287001,
+    "ebeveyn_run": "20261018-052349_baseline_llm0_s0",
+    "olusturan_run": "20261018-211817_H05_prompt_v4_s0",
+    "icerik_serbest": [
+      "N/A",
+      "",
+      "[MASK]"
+    ],
+    "neg_kontrol": null
+  },
+  "trec": {
+    "set": "trec",
+    "tamam": true,
+    "imza": {
+      "model_rev": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+      "prompt_sha256": "36936b951a311bd4ff87a20801fd96858b97072b3f31165a0087054f1f1f44e2",
+      "batch": 8,
+      "dtype": "float32",
+      "limit_val": 50,
+      "limit_u": 20,
+      "neg_n": 400,
+      "girdi_sha256": {
+        "val": "c84cf375138eacb3ac8c75a010be2bc50af4823e58e48caf2f3ce9aee7fb6546",
+        "u2000": "6e888f4ad2f72084435f2fe45d111e8b2eea04dfcb22eacac680529d09f5075a",
+        "icerikserbest": "e49f26f59983d44a4778c98f313624d76528187e376c52255b4682558d9f7116"
+      }
+    },
+    "sureler_sn": {
+      "val": 97.819,
+      "u2000": 39.446,
+      "icerikserbest": 6.206
+    },
+    "puanlama": "ilk-jeton (tam etiket olasılığına eşit)",
+    "etiketler": [
+      "description and abstract concepts",
+      "entities",
+      "abbreviation",
+      "human beings",
+      "numeric values",
+      "locations"
+    ],
+    "verbalizer": [
+      "description",
+      "entity",
+      "abbreviation",
+      "human",
+      "number",
+      "location"
+    ],
+    "etiket_jeton_ids": [
+      [
+        4684
+      ],
+      [
+        2996
+      ],
+      [
+        76857
+      ],
+      [
+        25312
+      ],
+      [
+        4082
+      ],
+      [
+        2527
+      ]
+    ],
+    "n": {
+      "val": 50,
+      "u2000": 20,
+      "icerikserbest": 3
+    },
+    "dosya_sha256": {
+      "logp_trec_val.npy": "512a0217a58e091f08602198b081870f0f7294905d3c23eada576063c4f8333b",
+      "idx_trec_val.npy": "da499b620770163e0c34948526e04c48e9fde901d19fc3a238c9f1504a99449e",
+      "logp_trec_u20.npy": "a1500330153a79456af7d94e5aa16fbaab00236a2a99c046cf4fc2ca268f7f88",
+      "idx_trec_u20.npy": "52c71610084f298d1f76a7f07740280606ebcf87ed0c2ba4017a9ee75c52d28f",
+      "logp_trec_icerikserbest.npy": "1f1e6211a9433d166f471898b666590eeace4d8196b16f2af08436cc187b4cfb",
+      "idx_trec_icerikserbest.npy": "eed7c944a674e7e9a3f4baf8393c37b9f169123e13a884a08b151a39da2adef5"
+    },
+    "u2000_dosya_sha256": "2816c25529fddc77782ab4b2898fa3b331476da5a8fbbe3c2e4a7383cbc389d2",
+    "val_dosya_sha256": "4b440cb87cf2ab16d87d7e2d3cdaaf8ae6529dccccd32222efb95f74c972a472",
+    "val_argmax_ebeveyn_uyum": 0.7,
+    "val_prob_maxfark_ebeveyn": 0.9948671555396936,
+    "ebeveyn_run": "20261018-052349_baseline_llm0_s0",
+    "olusturan_run": "20261018-211817_H05_prompt_v4_s0",
+    "icerik_serbest": [
+      "N/A",
+      "",
+      "[MASK]"
+    ],
+    "neg_kontrol": null
+  },
+  "agnews": {
+    "set": "agnews",
+    "tamam": true,
+    "imza": {
+      "model_rev": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+      "prompt_sha256": "36936b951a311bd4ff87a20801fd96858b97072b3f31165a0087054f1f1f44e2",
+      "batch": 8,
+      "dtype": "float32",
+      "limit_val": 50,
+      "limit_u": 20,
+      "neg_n": 400,
+      "girdi_sha256": {
+        "val": "f9857fa97223e9219078bb5d9aacbc56b5a91f7f95bd8d6375521694d95a0fb8",
+        "u2000": "e63b669a77e67814e8f44cefe8d6a09698e50f1fe6b45d8c643333185cb0ecce",
+        "icerikserbest": "e49f26f59983d44a4778c98f313624d76528187e376c52255b4682558d9f7116"
+      }
+    },
+    "sureler_sn": {
+      "val": 92.554,
+      "u2000": 37.585,
+      "icerikserbest": 3.208
+    },
+    "puanlama": "ilk-jeton (tam etiket olasılığına eşit)",
+    "etiketler": [
+      "World",
+      "Sports",
+      "Business",
+      "Sci/Tech"
+    ],
+    "verbalizer": [
+      "World",
+      "Sports",
+      "Business",
+      "Technology"
+    ],
+    "etiket_jeton_ids": [
+      [
+        10134
+      ],
+      [
+        40979
+      ],
+      [
+        22727
+      ],
+      [
+        62407
+      ]
+    ],
+    "n": {
+      "val": 50,
+      "u2000": 20,
+      "icerikserbest": 3
+    },
+    "dosya_sha256": {
+      "logp_agnews_val.npy": "9f012c6cc85560a3fbe37a134d49b60e2085c7afbdf7c7f2ef96ed4b64aac93e",
+      "idx_agnews_val.npy": "76acbfd2a9472501a6c69aa01fbbcb6db8e1b3f279ef69e1dbfed8f04a6bda05",
+      "logp_agnews_u20.npy": "989d39f350c93640d944b51bdbff8756859d5fbf3b642008166beb15287cae2a",
+      "idx_agnews_u20.npy": "52c71610084f298d1f76a7f07740280606ebcf87ed0c2ba4017a9ee75c52d28f",
+      "logp_agnews_icerikserbest.npy": "a64d983ac6bc509a2cc0dcedf350564472db59cf689a807be1324a814003f7a3",
+      "idx_agnews_icerikserbest.npy": "eed7c944a674e7e9a3f4baf8393c37b9f169123e13a884a08b151a39da2adef5"
+    },
+    "u2000_dosya_sha256": "53c3aefe684fdf098d821926991ae5622229fc68b8b5c822d894b7ee0ed1ed9a",
+    "val_dosya_sha256": "ea9ead6d81b592d9cae71cc0b92498809c977d2a3cbad415a5959bc81f32d69d",
+    "val_argmax_ebeveyn_uyum": 0.6,
+    "val_prob_maxfark_ebeveyn": 0.9964227241203808,
+    "ebeveyn_run": "20261018-052349_baseline_llm0_s0",
+    "olusturan_run": "20261018-211817_H05_prompt_v4_s0",
+    "icerik_serbest": [
+      "N/A",
+      "",
+      "[MASK]"
+    ],
+    "neg_kontrol": null
+  }
+}

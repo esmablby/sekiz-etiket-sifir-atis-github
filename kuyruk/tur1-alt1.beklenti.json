@@ -1,0 +1,61 @@
+{
+  "_aciklama": "ÖN-KAYIT (2026-10-18, deney-yurutucu, K4b tur 1): kuyruk tur1-alt1 başlatılmadan ÖNCE yazıldı; koşum sonrası değiştirilmez. ALT-1 (alt1_onbellek) = ham LLM0 log-olasılık önbelleği; kart değil altyapı (hipotezler/SIRALAMA.md satır 0, H01.md 'Bütçe' ve 'Uygulama notu'). Ebeveyn: baseline_llm0 aşama-3 run 20261018-052349_baseline_llm0_s0 (val_acc_ort 0.698827). Önbellek, ebeveynin puanlama yolunun kopyasıdır → val argmax'ı ebeveynle aynı olmalı.",
+  "_r5_istisnasi": "LLM puanlaması deterministik (eğitim/örnekleme yok) → tek koşum (seed 0); farkli_seedler_farkli/kollar_farkli uygulanamaz (tek kol, tek seed). Yerine determinizm_ayni_tahmin == 1 ve ebeveyn uyumu.",
+  "_etiket_kutlesi_notu": "H01.md 'Kuyruk beklentisi': 'etiket kütlesi K3 ile ±0.01'. K3 değerleri TAM val ortalamasıdır (sst2 0.99998, cr 0.99997, trec 0.90571, agnews 0.99482). Aşama 1-2 tabakalı ALT KÜMEDE ölçülür; TREC'te örnek-başı kütle dağınık (duman n=20: 0.853) → alt küme örneklem hatası ±0.01'i aşar; bu yüzden aşama 1-2'de yalnız ~1'e doymuş üç sette (sst2/cr/agnews), aşama 3'te (tam val, aynı toplu-iş bileşimi) dört sette uygulanır. Alt kümede kütleden daha güçlü denetim zaten var: argmax uyumu ≥ 0.995.",
+  "_maxdp_notu": "H01.md denetim (c): |Δp| < 1e-5. Yalnız aşama 3'te (tam val = ebeveynle aynı toplu-iş bileşimi) uygulanır. Limitli alt kümede toplu-iş bileşimi farklı → ebeveynin kendi ölçtüğü toplu-bileşim farkı 1.3e-4 (determinizm_max_fark_toplu_bilesim); duman n=20'de 2.2e-5 gözlendi.",
+  "metrik": "val_acc_ort",
+  "yon": "max",
+  "asama": {
+    "1": {
+      "aciklama": "DUMAN — set başına 20 val (tabakalı) + 20 U (5 bölüntü bloğunun her birinden 4) + içerik-serbest 3 + AG negatif kontrol 20; geçici önbellek {RUN_DIR}/onbellek. ≈7 dk.",
+      "kurallar": [
+        {"tur": "sonlu"},
+        {"tur": "aralik", "alt": 0.0, "ust": 1.0, "kaynak": "metrik tanımı gereği [0,1]"},
+        {"tur": "min_kosum", "n": 1},
+        {"tur": "ikincil_aralik", "metrik": "val_argmax_ebeveyn_uyum_min", "alt": 0.995, "ust": 1.0, "kaynak": "H01.md öldürme (iii) / SIRALAMA.md satır 0: önbellek val argmax'ı ebeveynle ≥ %99.5"},
+        {"tur": "ikincil_aralik", "metrik": "determinizm_ayni_tahmin", "alt": 1.0, "ust": 1.0, "kaynak": "H01.md 'Kuyruk beklentisi': determinizm = 1"},
+        {"tur": "ikincil_aralik", "metrik": "val_etiket_kutlesi_sst2", "alt": 0.98998, "ust": 1.0, "kaynak": "H01.md: K3 0.99998 ±0.01"},
+        {"tur": "ikincil_aralik", "metrik": "val_etiket_kutlesi_cr", "alt": 0.98997, "ust": 1.0, "kaynak": "H01.md: K3 0.99997 ±0.01"},
+        {"tur": "ikincil_aralik", "metrik": "val_etiket_kutlesi_agnews", "alt": 0.98482, "ust": 1.0, "kaynak": "H01.md: K3 0.99482 ±0.01"}
+      ]
+    },
+    "2": {
+      "aciklama": "ÖN-UÇUŞ — set başına 100 val (tabakalı) + 100 U (her bloktan 20) + içerik-serbest + AG negatif kontrol 100; geçici önbellek. ≈25 dk (H01.md Bütçe). Ebeveynin aynı 100'lük alt kümelerdeki doğruluğu (preds_<set>.jsonl'dan, koşumdan önce hesaplandı): sst2 0.77, cr 0.79, trec 0.63, agnews 0.60 → ort 0.6975.",
+      "kurallar": [
+        {"tur": "sonlu"},
+        {"tur": "min_kosum", "n": 1},
+        {"tur": "aralik", "alt": 0.6925, "ust": 0.7025, "kaynak": "ebeveyn baseline_llm0'ın AYNI 100'lük tabakalı alt kümelerdeki val_acc_ort'u 0.6975 ± (1 − 0.995) (argmax uyum eşiği, H01.md öldürme (iii))"},
+        {"tur": "ikincil_aralik", "metrik": "val_argmax_ebeveyn_uyum_min", "alt": 0.995, "ust": 1.0, "kaynak": "H01.md öldürme (iii)"},
+        {"tur": "ikincil_aralik", "metrik": "determinizm_ayni_tahmin", "alt": 1.0, "ust": 1.0, "kaynak": "H01.md: determinizm = 1"},
+        {"tur": "ikincil_aralik", "metrik": "val_etiket_kutlesi_sst2", "alt": 0.98998, "ust": 1.0, "kaynak": "H01.md: K3 ±0.01"},
+        {"tur": "ikincil_aralik", "metrik": "val_etiket_kutlesi_cr", "alt": 0.98997, "ust": 1.0, "kaynak": "H01.md: K3 ±0.01"},
+        {"tur": "ikincil_aralik", "metrik": "val_etiket_kutlesi_agnews", "alt": 0.98482, "ust": 1.0, "kaynak": "H01.md: K3 ±0.01"},
+        {"tur": "ikincil_aralik", "metrik": "n_u_sst2", "alt": 100, "ust": 100, "kaynak": "mekanik: --limit-u 100 → 5 blok × 20"},
+        {"tur": "ikincil_aralik", "metrik": "n_u_agnews", "alt": 100, "ust": 100, "kaynak": "mekanik"}
+      ]
+    },
+    "3": {
+      "aciklama": "TAM — val 1801 + unlabeled_2000 × 4 + içerik-serbest + AG negatif kontrol (SST-2 U bloğu 0, 400) → kalıcı WS/onbellek/llm0 (--devam). ≈4.9 sa (val 3084 s K3 ölçümü + U 2000 × duman ms: 1308/1506/2137/1972 ≈ 13850 s + 400 × 1479 ms ≈ 590 s).",
+      "kurallar": [
+        {"tur": "sonlu"},
+        {"tur": "min_kosum", "n": 1},
+        {"tur": "aralik", "alt": 0.6938, "ust": 0.7038, "kaynak": "ebeveyn baseline_llm0 val_acc_ort 0.698827 ± (1 − 0.995); aynı toplu-iş bileşiminde tam eşitlik beklenir"},
+        {"tur": "ikincil_aralik", "metrik": "val_argmax_ebeveyn_uyum_min", "alt": 0.995, "ust": 1.0, "kaynak": "H01.md öldürme (iii)"},
+        {"tur": "ikincil_aralik", "metrik": "val_prob_maxfark_ebeveyn_sst2", "alt": 0.0, "ust": 1e-5, "kaynak": "H01.md denetim (c) |Δp| < 1e-5 (ebeveyn skorları 6 haneye yuvarlı → ≤ 5e-7 yuvarlama payı)"},
+        {"tur": "ikincil_aralik", "metrik": "val_prob_maxfark_ebeveyn_cr", "alt": 0.0, "ust": 1e-5, "kaynak": "H01.md denetim (c)"},
+        {"tur": "ikincil_aralik", "metrik": "val_prob_maxfark_ebeveyn_trec", "alt": 0.0, "ust": 1e-5, "kaynak": "H01.md denetim (c)"},
+        {"tur": "ikincil_aralik", "metrik": "val_prob_maxfark_ebeveyn_agnews", "alt": 0.0, "ust": 1e-5, "kaynak": "H01.md denetim (c)"},
+        {"tur": "ikincil_aralik", "metrik": "determinizm_ayni_tahmin", "alt": 1.0, "ust": 1.0, "kaynak": "H01.md: determinizm = 1"},
+        {"tur": "ikincil_aralik", "metrik": "val_etiket_kutlesi_sst2", "alt": 0.98998, "ust": 1.0, "kaynak": "H01.md: K3 0.99998 ±0.01"},
+        {"tur": "ikincil_aralik", "metrik": "val_etiket_kutlesi_cr", "alt": 0.98997, "ust": 1.0, "kaynak": "H01.md: K3 0.99997 ±0.01"},
+        {"tur": "ikincil_aralik", "metrik": "val_etiket_kutlesi_trec", "alt": 0.89571, "ust": 0.91571, "kaynak": "H01.md: K3 0.90571 ±0.01"},
+        {"tur": "ikincil_aralik", "metrik": "val_etiket_kutlesi_agnews", "alt": 0.98482, "ust": 1.0, "kaynak": "H01.md: K3 0.99482 ±0.01"},
+        {"tur": "ikincil_aralik", "metrik": "n_u_sst2", "alt": 2000, "ust": 2000, "kaynak": "mekanik: unlabeled_2000 tamamı"},
+        {"tur": "ikincil_aralik", "metrik": "n_u_cr", "alt": 2000, "ust": 2000, "kaynak": "mekanik"},
+        {"tur": "ikincil_aralik", "metrik": "n_u_trec", "alt": 2000, "ust": 2000, "kaynak": "mekanik"},
+        {"tur": "ikincil_aralik", "metrik": "n_u_agnews", "alt": 2000, "ust": 2000, "kaynak": "mekanik"},
+        {"tur": "ikincil_aralik", "metrik": "n_val_cr", "alt": 301, "ust": 301, "kaynak": "mekanik: tam val (data_manifest)"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "_aciklama": "ÖN-KAYIT (2026-10-18, deney-yurutucu, K4b tur 2): kuyruk tur2 (H05 prompt/verbalizer duyarlılığı, RAPOR kartı) başlatılmadan ÖNCE, kart hipotezler/H05.md mtime'ından SONRA yazıldı; koşum sonrası değiştirilmez. Kollar: H05_prompt_v1_tekrar (yalnız duman; G1), H05_prompt_v2..v5 (seed 0, deterministik; n=1/şablon, leaderboard'da 'YETERSİZ SEED' beklenir — rapor satırı). Ebeveyn baseline_llm0 (20261018-052349, val_acc_ort 0.698827) yeniden koşturulmaz. Kaynaklar: H05.md 'Ön-kayıtlı beklentiler' (E1–E5), 'Literatürde görülmemiş kadar iyi eşiği', 'Geçersizlik kuralları' (G1–G3), 'Bütçe'.",
+  "_prompt_sha256": {
+    "v1": "f957129e65052d1381c403ae149353f6fc420b64ff3b587c6f1c66d7a25433e5",
+    "v2": "73a16980f4bf0f9e8d0ab322a862271c731d5378982ce9d75fcf26f329820097",
+    "v3": "d90732ff38251815e295917892817c5fba6455aff9bc1e7c0f1bfb1ea4cc1631",
+    "v4": "36936b951a311bd4ff87a20801fd96858b97072b3f31165a0087054f1f1f44e2",
+    "v5": "62c22fa9fa8d6471a725b97cf3bfe603c816bbb7fd6b64ad341a9e54101ccef6"
+  },
+  "_rapor_karti_notu": "H05 bir Δ üretmez ve şablon SEÇİLMEZ. E1–E5 ve sonuç sınıfı (SAĞLAM / SET-DUYARLI / DUYARLI) kapı değildir; aşama 3 sonrası varyantlar/H05_prompt/duyarlilik_rapor.py ile hesaplanır. Kapıda yalnız geçersizlik kuralları (G1–G3), sağlık eşikleri (tek-etiket yığılması, şans düzeyi, etiket kütlesi) ve İNCELE (1)/KIRMIZI üst sınırları. Kart 'sonradan dışlama yasak' dediği için bir sağlık İHLALİ şablonu atmaz: kuyruk durur, şef teşhis eder (beklenti-ihlali.md); arıza yoksa şablon aynı ayarla -v2 kuyruğunda dağılıma girer.",
+  "_g2_notu": "G2 (etiket kütlesi < 0.50) foreground dumanda v3 için tetiklendi ve koşumdan ÖNCE teşhis edildi (sonuclar/h05-duman.md: arıza değil; Qwen varsayılan sistem mesajı + kapanış talimatı yok → ilk jeton 'The'). Kart G2 hükmü gereği v3 raporda kalır; v3 satırları --g2-teshis notuyla koşar → g2_acik = 0. Diğer şablonlarda g2_acik = 1 → İHLAL.",
+  "_g1_notu": "G1 eşiği kartta: 20 val (duman) önbellekle argmax uyumu 1.0 ve maks |Δlogp| ≤ 1e-4. Bilinen risk (eşik GEVŞETİLMEDİ): tur1-alt1 tam koşumunda toplu-iş bileşimi farkı 1.34e-4'e kadar |Δlogp| üretti (determinizm_max_fark_toplu_bilesim); foreground dumanda 8 örnekte 3.1e-5 ölçüldü. G1 İHLALİ argmax uyumu 1.0 iken yalnız |Δlogp| ≈ 1e-4 düzeyinde ise teşhis hipotezi 'sola dolgu/toplu-iş bileşimi', değilse 'puanlama yolu ebeveyni üretmiyor'.",
+  "_sure_tahmini": "Ölçülen ms/örnek (foreground duman + ALT-1): v1-benzeri 1340–2210; v2 çok-jetonlu yedek yol ≈ 2.8× (AG 5315). Aşama 1 ≈ 0.5 sa, aşama 2 ≈ 0.8 sa, aşama 3 ≈ 5.7 sa (v2 ≈ 3.1, v3 ≈ 0.75, v4 ≈ 1.05, v5 ≈ 0.8). Toplam ≈ 7.0 CPU-sa (kart 4.7; fark v2'nin çok-jetonlu etiketlerinden).",
+  "metrik": "val_acc_ort",
+  "yon": "max",
+  "asama": {
+    "1": {
+      "aciklama": "DUMAN — H05_prompt_v1_tekrar (v1 yolu, 20 tabakalı val/set; G1) + H05_prompt_v2..v5 (20 tabakalı val/set, U0[:10]); hepsi seed 0. Kart: 'duman (her şablon, set başına 20 val tabakalı; ayrıca v1 yolu için 20 val tekrar-üretim denetimi)'.",
+      "kurallar": [
+        {"tur": "sonlu"},
+        {"tur": "aralik", "alt": 0.0, "ust": 1.0, "kaynak": "metrik tanımı gereği [0,1]"},
+        {"tur": "min_kosum", "n": 5},
+        {"tur": "ikincil_aralik", "metrik": "g1_argmax_uyum_min", "alt": 1.0, "ust": 1.0, "kaynak": "H05.md G1: v1 yolunun 20 val örneğinde önbellekle argmax uyumu < 1.0 → DUR"},
+        {"tur": "ikincil_aralik", "metrik": "g1_max_dlogp", "alt": 0.0, "ust": 0.0001, "kaynak": "H05.md G1: maks |Δlogp| > 1e-4 → DUR"},
+        {"tur": "ikincil_aralik", "metrik": "determinizm_max_fark", "alt": 0.0, "ust": 0.0001, "kaynak": "H05.md G3: aynı şablonla iki kez puanlanan 20 örnekte fark > 1e-4 → DUR"},
+        {"tur": "ikincil_aralik", "metrik": "determinizm_ayni_tahmin", "alt": 1.0, "ust": 1.0, "kaynak": "H05.md G3"},
+        {"tur": "ikincil_aralik", "metrik": "g2_acik", "alt": 0, "ust": 0, "kaynak": "H05.md G2: etiket kütlesi < 0.50 → teşhis (v3 önceden teşhisli, sonuclar/h05-duman.md)"},
+        {"tur": "ikincil_aralik", "metrik": "prompt_sha_dogrulandi", "alt": 1, "ust": 1, "kaynak": "H05.md: şablonlar sha256 ile dondurulur (bu dosyadaki _prompt_sha256)"},
+        {"tur": "ikincil_aralik", "metrik": "val_cogunluk_orani_sst2", "alt": 0.0, "ust": 0.95, "kaynak": "tek-etiket yığılması: k3-baseline aşama 2 ihlali (çoğunluk 0.98 = arıza); v1 tam val en yüksek çoğunluk 0.612 (AG, hata-analizi §8)"},
+        {"tur": "ikincil_aralik", "metrik": "val_cogunluk_orani_cr", "alt": 0.0, "ust": 0.95, "kaynak": "aynı"},
+        {"tur": "ikincil_aralik", "metrik": "val_cogunluk_orani_trec", "alt": 0.0, "ust": 0.95, "kaynak": "aynı"},
+        {"tur": "ikincil_aralik", "metrik": "val_cogunluk_orani_agnews", "alt": 0.0, "ust": 0.95, "kaynak": "aynı"}
+      ]
+    },
+    "2": {
+      "aciklama": "ÖN-UÇUŞ — H05_prompt_v2..v5 (bütün kollar), set başına 50 tabakalı val, U0[:20]; seed 0 (deterministik: seed varyansı yok, varyans kaynağı şablon). Kart: 'ön-uçuş (her şablon, set başına 50 val)'.",
+      "kurallar": [
+        {"tur": "sonlu"},
+        {"tur": "min_kosum", "n": 4},
+        {"tur": "kollar_farkli"},
+        {"tur": "aralik", "alt": 0.354, "ust": 0.894, "kaynak": "alt: setlerin şans düzeyi ortalaması (0.5, 0.5, 1/6, 0.25 → 0.354; şans altı = puanlama/etiket kayması arızası); üst: H05.md İNCELE (1) val_acc_ort > 0.894 (SF + 5 puan)"},
+        {"tur": "ikincil_aralik", "metrik": "kal_val_acc_ort", "alt": 0.354, "ust": 0.894, "kaynak": "aynı (kalibre için İNCELE (1))"},
+        {"tur": "ikincil_aralik", "metrik": "val_acc_sst2", "alt": 0.5, "ust": 0.950, "kaynak": "alt: şans 0.5; üst: H05.md KIRMIZI tam-FT SST-2 0.950"},
+        {"tur": "ikincil_aralik", "metrik": "val_acc_cr", "alt": 0.5, "ust": 0.924, "kaynak": "şans / KIRMIZI CR 0.924"},
+        {"tur": "ikincil_aralik", "metrik": "val_acc_trec", "alt": 0.1667, "ust": 0.974, "kaynak": "şans / KIRMIZI TREC 0.974"},
+        {"tur": "ikincil_aralik", "metrik": "val_acc_agnews", "alt": 0.25, "ust": 0.938, "kaynak": "şans / KIRMIZI AG 0.938"},
+        {"tur": "ikincil_aralik", "metrik": "kal_val_acc_sst2", "alt": 0.5, "ust": 0.950, "kaynak": "şans / KIRMIZI"},
+        {"tur": "ikincil_aralik", "metrik": "kal_val_acc_cr", "alt": 0.5, "ust": 0.924, "kaynak": "şans / KIRMIZI"},
+        {"tur": "ikincil_aralik", "metrik": "kal_val_acc_trec", "alt": 0.1667, "ust": 0.974, "kaynak": "şans / KIRMIZI"},
+        {"tur": "ikincil_aralik", "metrik": "kal_val_acc_agnews", "alt": 0.25, "ust": 0.938, "kaynak": "şans / KIRMIZI"},
+        {"tur": "ikincil_aralik", "metrik": "val_cogunluk_orani_sst2", "alt": 0.0, "ust": 0.95, "kaynak": "tek-etiket yığılması (aşama 1 ile aynı)"},
+        {"tur": "ikincil_aralik", "metrik": "val_cogunluk_orani_cr", "alt": 0.0, "ust": 0.95, "kaynak": "aynı"},
+        {"tur": "ikincil_aralik", "metrik": "val_cogunluk_orani_trec", "alt": 0.0, "ust": 0.95, "kaynak": "aynı"},
+        {"tur": "ikincil_aralik", "metrik": "val_cogunluk_orani_agnews", "alt": 0.0, "ust": 0.95, "kaynak": "aynı"},
+        {"tur": "ikincil_aralik", "metrik": "g2_acik", "alt": 0, "ust": 0, "kaynak": "H05.md G2"},
+        {"tur": "ikincil_aralik", "metrik": "determinizm_max_fark", "alt": 0.0, "ust": 0.0001, "kaynak": "H05.md G3"},
+        {"tur": "ikincil_aralik", "metrik": "prompt_sha_dogrulandi", "alt": 1, "ust": 1, "kaynak": "H05.md sha256"},
+        {"tur": "ikincil_aralik", "metrik": "kal_onsel_n_agnews", "alt": 20, "ust": 20, "kaynak": "ön-uçuş U0[:20]"}
+      ]
+    },
+    "3": {
+      "aciklama": "TAM — H05_prompt_v2..v5, tam val (500/301/500/500) + U0[:100] (kalibrasyon önseli; RandomState(1234).permutation(2000) blok 0'ın ilk 100'ü) + içerik-serbest (A1). Önbellek WS/onbellek/llm0_p{2..5}. v1'in U0[:100]'ü ALT-1 önbelleğinde mevcut (yeniden puanlanmaz). Sonra: varyantlar/H05_prompt/duyarlilik_rapor.py.",
+      "kurallar": [
+        {"tur": "sonlu"},
+        {"tur": "min_kosum", "n": 4},
+        {"tur": "kollar_farkli"},
+        {"tur": "aralik", "alt": 0.354, "ust": 0.894, "kaynak": "şans ortalaması / H05.md İNCELE (1)"},
+        {"tur": "ikincil_aralik", "metrik": "kal_val_acc_ort", "alt": 0.354, "ust": 0.894, "kaynak": "H05.md İNCELE (1)"},
+        {"tur": "ikincil_aralik", "metrik": "val_acc_sst2", "alt": 0.5, "ust": 0.950, "kaynak": "şans / KIRMIZI"},
+        {"tur": "ikincil_aralik", "metrik": "val_acc_cr", "alt": 0.5, "ust": 0.924, "kaynak": "şans / KIRMIZI"},
+        {"tur": "ikincil_aralik", "metrik": "val_acc_trec", "alt": 0.1667, "ust": 0.974, "kaynak": "şans / KIRMIZI"},
+        {"tur": "ikincil_aralik", "metrik": "val_acc_agnews", "alt": 0.25, "ust": 0.938, "kaynak": "şans / KIRMIZI"},
+        {"tur": "ikincil_aralik", "metrik": "kal_val_acc_sst2", "alt": 0.5, "ust": 0.950, "kaynak": "şans / KIRMIZI"},
+        {"tur": "ikincil_aralik", "metrik": "kal_val_acc_cr", "alt": 0.5, "ust": 0.924, "kaynak": "şans / KIRMIZI"},
+        {"tur": "ikincil_aralik", "metrik": "kal_val_acc_trec", "alt": 0.1667, "ust": 0.974, "kaynak": "şans / KIRMIZI"},
+        {"tur": "ikincil_aralik", "metrik": "kal_val_acc_agnews", "alt": 0.25, "ust": 0.938, "kaynak": "şans / KIRMIZI"},
+        {"tur": "ikincil_aralik", "metrik": "val_cogunluk_orani_sst2", "alt": 0.0, "ust": 0.95, "kaynak": "tek-etiket yığılması"},
+        {"tur": "ikincil_aralik", "metrik": "val_cogunluk_orani_cr", "alt": 0.0, "ust": 0.95, "kaynak": "aynı"},
+        {"tur": "ikincil_aralik", "metrik": "val_cogunluk_orani_trec", "alt": 0.0, "ust": 0.95, "kaynak": "aynı"},
+        {"tur": "ikincil_aralik", "metrik": "val_cogunluk_orani_agnews", "alt": 0.0, "ust": 0.95, "kaynak": "aynı"},
+        {"tur": "ikincil_aralik", "metrik": "g2_acik", "alt": 0, "ust": 0, "kaynak": "H05.md G2"},
+        {"tur": "ikincil_aralik", "metrik": "determinizm_max_fark", "alt": 0.0, "ust": 0.0001, "kaynak": "H05.md G3"},
+        {"tur": "ikincil_aralik", "metrik": "prompt_sha_dogrulandi", "alt": 1, "ust": 1, "kaynak": "H05.md sha256"},
+        {"tur": "ikincil_aralik", "metrik": "n_val_cr", "alt": 301, "ust": 301, "kaynak": "tam val (data_manifest)"},
+        {"tur": "ikincil_aralik", "metrik": "n_val_agnews", "alt": 500, "ust": 500, "kaynak": "tam val"},
+        {"tur": "ikincil_aralik", "metrik": "kal_onsel_n_sst2", "alt": 100, "ust": 100, "kaynak": "H05.md: U0[:100]"},
+        {"tur": "ikincil_aralik", "metrik": "kal_onsel_n_agnews", "alt": 100, "ust": 100, "kaynak": "H05.md: U0[:100]"}
+      ]
+    }
+  }
+}

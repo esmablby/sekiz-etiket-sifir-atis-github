@@ -1,0 +1,38 @@
+{
+  "run_id": "20261018-201437_H05_prompt_v4_s0",
+  "varyant": "H05_prompt_v4",
+  "seed": "0",
+  "etiket": "H05 fg duman: v4 cr 8 val U0[:4]",
+  "ebeveyn": "20261018-052349_baseline_llm0_s0",
+  "hipotez": "H05",
+  "kuyruk": "tur2-fg",
+  "asama": 1,
+  "kural": {
+    "nan_kes": true,
+    "min_adim": 0,
+    "sabit_sn": 1800
+  },
+  "komut": [
+    "<HOME>\\AppData\\Local\\dz\\1-9\\.venv\\Scripts\\python.exe",
+    "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\\varyantlar\\H05_prompt\\prompt_skor.py",
+    "--prompt",
+    "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\\varyantlar\\H05_prompt\\prompt_v4.json",
+    "--sha",
+    "36936b951a311bd4ff87a20801fd96858b97072b3f31165a0087054f1f1f44e2",
+    "--varyant",
+    "H05_prompt_v4",
+    "--setler",
+    "cr",
+    "--limit-val",
+    "8",
+    "--u-n",
+    "4",
+    "--onbellek",
+    "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\\runs\\20261018-201437_H05_prompt_v4_s0\\onbellek",
+    "--out",
+    "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\\runs\\20261018-201437_H05_prompt_v4_s0"
+  ],
+  "cwd": "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro",
+  "baslangic": "2026-10-18T20:14:37",
+  "makine": "<HOST>"
+}

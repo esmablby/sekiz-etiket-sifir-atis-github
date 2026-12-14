@@ -1,0 +1,20 @@
+{"text": "What is the full form of .com ?", "gold": 2, "gold_ad": "abbreviation", "pred": 2, "pred_ad": "abbreviation", "skorlar": [0.0, 0.000376, 0.999611, 1.3e-05, 0.0, 0.0]}
+{"text": "When did the neanderthal man live ?", "gold": 4, "gold_ad": "numeric values", "pred": 5, "pred_ad": "locations", "skorlar": [0.119717, 0.01356, 0.000532, 0.297668, 0.010942, 0.55758]}
+{"text": "In what religion was Isis the nature goddess ?", "gold": 1, "gold_ad": "entities", "pred": 1, "pred_ad": "entities", "skorlar": [0.293691, 0.644434, 8e-06, 0.061351, 0.0, 0.000516]}
+{"text": "What 1920s cowboy star rode Tony the Wonder Horse ?", "gold": 3, "gold_ad": "human beings", "pred": 1, "pred_ad": "entities", "skorlar": [0.011933, 0.710645, 4e-06, 0.276586, 1e-06, 0.000832]}
+{"text": "What is ethology ?", "gold": 0, "gold_ad": "description and abstract concepts", "pred": 0, "pred_ad": "description and abstract concepts", "skorlar": [0.569573, 0.363729, 2e-06, 0.066695, 0.0, 1e-06]}
+{"text": "Who is Snoopy 's arch-enemy ?", "gold": 3, "gold_ad": "human beings", "pred": 3, "pred_ad": "human beings", "skorlar": [6.2e-05, 0.302596, 0.0, 0.697334, 0.0, 8e-06]}
+{"text": "Where is the Loop ?", "gold": 5, "gold_ad": "locations", "pred": 5, "pred_ad": "locations", "skorlar": [2e-06, 0.0, 0.0, 1e-06, 0.0, 0.999997]}
+{"text": "What does `` extended definition '' mean and how would one write a paper on it ?", "gold": 0, "gold_ad": "description and abstract concepts", "pred": 0, "pred_ad": "description and abstract concepts", "skorlar": [0.999817, 4e-06, 0.0, 0.000179, 0.0, 0.0]}
+{"text": "Why do people get calluses ?", "gold": 0, "gold_ad": "description and abstract concepts", "pred": 0, "pred_ad": "description and abstract concepts", "skorlar": [0.984984, 0.000616, 0.0, 0.014398, 0.0, 2e-06]}
+{"text": "Who is the founder of Scientology ?", "gold": 3, "gold_ad": "human beings", "pred": 3, "pred_ad": "human beings", "skorlar": [0.0, 0.026827, 0.0, 0.973172, 0.0, 0.0]}
+{"text": "What is the history of skateboarding ?", "gold": 0, "gold_ad": "description and abstract concepts", "pred": 0, "pred_ad": "description and abstract concepts", "skorlar": [0.999455, 8.1e-05, 1e-06, 0.000427, 0.0, 3.7e-05]}
+{"text": "What is Nebraska 's most valuable resource ?", "gold": 1, "gold_ad": "entities", "pred": 1, "pred_ad": "entities", "skorlar": [0.247532, 0.598588, 0.000115, 0.105345, 2.3e-05, 0.048397]}
+{"text": "What is the origin of head lice ?", "gold": 0, "gold_ad": "description and abstract concepts", "pred": 0, "pred_ad": "description and abstract concepts", "skorlar": [0.396756, 0.146253, 6.1e-05, 0.129232, 4e-06, 0.327694]}
+{"text": "What country 's national passenger rail system is called Via ?", "gold": 5, "gold_ad": "locations", "pred": 5, "pred_ad": "locations", "skorlar": [0.001254, 0.011946, 0.000405, 0.000723, 1e-06, 0.98567]}
+{"text": "What U.S. state is Fort Knox in ?", "gold": 5, "gold_ad": "locations", "pred": 5, "pred_ad": "locations", "skorlar": [4e-06, 4.3e-05, 4e-06, 5e-06, 1e-06, 0.999944]}
+{"text": "How much money does a back injury lawsuit get ?", "gold": 4, "gold_ad": "numeric values", "pred": 4, "pred_ad": "numeric values", "skorlar": [0.000235, 2e-06, 0.0, 0.002134, 0.997628, 1e-06]}
+{"text": "What Hollywood dog died in the arms of Jean Harlow in 1932 ?", "gold": 1, "gold_ad": "entities", "pred": 3, "pred_ad": "human beings", "skorlar": [0.300781, 0.042684, 9e-06, 0.65045, 0.0, 0.006076]}
+{"text": "Where is the Orinoco ?", "gold": 5, "gold_ad": "locations", "pred": 5, "pred_ad": "locations", "skorlar": [1e-06, 0.0, 0.0, 0.0, 0.0, 0.999999]}
+{"text": "Where are the 49 steps ?", "gold": 5, "gold_ad": "locations", "pred": 5, "pred_ad": "locations", "skorlar": [5.6e-05, 3.7e-05, 4e-06, 2.6e-05, 8.9e-05, 0.999788]}
+{"text": "Who directed `` Jaws '' ?", "gold": 3, "gold_ad": "human beings", "pred": 3, "pred_ad": "human beings", "skorlar": [0.0, 0.085771, 0.0, 0.914228, 0.0, 0.0]}

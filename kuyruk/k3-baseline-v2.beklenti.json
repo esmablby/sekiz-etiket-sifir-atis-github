@@ -1,0 +1,60 @@
+{
+  "_aciklama": "ÖN-KAYIT (2026-10-18, rakip-kurucu): kuyruk k3-baseline başlatılmadan ÖNCE yazıldı; koşum sonrası değiştirilmez. Kaynak: notlar/literatur-cipa.md (K1.5). Kollar: baseline_setfit (5 seed, 0-4) ve baseline_llm0 (tek koşum seed 0). Metrikler val kümesi üzerinde (train havuzundan tabakalı, seed 1234); literatür değerleri TEST kümesinde raporlanmıştır — val/test dağılımı aynı kaynaktan olduğundan aralıklar doğrudan kullanıldı, fark KURULUM.md'de not edildi.",
+  "_r5_istisnasi": "baseline_llm0 eğitim içermez ve örnekleme yapmaz (etiket-olabilirlik, greedy eşdeğeri) → seed sonucu DEĞİŞTİRMEZ. Bu, R5 'farklı seed'ler farklı sonuç' kuralının BİLİNÇLİ istisnasıdır: LLM kolu tek koşumdur (seed 0); 'farkli_seedler_farkli' yalnız ≥2 seed'i olan kola (baseline_setfit) uygulanır (beklenti_kontrol.py tek seed'li kolu atlar). Yerine determinizm kontrolü: determinizm_ayni_tahmin == 1 (aynı 20 örnek iki kez puanlanır).",
+  "_anahtar_notu": "ikincil_aralik kuralı metriği TAŞIYAN koşumlara uygulanır. 'setfit_val_acc_<set>' yalnız rakip_kos.py tarafından, 'determinizm_ayni_tahmin' yalnız llm_zeroshot.py tarafından yazılır → bu kurallar kola özgüdür. 'val_acc_<set>' ve 'val_cogunluk_orani_<set>' iki kolda da vardır → ortak kurallar.",
+  "_alt_sinir_gerekcesi": "Ortak alt sınır = val çoğunluk sınıfı oranı + 0.05 marj (çıpa §2.2 sağlık kontrolü (a): 'çoğunluk sınıfı oranından anlamlı ölçüde yüksek'; Gao 2021 Tablo 3 çoğunluk SST-2 50.9 / CR 50.0 / TREC 18.8, sıfır-atış RoBERTa-L bunun 13-33 puan üstünde). Val çoğunluk oranları data_manifest.md'den: sst2 261/500=0.522, cr 193/301=0.641, trec 116/500=0.232, agnews 125/500=0.25. Marj 0.05 ≈ n=100 ön-uçuş alt kümesinde binom SE (≈0.045) — gürültüye karşı en az 1 SE.",
+  "_ust_sinir_gerekcesi": "Ortak tavan = tam veriyle ince ayar (çıpa §2.2 (c), §1.5): SST-2 0.950 (Gao 2021 Tablo 3, RoBERTa-L tam FT), AG News 0.938 (Tunstall 2022 Tablo 2 FineTune tam veri), TREC 0.974 (Gao 2021), CR 0.930 (çıpa §1.5 'üst yönde KIRMIZI, sızıntı şüphesi'; tam FT CR 0.924 Tunstall Tablo 2). Aşılırsa sızıntı/kirlenme incelemesi.",
+  "metrik": "val_acc_ort",
+  "yon": "max",
+  "asama": {
+    "1": {
+      "aciklama": "DUMAN — iki kolun kod yolu çalışıyor mu (SetFit seed 0, LLM seed 0; set başına ilk 20 val örneği; SetFit eğitimi KISALTILMAZ)",
+      "kurallar": [
+        {"tur": "sonlu"},
+        {"tur": "aralik", "alt": 0.0, "ust": 1.0, "kaynak": "metrik tanımı gereği [0,1]"},
+        {"tur": "min_kosum", "n": 2}
+      ]
+    },
+    "2": {
+      "aciklama": "ÖN-UÇUŞ — doğru VE beklendiği gibi mi: SetFit seed 0 tam val (4 set) + LLM tam kod yolu, set başına 100 val örneği. 'farkli_seedler_farkli' bu aşamada tek SetFit seed'i olduğundan sınanamaz (şef planı: ön-uçuşta seed 0); aşama 3'te sınanır.",
+      "kurallar": [
+        {"tur": "sonlu"},
+        {"tur": "kollar_farkli"},
+        {"tur": "min_kosum", "n": 2},
+        {"tur": "aralik", "alt": 0.0, "ust": 1.0, "kaynak": "metrik tanımı gereği [0,1]"},
+        {"tur": "ikincil_aralik", "metrik": "val_acc_sst2", "alt": 0.572, "ust": 0.950, "kaynak": "alt: val çoğunluk 0.522 + 0.05 (çıpa §2.2a); üst: Gao 2021 Tablo 3 tam FT 95.0"},
+        {"tur": "ikincil_aralik", "metrik": "val_acc_cr", "alt": 0.691, "ust": 0.930, "kaynak": "alt: val çoğunluk 0.641 + 0.05 (çıpa §2.2a); üst: çıpa §1.5 CR sızıntı eşiği 0.930"},
+        {"tur": "ikincil_aralik", "metrik": "val_acc_trec", "alt": 0.282, "ust": 0.974, "kaynak": "alt: val çoğunluk 0.232 + 0.05 (çıpa §2.2a); üst: Gao 2021 TREC tam FT 97.4"},
+        {"tur": "ikincil_aralik", "metrik": "val_acc_agnews", "alt": 0.300, "ust": 0.938, "kaynak": "alt: val çoğunluk 0.25 + 0.05 (çıpa §2.2a); üst: Tunstall 2022 Tablo 2 FineTune tam veri 93.8"},
+        {"tur": "ikincil_aralik", "metrik": "setfit_val_acc_cr", "alt": 0.847, "ust": 0.930, "kaynak": "TEK SEED bandı: Tunstall 2022 Tablo 2 CR 88.5±1.9 / Pauli 2023 Tablo 2 89.6±1.5 → [0.885−2·0.019, çıpa §1.5 sızıntı eşiği 0.930]. 5-seed ORTALAMA kapısı (YEŞİL [0.868,0.913]) replikasyon_kapisi.py'de. Not: literatür TEST, biz VAL"},
+        {"tur": "ikincil_aralik", "metrik": "setfit_val_acc_agnews", "alt": 0.772, "ust": 0.879, "kaynak": "TEK SEED bandı: Tunstall 2022 Tablo 2 AG News 82.9±2.8 / Pauli 2023 82.8±2.4 → [0.828−2·0.028, çıpa §1.5 sızıntı eşiği 0.879]. 5-seed ORTALAMA kapısı (YEŞİL [0.803,0.854]) replikasyon_kapisi.py'de. Not: literatür TEST, biz VAL"},
+        {"tur": "ikincil_aralik", "metrik": "val_cogunluk_orani_sst2", "alt": 0.0, "ust": 0.9, "kaynak": "tek etikete yığılma yok (çıpa §2.2b, Zhao 2021 majority-label bias)"},
+        {"tur": "ikincil_aralik", "metrik": "val_cogunluk_orani_cr", "alt": 0.0, "ust": 0.9, "kaynak": "tek etikete yığılma yok (çıpa §2.2b)"},
+        {"tur": "ikincil_aralik", "metrik": "val_cogunluk_orani_trec", "alt": 0.0, "ust": 0.9, "kaynak": "tek etikete yığılma yok (çıpa §2.2b)"},
+        {"tur": "ikincil_aralik", "metrik": "val_cogunluk_orani_agnews", "alt": 0.0, "ust": 0.9, "kaynak": "tek etikete yığılma yok (çıpa §2.2b)"},
+        {"tur": "ikincil_aralik", "metrik": "determinizm_ayni_tahmin", "alt": 1.0, "ust": 1.0, "kaynak": "LLM kolu R5 istisnası: deterministik olmalı (aynı girdi → aynı tahmin)"}
+      ]
+    },
+    "3": {
+      "aciklama": "TAM — baseline_setfit seed 0-4 (tam val, 4 set) + baseline_llm0 seed 0 (tam val, 4 set); mekanik kurallar + aşama 2 bilimsel bantları tekrar",
+      "kurallar": [
+        {"tur": "sonlu"},
+        {"tur": "farkli_seedler_farkli"},
+        {"tur": "kollar_farkli"},
+        {"tur": "min_kosum", "n": 6},
+        {"tur": "aralik", "alt": 0.0, "ust": 1.0, "kaynak": "metrik tanımı gereği [0,1]"},
+        {"tur": "ikincil_aralik", "metrik": "val_acc_sst2", "alt": 0.572, "ust": 0.950, "kaynak": "alt: val çoğunluk 0.522 + 0.05 (çıpa §2.2a); üst: Gao 2021 Tablo 3 tam FT 95.0"},
+        {"tur": "ikincil_aralik", "metrik": "val_acc_cr", "alt": 0.691, "ust": 0.930, "kaynak": "alt: val çoğunluk 0.641 + 0.05 (çıpa §2.2a); üst: çıpa §1.5 CR sızıntı eşiği 0.930"},
+        {"tur": "ikincil_aralik", "metrik": "val_acc_trec", "alt": 0.282, "ust": 0.974, "kaynak": "alt: val çoğunluk 0.232 + 0.05 (çıpa §2.2a); üst: Gao 2021 TREC tam FT 97.4"},
+        {"tur": "ikincil_aralik", "metrik": "val_acc_agnews", "alt": 0.300, "ust": 0.938, "kaynak": "alt: val çoğunluk 0.25 + 0.05 (çıpa §2.2a); üst: Tunstall 2022 Tablo 2 FineTune tam veri 93.8"},
+        {"tur": "ikincil_aralik", "metrik": "setfit_val_acc_cr", "alt": 0.847, "ust": 0.930, "kaynak": "TEK SEED bandı: Tunstall 2022 CR 88.5±1.9 / Pauli 2023 89.6±1.5; ortalama kapısı replikasyon_kapisi.py"},
+        {"tur": "ikincil_aralik", "metrik": "setfit_val_acc_agnews", "alt": 0.772, "ust": 0.879, "kaynak": "TEK SEED bandı: Tunstall 2022 AG 82.9±2.8 / Pauli 2023 82.8±2.4; ortalama kapısı replikasyon_kapisi.py"},
+        {"tur": "ikincil_aralik", "metrik": "val_cogunluk_orani_sst2", "alt": 0.0, "ust": 0.9, "kaynak": "çıpa §2.2b"},
+        {"tur": "ikincil_aralik", "metrik": "val_cogunluk_orani_cr", "alt": 0.0, "ust": 0.9, "kaynak": "çıpa §2.2b"},
+        {"tur": "ikincil_aralik", "metrik": "val_cogunluk_orani_trec", "alt": 0.0, "ust": 0.9, "kaynak": "çıpa §2.2b"},
+        {"tur": "ikincil_aralik", "metrik": "val_cogunluk_orani_agnews", "alt": 0.0, "ust": 0.9, "kaynak": "çıpa §2.2b"},
+        {"tur": "ikincil_aralik", "metrik": "determinizm_ayni_tahmin", "alt": 1.0, "ust": 1.0, "kaynak": "LLM kolu R5 istisnası"}
+      ]
+    }
+  }
+}

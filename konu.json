@@ -1,0 +1,38 @@
+{
+  "kategori": {
+    "id": "nlp",
+    "no": "01",
+    "name": "Doğal Dil İşleme & LLM"
+  },
+  "konu": {
+    "id": "nlp-9",
+    "code": "1.9",
+    "title": "8 Etiket mi, Sıfır mı? Küçük Sınıflandırma Görevlerinde SetFit vs Sıfır-Atış LLM",
+    "titleEn": "8 Labels or Zero? SetFit versus Zero-Shot LLM Prompting on Small Classification Tasks",
+    "dataset": {
+      "name": "4–6 küçük sınıflandırma seti",
+      "detail": "SST-2, CR, TREC, AG News vb. · HF datasets",
+      "url": "https://github.com/huggingface/setfit"
+    },
+    "baseline": {
+      "name": "İki taraf: SetFit (8 örnek) ve sıfır-atış prompt",
+      "code": "setfit + küçük açık LLM veya API (sıcaklık=0, sabit prompt)",
+      "result": "İki yaklaşımın maliyet-performans dengesi literatürde sistematik ölçülmemiş"
+    },
+    "target": "“Ne zaman hangisi?” karar kuralı + hibrit yaklaşım",
+    "metric": "Accuracy + maliyet (etiketleme vs API vs gecikme)",
+    "strategy": [
+      "Ajan iki baseline’ı da koşar: SetFit ve sıfır-atış LLM",
+      "Maliyet-performans eğrisi: etiketleme maliyeti vs API maliyeti vs çıkarım gecikmesi",
+      "Prompt duyarlılığı analizi",
+      "Hibrit: LLM pseudo-label → SetFit eğitimi",
+      "Katkı: pratik karar kuralı (uygulamacılar için değerli)"
+    ],
+    "gpu": "SetFit tarafı 8GB · LLM tarafı API ile GPU’suz olabilir",
+    "system": "Ubuntu 22.04 · setfit + transformers (deterministik metrik kullan; sıcaklık=0)",
+    "duration": "2 hafta",
+    "difficulty": 2,
+    "publishTarget": "Bildiri",
+    "orchFit": "Yüksek"
+  }
+}

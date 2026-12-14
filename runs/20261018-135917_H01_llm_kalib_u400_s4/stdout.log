@@ -1,0 +1,6 @@
+# 2026-10-18T13:59:17 $ '<HOME>\AppData\Local\dz\1-9\.venv\Scripts\python.exe' '<KOK>\deney_workspace\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\varyantlar\H01_llm_kalib\kalibre.py' --alt-kume 4 --seed 4 --out '<KOK>\deney_workspace\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\runs\20261018-135917_H01_llm_kalib_u400_s4'
+[H01 k=4] sst2: acc 0.7780 → 0.8580 (Δ +8.0) f1m=0.8566 çoğunluk=0.620 TV 0.222→0.142 n_U=400 cf=0.866 ar=0.792
+[H01 k=4] cr: acc 0.8073 → 0.8206 (Δ +1.3) f1m=0.8178 çoğunluk=0.518 TV 0.179→0.159 n_U=400 cf=0.880 ar=0.807
+[H01 k=4] trec: acc 0.6380 → 0.6200 (Δ -1.8) f1m=0.5788 çoğunluk=0.290 TV 0.132→0.210 n_U=400 cf=0.624 ar=0.640
+[H01 k=4] agnews: acc 0.5720 → 0.8520 (Δ +28.0) f1m=0.8497 çoğunluk=0.282 TV 0.362→0.052 n_U=400 cf=0.632 ar=0.684 neg=0.786
+[H01 k=4] val_acc_ort 0.6988 → 0.7876 (Δ +8.88) gold_erişim=0 test_erişim=0 → <KOK>\deney_workspace\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\runs\20261018-135917_H01_llm_kalib_u400_s4\metrics.json

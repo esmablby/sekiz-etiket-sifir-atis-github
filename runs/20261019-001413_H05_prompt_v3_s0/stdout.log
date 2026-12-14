@@ -1,0 +1,26 @@
+# 2026-10-19T00:14:13 $ '<HOME>\AppData\Local\dz\1-9\.venv\Scripts\python.exe' '<KOK>\deney_workspace\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\varyantlar\H05_prompt\prompt_skor.py' --prompt '<KOK>\deney_workspace\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\varyantlar\H05_prompt\prompt_v3.json' --sha d90732ff38251815e295917892817c5fba6455aff9bc1e7c0f1bfb1ea4cc1631 --varyant H05_prompt_v3 --u-n 100 --onbellek '<KOK>\deney_workspace\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\onbellek\llm0_p3' --out '<KOK>\deney_workspace\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\runs\20261019-001413_H05_prompt_v3_s0' --g2-teshis 'v3-varsayilan-sistem-ilk-jeton-The;sonuclar/h05-duman.md'
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   5%|▌         | 17/338 [00:00<00:02, 120.96it/s]Loading weights:  11%|█         | 37/338 [00:00<00:02, 148.48it/s]Loading weights:  16%|█▌        | 53/338 [00:00<00:01, 150.29it/s]Loading weights:  20%|██        | 69/338 [00:00<00:02, 126.27it/s]Loading weights:  26%|██▌       | 87/338 [00:00<00:01, 139.17it/s]Loading weights:  32%|███▏      | 107/338 [00:00<00:01, 151.09it/s]Loading weights:  36%|███▋      | 123/338 [00:00<00:01, 135.88it/s]Loading weights:  41%|████      | 138/338 [00:00<00:01, 139.00it/s]Loading weights:  46%|████▌     | 155/338 [00:01<00:01, 133.30it/s]Loading weights:  50%|█████     | 169/338 [00:01<00:01, 125.45it/s]Loading weights:  54%|█████▍    | 182/338 [00:01<00:01, 124.17it/s]Loading weights:  58%|█████▊    | 195/338 [00:01<00:01, 123.59it/s]Loading weights:  62%|██████▏   | 208/338 [00:01<00:01, 116.66it/s]Loading weights:  65%|██████▌   | 220/338 [00:01<00:01, 113.33it/s]Loading weights:  69%|██████▊   | 232/338 [00:01<00:00, 112.24it/s]Loading weights:  72%|███████▏  | 244/338 [00:01<00:00, 113.08it/s]Loading weights:  76%|███████▌  | 256/338 [00:02<00:00, 111.82it/s]Loading weights:  80%|███████▉  | 269/338 [00:02<00:00, 116.63it/s]Loading weights:  83%|████████▎ | 281/338 [00:02<00:00, 114.59it/s]Loading weights:  87%|████████▋ | 293/338 [00:02<00:00, 115.74it/s]Loading weights:  92%|█████████▏| 310/338 [00:02<00:00, 123.29it/s]Loading weights:  96%|█████████▌| 323/338 [00:02<00:00, 117.60it/s]Loading weights: 100%|██████████| 338/338 [00:02<00:00, 127.79it/s]
+[alt1] transformers 5.20.1 torch 2.14.1+cpu threads=4 yükleme=3.8s prompt_sha256=d90732ff3825 önbellek=<KOK>\deney_workspace\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\onbellek\llm0_p3 limit_val=0 limit_u=100
+[alt1] sst2/val: n=500 498.0s (996.1 ms/örnek)
+[alt1] sst2/u2000: n=100 100.6s (1005.9 ms/örnek)
+[alt1] sst2/icerikserbest: n=3 2.2s (745.7 ms/örnek)
+[alt1] sst2: val_acc=0.8800 ebeveyn_uyum=0.8980 max|Δp|=9.86e-01 kütle=0.3148 val 996 ms/örn · U 1006 ms/örn
+[alt1] cr/val: n=301 304.8s (1012.5 ms/örnek)
+[alt1] cr/u2000: n=100 104.6s (1046.4 ms/örnek)
+[alt1] cr/icerikserbest: n=3 2.4s (799.3 ms/örnek)
+[alt1] cr: val_acc=0.8970 ebeveyn_uyum=0.8704 max|Δp|=9.97e-01 kütle=0.4920 val 1013 ms/örn · U 1046 ms/örn
+[alt1] trec/val: n=500 484.8s (969.5 ms/örnek)
+[alt1] trec/u2000: n=100 99.6s (996.4 ms/örnek)
+[alt1] trec/icerikserbest: n=3 2.8s (916.7 ms/örnek)
+[alt1] trec: val_acc=0.4760 ebeveyn_uyum=0.6080 max|Δp|=9.98e-01 kütle=0.0686 val 970 ms/örn · U 996 ms/örn
+[alt1] agnews/val: n=500 708.3s (1416.6 ms/örnek)
+[alt1] agnews/u2000: n=100 146.6s (1466.2 ms/örnek)
+[alt1] agnews/icerikserbest: n=3 2.3s (767.3 ms/örnek)
+[alt1] agnews: val_acc=0.7920 ebeveyn_uyum=0.7180 max|Δp|=9.45e-01 kütle=0.0820 val 1417 ms/örn · U 1466 ms/örn
+[alt1] val_acc_ort=0.7613 uyum_min=0.6080 → <KOK>\deney_workspace\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\runs\20261019-001413_H05_prompt_v3_s0\metrics.json
+[alt1] UYARI: önbellek val argmax'ı ebeveynle < %99.5 uyuşuyor → H01 öldürme (iii): DUR (altyapı arızası)
+[H05 H05_prompt_v3] sst2: ham 0.8800 kal 0.9120 cf 0.9080 ln 0.8800 kütle 0.315 çoğunluk 0.598 jeton 71 etiket_jeton_max 1
+[H05 H05_prompt_v3] cr: ham 0.8970 kal 0.8671 cf 0.8970 ln 0.8970 kütle 0.492 çoğunluk 0.591 jeton 73 etiket_jeton_max 1
+[H05 H05_prompt_v3] trec: ham 0.4760 kal 0.6000 cf 0.4960 ln 0.4760 kütle 0.069 çoğunluk 0.364 jeton 69 etiket_jeton_max 1
+[H05 H05_prompt_v3] agnews: ham 0.7920 kal 0.8400 cf 0.5520 ln 0.7920 kütle 0.082 çoğunluk 0.354 jeton 103 etiket_jeton_max 1
+[H05 H05_prompt_v3] val_acc_ort ham 0.7613 kal 0.8048 min kütle 0.069 det 0.0e+00

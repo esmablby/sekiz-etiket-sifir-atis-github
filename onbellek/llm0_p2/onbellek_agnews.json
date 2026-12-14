@@ -1,0 +1,77 @@
+{
+  "set": "agnews",
+  "tamam": true,
+  "imza": {
+    "model_rev": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "prompt_sha256": "73a16980f4bf0f9e8d0ab322a862271c731d5378982ce9d75fcf26f329820097",
+    "batch": 8,
+    "dtype": "float32",
+    "limit_val": 0,
+    "limit_u": 100,
+    "neg_n": 400,
+    "girdi_sha256": {
+      "val": "ca7dbeed95a4cd8e5a0103a0284c47140729405ce22fa7d0639d92f3a0e843a6",
+      "u2000": "d134be91ade24d9b4b8c87aea2c2cabcab91ec0641dae46ce1136b3c0585b548",
+      "icerikserbest": "e49f26f59983d44a4778c98f313624d76528187e376c52255b4682558d9f7116"
+    }
+  },
+  "sureler_sn": {
+    "val": 2285.614,
+    "u2000": 459.799,
+    "icerikserbest": 9.507
+  },
+  "puanlama": "toplam log-olasılık (çok jetonlu etiket var)",
+  "etiketler": [
+    "World",
+    "Sports",
+    "Business",
+    "Sci/Tech"
+  ],
+  "verbalizer": [
+    "World",
+    "Sports",
+    "Business",
+    "Sci/Tech"
+  ],
+  "etiket_jeton_ids": [
+    [
+      10134
+    ],
+    [
+      40979
+    ],
+    [
+      22727
+    ],
+    [
+      90692,
+      16731,
+      4737
+    ]
+  ],
+  "n": {
+    "val": 500,
+    "u2000": 100,
+    "icerikserbest": 3
+  },
+  "dosya_sha256": {
+    "logp_agnews_val.npy": "0a586f65bdcbe634b3399ebf6e14241d2e347e2c535e52a3c90802dfc3af08cd",
+    "idx_agnews_val.npy": "44e9deb4b77534cc2039f5307edb9c19f72ed3d315538db870cd4d582e01e187",
+    "logp_agnews_u100.npy": "d53394afe90cc7eca7756c93bd63fac913392222513ff0591a90564963160b00",
+    "idx_agnews_u100.npy": "aef84747b1905539e2dde4baf4d7f37a7d03ef2b6950d6898c5e9ab3456b2a1d",
+    "logp_agnews_icerikserbest.npy": "fadc88a6ddf6c87a15a963dcc79e1060c045204c0c89513cd056caaf46603644",
+    "idx_agnews_icerikserbest.npy": "eed7c944a674e7e9a3f4baf8393c37b9f169123e13a884a08b151a39da2adef5"
+  },
+  "u2000_dosya_sha256": "53c3aefe684fdf098d821926991ae5622229fc68b8b5c822d894b7ee0ed1ed9a",
+  "val_dosya_sha256": "ea9ead6d81b592d9cae71cc0b92498809c977d2a3cbad415a5959bc81f32d69d",
+  "val_argmax_ebeveyn_uyum": 0.848,
+  "val_prob_maxfark_ebeveyn": 0.9761201947730588,
+  "ebeveyn_run": "20261018-052349_baseline_llm0_s0",
+  "olusturan_run": "20261018-213451_H05_prompt_v2_s0",
+  "icerik_serbest": [
+    "N/A",
+    "",
+    "[MASK]"
+  ],
+  "neg_kontrol": null
+}

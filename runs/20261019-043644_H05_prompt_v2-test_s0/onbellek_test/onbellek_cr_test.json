@@ -1,0 +1,40 @@
+{
+  "set": "cr",
+  "tamam": true,
+  "imza": {
+    "model_rev": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "prompt_sha256": "73a16980f4bf0f9e8d0ab322a862271c731d5378982ce9d75fcf26f329820097",
+    "batch": 8,
+    "dtype": "float32",
+    "test_metin_sha256": "3818f9534459c3e4fc9666c4ed4ba42179bbc693f7a6821ea1dbcf3e27719a2a",
+    "idx_sha256": "4ab8cfc22f47333d4e90e0a65f6d394f8daf67b042c04546e5b26c5b1ce0d9dd",
+    "n": 25
+  },
+  "sure_sn": 94.344,
+  "puanlama": "toplam log-olasılık (çok jetonlu etiket var)",
+  "etiketler": [
+    "negative",
+    "positive"
+  ],
+  "verbalizer": [
+    "terrible",
+    "great"
+  ],
+  "etiket_jeton_ids": [
+    [
+      465,
+      12280
+    ],
+    [
+      46891
+    ]
+  ],
+  "ag_alt1000": false,
+  "test_limit": 25,
+  "dosya_sha256": {
+    "logp_cr_test.npy": "f5bc918a081dc09cdce0ff91717008b132b47e6eb127077865a1987c8b243862",
+    "idx_cr_test.npy": "4fdd196e2c892d7f3b283c8ad9e1cb4aa8737b8ebbb900c5ca185dcfb4f6b7b3"
+  },
+  "olusturan_run": "20261019-043644_H05_prompt_v2-test_s0",
+  "val_onbellek": "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\\onbellek\\llm0_p2"
+}

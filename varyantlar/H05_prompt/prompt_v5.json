@@ -1,0 +1,32 @@
+{
+  "surum": "v5",
+  "not": "H05 v5 (soru-cevap biçimi): system v1, açıklama yok, verbalizer v1; kullanıcı şablonu set başına 'soru5' kullanır. Koşumdan önce donduruldu.",
+  "system": "You are a careful text classification assistant. You answer with exactly one label from the given list and nothing else.",
+  "setler": {
+    "sst2": {
+      "talimat": "Classify the sentiment of the following movie review sentence.",
+      "soru5": "What is the sentiment of this movie review?",
+      "etiket_aciklama": "",
+      "verbalizer": ["negative", "positive"]
+    },
+    "cr": {
+      "talimat": "Classify the sentiment of the following customer review of a product.",
+      "soru5": "What is the sentiment of this product review?",
+      "etiket_aciklama": "",
+      "verbalizer": ["negative", "positive"]
+    },
+    "trec": {
+      "talimat": "Classify the following question by the type of answer it expects.",
+      "soru5": "What type of answer does this question expect?",
+      "etiket_aciklama": "",
+      "verbalizer": ["description", "entity", "abbreviation", "human", "number", "location"]
+    },
+    "agnews": {
+      "talimat": "Classify the topic of the following news article.",
+      "soru5": "What is the topic of this news article?",
+      "etiket_aciklama": "",
+      "verbalizer": ["World", "Sports", "Business", "Technology"]
+    }
+  },
+  "kullanici_sablonu": "{metin}\n\nQuestion: {soru5} Choose one of: {etiket_listesi}.\nAnswer:"
+}

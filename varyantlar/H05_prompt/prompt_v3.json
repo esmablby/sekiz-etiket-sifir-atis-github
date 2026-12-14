@@ -1,0 +1,28 @@
+{
+  "surum": "v3",
+  "not": "H05 v3 (asgari): sistem mesajı VERİLMEZ (system=null → Qwen sohbet şablonunun varsayılan sistem mesajı devreye girer; beyan). Etiket açıklaması ve kapanış talimatı yok. Verbalizer ve talimat v1. Koşumdan önce donduruldu.",
+  "system": null,
+  "setler": {
+    "sst2": {
+      "talimat": "Classify the sentiment of the following movie review sentence.",
+      "etiket_aciklama": "",
+      "verbalizer": ["negative", "positive"]
+    },
+    "cr": {
+      "talimat": "Classify the sentiment of the following customer review of a product.",
+      "etiket_aciklama": "",
+      "verbalizer": ["negative", "positive"]
+    },
+    "trec": {
+      "talimat": "Classify the following question by the type of answer it expects.",
+      "etiket_aciklama": "",
+      "verbalizer": ["description", "entity", "abbreviation", "human", "number", "location"]
+    },
+    "agnews": {
+      "talimat": "Classify the topic of the following news article.",
+      "etiket_aciklama": "",
+      "verbalizer": ["World", "Sports", "Business", "Technology"]
+    }
+  },
+  "kullanici_sablonu": "{talimat}\nLabels: {etiket_listesi}.\n\nText: {metin}"
+}

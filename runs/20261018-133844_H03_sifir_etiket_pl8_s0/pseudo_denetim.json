@@ -1,0 +1,32 @@
+{
+  "sst2": {
+    "n": 16,
+    "dogruluk": 1.0,
+    "sinif_0": 1.0,
+    "sinif_1": 1.0
+  },
+  "cr": {
+    "n": 16,
+    "dogruluk": 1.0,
+    "sinif_0": 1.0,
+    "sinif_1": 1.0
+  },
+  "trec": {
+    "n": 48,
+    "dogruluk": 0.875,
+    "sinif_0": 1.0,
+    "sinif_1": 0.625,
+    "sinif_2": 0.625,
+    "sinif_3": 1.0,
+    "sinif_4": 1.0,
+    "sinif_5": 1.0
+  },
+  "agnews": {
+    "n": 32,
+    "dogruluk": 0.9375,
+    "sinif_0": 1.0,
+    "sinif_1": 1.0,
+    "sinif_2": 0.75,
+    "sinif_3": 1.0
+  }
+}

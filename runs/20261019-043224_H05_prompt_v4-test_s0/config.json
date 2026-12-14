@@ -1,0 +1,41 @@
+{
+  "run_id": "20261019-043224_H05_prompt_v4-test_s0",
+  "varyant": "H05_prompt_v4-test",
+  "seed": "0",
+  "etiket": "K5 aşama 2 etiketsiz denetim: LLM prompt v4 SST-2/CR/TREC tam + AG alt1000 ham+kal(U0[:100]); val yeniden-üretim 12/set; test metni 25/set",
+  "ebeveyn": "20261019-005627_H05_prompt_v4_s0",
+  "hipotez": "H05",
+  "kuyruk": "k5-test",
+  "asama": 2,
+  "kural": {
+    "nan_kes": true,
+    "min_adim": 0,
+    "sabit_sn": 3600
+  },
+  "komut": [
+    "<HOME>\\AppData\\Local\\dz\\1-9\\.venv\\Scripts\\python.exe",
+    "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\\varyantlar\\K5_test\\llm_test_skor.py",
+    "--prompt",
+    "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\\varyantlar\\H05_prompt\\prompt_v4.json",
+    "--sha",
+    "36936b951a311bd4ff87a20801fd96858b97072b3f31165a0087054f1f1f44e2",
+    "--varyant",
+    "H05_prompt_v4-test",
+    "--kol",
+    "p4",
+    "--onbellek-val",
+    "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\\onbellek\\llm0_p4",
+    "--test-etiket",
+    "0",
+    "--val-denetim-n",
+    "12",
+    "--out",
+    "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\\runs\\20261019-043224_H05_prompt_v4-test_s0",
+    "--ag-alt1000",
+    "--test-limit",
+    "25"
+  ],
+  "cwd": "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro",
+  "baslangic": "2026-10-19T04:32:24",
+  "makine": "<HOST>"
+}

@@ -1,0 +1,878 @@
+{
+  "komut": "$env:HF_HOME=\"$env:LOCALAPPDATA\\dz\\1-9\\hf_cache\"; $env:PYTHONIOENCODING=\"utf-8\"; & \"$env:LOCALAPPDATA\\dz\\1-9\\.venv\\Scripts\\python.exe\" -I scripts\\veri_hazirla.py",
+  "kontrol_komutu": "& \"$env:LOCALAPPDATA\\dz\\1-9\\.venv\\Scripts\\python.exe\" -I scripts\\veri_hazirla.py --kontrol",
+  "tarih_utc": "2026-10-17 21:46:02",
+  "makine": "<HOST> (Windows 10, AMD64)",
+  "python": "3.11.17",
+  "python_exe": "<HOME>\\AppData\\Local\\dz\\1-9\\.venv\\Scripts\\python.exe",
+  "huggingface_hub": "1.33.0",
+  "hf_home": "<HOME>\\AppData\\Local\\dz\\1-9\\hf_cache",
+  "betik_sha256": "10244dea7378f3e40cf6c5a337cf778c0fa714c9b50f6e219d9e968a8a9f7486",
+  "parametreler": {
+    "val_seed": 1234,
+    "unl_seed": 1234,
+    "fewshot_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "k_shot": 8,
+    "val_max": 500,
+    "val_min": 300,
+    "val_frac": 0.1,
+    "n_unlabeled": 2000,
+    "normalizasyon": "lower+strip"
+  },
+  "hf_head": {
+    "sst2": "00ea8ccb7a54b4e3780a3e51aa3f80361ff849c0",
+    "cr": "c9ccf96a8fea3c88f5573b8a11228e0122a3c7cc",
+    "trec": "0a34640b3cac3affef6f0abdfb81e3d0ecffcf92",
+    "agnews": "ca5ba619eb034211db5f70932b6702efd21e7c73"
+  },
+  "setler": {
+    "sst2": {
+      "hf_repo": "SetFit/sst2",
+      "hf_revision": "00ea8ccb7a54b4e3780a3e51aa3f80361ff849c0",
+      "label_field_kaynak": "label",
+      "label_text_field_kaynak": "label_text",
+      "labels": {
+        "0": "negative",
+        "1": "positive"
+      },
+      "label_kodlari": null,
+      "n_classes": 2,
+      "ham_dosyalar": {
+        "train": {
+          "dosya": "train.jsonl",
+          "satir": 6920,
+          "bayt": 1071431,
+          "sha256": "7a4b1cfdd65be1dc48339404db86528bb2427e1d8772860ef838b76b8c38c4a8",
+          "resmi_sha256": "7a4b1cfdd65be1dc48339404db86528bb2427e1d8772860ef838b76b8c38c4a8",
+          "resmi_bayt": 1071431,
+          "sha256_eslesme": true,
+          "hf_datasets_server_satir": 6920
+        },
+        "dev": {
+          "dosya": "dev.jsonl",
+          "satir": 872,
+          "bayt": 136292,
+          "sha256": "573c3ed18d96aa0a79a6e5980a544b80543317a319f18bd4f1660c16b2f6b939",
+          "resmi_sha256": "573c3ed18d96aa0a79a6e5980a544b80543317a319f18bd4f1660c16b2f6b939",
+          "resmi_bayt": 136292,
+          "sha256_eslesme": true,
+          "hf_datasets_server_satir": 872
+        },
+        "test": {
+          "dosya": "test.jsonl",
+          "satir": 1821,
+          "bayt": 281037,
+          "sha256": "08c1dbec23b2a6f5752158463da7e31b4376cb51997ef63a95abd75f0a29f67e",
+          "resmi_sha256": "08c1dbec23b2a6f5752158463da7e31b4376cb51997ef63a95abd75f0a29f67e",
+          "resmi_bayt": 281037,
+          "sha256_eslesme": true,
+          "hf_datasets_server_satir": 1821
+        }
+      },
+      "temiz_train_satir": 6909,
+      "val_n": 500,
+      "val_kural": "min(500, max(300, round(0.1*N_temiz_train))), tabakali, seed=1234",
+      "fewshot_birlesim_benzersiz": 80,
+      "dagilim": {
+        "test": {
+          "counts": {
+            "0": 912,
+            "1": 909
+          },
+          "imbalance_max_min": 1.003
+        },
+        "val": {
+          "counts": {
+            "0": 239,
+            "1": 261
+          },
+          "imbalance_max_min": 1.092
+        },
+        "train_pool": {
+          "counts": {
+            "0": 3065,
+            "1": 3344
+          },
+          "imbalance_max_min": 1.091
+        },
+        "unlabeled_2000_gold": {
+          "counts": {
+            "0": 967,
+            "1": 1033
+          },
+          "imbalance_max_min": 1.068
+        },
+        "fewshot_8_seed0": {
+          "counts": {
+            "0": 8,
+            "1": 8
+          },
+          "imbalance_max_min": 1.0
+        },
+        "fewshot_8_seed1": {
+          "counts": {
+            "0": 8,
+            "1": 8
+          },
+          "imbalance_max_min": 1.0
+        },
+        "fewshot_8_seed2": {
+          "counts": {
+            "0": 8,
+            "1": 8
+          },
+          "imbalance_max_min": 1.0
+        },
+        "fewshot_8_seed3": {
+          "counts": {
+            "0": 8,
+            "1": 8
+          },
+          "imbalance_max_min": 1.0
+        },
+        "fewshot_8_seed4": {
+          "counts": {
+            "0": 8,
+            "1": 8
+          },
+          "imbalance_max_min": 1.0
+        }
+      },
+      "sizinti": {
+        "normalizasyon": "text.lower().strip()",
+        "ham_train_bos_metin_cikarilan": 0,
+        "test_bos_metin": 0,
+        "test_ici_tekrar_ornek": 0,
+        "ham_train_kesisim_test_ornek_cikarilan": 3,
+        "ham_train_kesisim_test_benzersiz_metin": 2,
+        "train_ici_tekrar_cikarilan": 8,
+        "train_ici_etiket_catismali_cikarilan_ornek": 0,
+        "train_ici_etiket_catismali_grup": 0,
+        "son_durum": {
+          "train_pool∩test": 0,
+          "val∩test": 0,
+          "train_pool∩val": 0,
+          "fewshot_birlesim∩test": 0,
+          "fewshot_birlesim∩val": 0,
+          "unlabeled∩test": 0,
+          "unlabeled∩val": 0,
+          "unlabeled∩fewshot_birlesim": 0,
+          "fewshot_birlesim⊂train_pool (beklenen=birlesim boyutu)": 80
+        },
+        "sst2_resmi_dev_KULLANILMADI": {
+          "dev_satir": 872,
+          "dev∩test": 0,
+          "dev∩train_pool": 0,
+          "dev∩val": 0,
+          "dev_sinif_dagilimi": {
+            "counts": {
+              "0": 428,
+              "1": 444
+            },
+            "imbalance_max_min": 1.037
+          }
+        }
+      },
+      "literatur_test": 1821,
+      "literatur_not": "SST-2 cumle duzeyi (SentEval/SST) test=1821; GLUE SST-2 dev=872 (GLUE test etiketsiz). SetFit makalesinde SST-2 'gelistirme' setidir.",
+      "lisans": "HF kartlari (SetFit/sst2, stanfordnlp/sst2): lisans 'unknown'. Kaynak: Stanford Sentiment Treebank (Socher vd. 2013, EMNLP). Ticari kullanim icin acik lisans yok; akademik arastirma kullanimi + atif.",
+      "atif": "Socher vd. 2013, Recursive Deep Models for Semantic Compositionality Over a Sentiment Treebank, EMNLP.",
+      "dosyalar": {
+        "labels.json": {
+          "satir": null,
+          "bayt": 41,
+          "sha256": "723d5ef3b42a4c8a588d6b61618803813ecb70925f7aa424e618a29e107263ef"
+        },
+        "test.jsonl": {
+          "satir": 1821,
+          "bayt": 280989,
+          "sha256": "3a6a254b8260deae1f82cc2ba31e060b22c0e5b372a44012732bb5c30e5729b4"
+        },
+        "val.jsonl": {
+          "satir": 500,
+          "bayt": 78525,
+          "sha256": "1f5b9ac7424557f045364df7c6eed3104fc9de244a3c48c9c09367c7d8b6bdcb"
+        },
+        "train_pool.jsonl": {
+          "satir": 6409,
+          "bayt": 991641,
+          "sha256": "26ec39995b104c094e4062b4b9f3b4d39c387a6a03c55779895f73c1bd4576b0"
+        },
+        "unlabeled_2000.jsonl": {
+          "satir": 2000,
+          "bayt": 299674,
+          "sha256": "c270953ce9e8e25fa4fcc116a21f61ce2550a78188531f70a1afdff8610a8cc9"
+        },
+        "unlabeled_2000_gold.jsonl": {
+          "satir": 2000,
+          "bayt": 309674,
+          "sha256": "e8f796833e1436f00b1101e820c0799ff6d2dcc1c256a6758acc7869410d769f"
+        },
+        "fewshot_8_seed0.jsonl": {
+          "satir": 16,
+          "bayt": 2256,
+          "sha256": "21aedd52bae4250ca357f2a6d2248a4893a00fcd5726b456f730034970a8a9c8"
+        },
+        "fewshot_8_seed1.jsonl": {
+          "satir": 16,
+          "bayt": 2552,
+          "sha256": "4b12170b87a763445cc2b4f1236be81784aa33b3bf60f15454f515d1b9eda966"
+        },
+        "fewshot_8_seed2.jsonl": {
+          "satir": 16,
+          "bayt": 2340,
+          "sha256": "c3fe00a1568ad7d7fc74322f72431725501769ee292dc191cb7c429fb813aec6"
+        },
+        "fewshot_8_seed3.jsonl": {
+          "satir": 16,
+          "bayt": 2160,
+          "sha256": "80cc3b273e43632392bcfccb33be117fad902fd47a1eef77310ca018ccd52f73"
+        },
+        "fewshot_8_seed4.jsonl": {
+          "satir": 16,
+          "bayt": 2663,
+          "sha256": "59487d64df3c329d6e0a6b2c82aa3e52eb33512f14acf15b89c66761ae4e34a3"
+        }
+      }
+    },
+    "cr": {
+      "hf_repo": "SetFit/SentEval-CR",
+      "hf_revision": "c9ccf96a8fea3c88f5573b8a11228e0122a3c7cc",
+      "label_field_kaynak": "label",
+      "label_text_field_kaynak": "label_text",
+      "labels": {
+        "0": "negative",
+        "1": "positive"
+      },
+      "label_kodlari": null,
+      "n_classes": 2,
+      "ham_dosyalar": {
+        "train": {
+          "dosya": "train.jsonl",
+          "satir": 3012,
+          "bayt": 427067,
+          "sha256": "b68583b287b40f1a267c8284c2b3e8e6e43d55939ab449efe31a3934410d298e",
+          "resmi_sha256": null,
+          "resmi_bayt": null,
+          "sha256_eslesme": null,
+          "hf_datasets_server_satir": 3012
+        },
+        "test": {
+          "dosya": "test.jsonl",
+          "satir": 753,
+          "bayt": 109117,
+          "sha256": "d0741326fedcaf98e3ef615202292c4d4b46b8056a1c256339dc5281ac7bf94a",
+          "resmi_sha256": null,
+          "resmi_bayt": null,
+          "sha256_eslesme": null,
+          "hf_datasets_server_satir": 753
+        }
+      },
+      "temiz_train_satir": 3012,
+      "val_n": 301,
+      "val_kural": "min(500, max(300, round(0.1*N_temiz_train))), tabakali, seed=1234",
+      "fewshot_birlesim_benzersiz": 80,
+      "dagilim": {
+        "test": {
+          "counts": {
+            "0": 286,
+            "1": 467
+          },
+          "imbalance_max_min": 1.633
+        },
+        "val": {
+          "counts": {
+            "0": 108,
+            "1": 193
+          },
+          "imbalance_max_min": 1.787
+        },
+        "train_pool": {
+          "counts": {
+            "0": 971,
+            "1": 1740
+          },
+          "imbalance_max_min": 1.792
+        },
+        "unlabeled_2000_gold": {
+          "counts": {
+            "0": 706,
+            "1": 1294
+          },
+          "imbalance_max_min": 1.833
+        },
+        "fewshot_8_seed0": {
+          "counts": {
+            "0": 8,
+            "1": 8
+          },
+          "imbalance_max_min": 1.0
+        },
+        "fewshot_8_seed1": {
+          "counts": {
+            "0": 8,
+            "1": 8
+          },
+          "imbalance_max_min": 1.0
+        },
+        "fewshot_8_seed2": {
+          "counts": {
+            "0": 8,
+            "1": 8
+          },
+          "imbalance_max_min": 1.0
+        },
+        "fewshot_8_seed3": {
+          "counts": {
+            "0": 8,
+            "1": 8
+          },
+          "imbalance_max_min": 1.0
+        },
+        "fewshot_8_seed4": {
+          "counts": {
+            "0": 8,
+            "1": 8
+          },
+          "imbalance_max_min": 1.0
+        }
+      },
+      "sizinti": {
+        "normalizasyon": "text.lower().strip()",
+        "ham_train_bos_metin_cikarilan": 0,
+        "test_bos_metin": 0,
+        "test_ici_tekrar_ornek": 0,
+        "ham_train_kesisim_test_ornek_cikarilan": 0,
+        "ham_train_kesisim_test_benzersiz_metin": 0,
+        "train_ici_tekrar_cikarilan": 0,
+        "train_ici_etiket_catismali_cikarilan_ornek": 0,
+        "train_ici_etiket_catismali_grup": 0,
+        "son_durum": {
+          "train_pool∩test": 0,
+          "val∩test": 0,
+          "train_pool∩val": 0,
+          "fewshot_birlesim∩test": 0,
+          "fewshot_birlesim∩val": 0,
+          "unlabeled∩test": 0,
+          "unlabeled∩val": 0,
+          "unlabeled∩fewshot_birlesim": 0,
+          "fewshot_birlesim⊂train_pool (beklenen=birlesim boyutu)": 80
+        }
+      },
+      "literatur_test": null,
+      "literatur_not": "CR'nin resmi train/test bolmesi YOK (SentEval 10-kat CV kullanir). SetFit/SentEval-CR kartina gore test = orijinal verinin rastgele %20'si (HF datasets-server: 753).",
+      "lisans": "HF karti (SetFit/SentEval-CR): lisans alani yok. Kaynak: Customer Reviews (Hu & Liu 2004, KDD). Acik lisans yok; akademik arastirma + atif.",
+      "atif": "Hu & Liu 2004, Mining and Summarizing Customer Reviews, KDD.",
+      "dosyalar": {
+        "labels.json": {
+          "satir": null,
+          "bayt": 41,
+          "sha256": "723d5ef3b42a4c8a588d6b61618803813ecb70925f7aa424e618a29e107263ef"
+        },
+        "test.jsonl": {
+          "satir": 753,
+          "bayt": 112861,
+          "sha256": "9ca4a6efe084cdca564effc332a2c4f6efd471c0c9351fafea51f8077f92d112"
+        },
+        "val.jsonl": {
+          "satir": 301,
+          "bayt": 44957,
+          "sha256": "64671a2587e2296eb32b4f9dfe87f52bd6fc115eb9555e085279ffa10dc95a95"
+        },
+        "train_pool.jsonl": {
+          "satir": 2711,
+          "bayt": 397063,
+          "sha256": "a7cb1f9ec5f3baa791e909130fa0b8facaa32970b8f70c8ef3b71d94dca12f66"
+        },
+        "unlabeled_2000.jsonl": {
+          "satir": 2000,
+          "bayt": 282402,
+          "sha256": "17ebb343484d18ed318f62d7ea91fb229af344e3e9ff24cf1777bae7516fc317"
+        },
+        "unlabeled_2000_gold.jsonl": {
+          "satir": 2000,
+          "bayt": 292402,
+          "sha256": "4ce5e632fdb9b9214ddf8d00c37a47a992b0dbee30cfcb82f2289f6010a50f21"
+        },
+        "fewshot_8_seed0.jsonl": {
+          "satir": 16,
+          "bayt": 2470,
+          "sha256": "3a3472851eed80de25ce601f8417767b3939d2f006ef8a71f9de3168ef41d456"
+        },
+        "fewshot_8_seed1.jsonl": {
+          "satir": 16,
+          "bayt": 2325,
+          "sha256": "489d574f864c54467cde3f5df13b69db5492247a286eed796424db7a19057433"
+        },
+        "fewshot_8_seed2.jsonl": {
+          "satir": 16,
+          "bayt": 2310,
+          "sha256": "de1fdb9beb80d6c0d89a655c5d4abec82a588b10ec2da7776c2dad79bf5b68d7"
+        },
+        "fewshot_8_seed3.jsonl": {
+          "satir": 16,
+          "bayt": 2615,
+          "sha256": "5712ece3e1d53f8b0684c27644614226c3c549bd08069b1eadd3938b50898473"
+        },
+        "fewshot_8_seed4.jsonl": {
+          "satir": 16,
+          "bayt": 2295,
+          "sha256": "fd4ed622b4540c36fe3458a126e8eaa51062c05295059dee850cbe7619a237f7"
+        }
+      }
+    },
+    "trec": {
+      "hf_repo": "SetFit/TREC-QC",
+      "hf_revision": "0a34640b3cac3affef6f0abdfb81e3d0ecffcf92",
+      "label_field_kaynak": "label_coarse",
+      "label_text_field_kaynak": "label_coarse_text",
+      "labels": {
+        "0": "description and abstract concepts",
+        "1": "entities",
+        "2": "abbreviation",
+        "3": "human beings",
+        "4": "numeric values",
+        "5": "locations"
+      },
+      "label_kodlari": {
+        "0": "DESC",
+        "1": "ENTY",
+        "2": "ABBR",
+        "3": "HUM",
+        "4": "NUM",
+        "5": "LOC"
+      },
+      "n_classes": 6,
+      "ham_dosyalar": {
+        "train": {
+          "dosya": "train.jsonl",
+          "satir": 5452,
+          "bayt": 1272405,
+          "sha256": "2ccf359da160a8e461c4d85cc4b20aafe5defc3175489fc4f93e9ede20f0f215",
+          "resmi_sha256": "2ccf359da160a8e461c4d85cc4b20aafe5defc3175489fc4f93e9ede20f0f215",
+          "resmi_bayt": 1272405,
+          "sha256_eslesme": true,
+          "hf_datasets_server_satir": 5452
+        },
+        "test": {
+          "dosya": "test.jsonl",
+          "satir": 500,
+          "bayt": 109385,
+          "sha256": "fafc3f4576ccfb08a8d8e95a3a93041ebf61deaa8a020e26963617f171bdc6e6",
+          "resmi_sha256": "fafc3f4576ccfb08a8d8e95a3a93041ebf61deaa8a020e26963617f171bdc6e6",
+          "resmi_bayt": 109385,
+          "sha256_eslesme": true,
+          "hf_datasets_server_satir": 500
+        }
+      },
+      "temiz_train_satir": 5369,
+      "val_n": 500,
+      "val_kural": "min(500, max(300, round(0.1*N_temiz_train))), tabakali, seed=1234",
+      "fewshot_birlesim_benzersiz": 228,
+      "dagilim": {
+        "test": {
+          "counts": {
+            "0": 138,
+            "1": 94,
+            "2": 9,
+            "3": 65,
+            "4": 113,
+            "5": 81
+          },
+          "imbalance_max_min": 15.333
+        },
+        "val": {
+          "counts": {
+            "0": 107,
+            "1": 116,
+            "2": 8,
+            "3": 113,
+            "4": 80,
+            "5": 76
+          },
+          "imbalance_max_min": 14.5
+        },
+        "train_pool": {
+          "counts": {
+            "0": 1039,
+            "1": 1129,
+            "2": 76,
+            "3": 1102,
+            "4": 776,
+            "5": 747
+          },
+          "imbalance_max_min": 14.855
+        },
+        "unlabeled_2000_gold": {
+          "counts": {
+            "0": 434,
+            "1": 456,
+            "2": 19,
+            "3": 459,
+            "4": 332,
+            "5": 300
+          },
+          "imbalance_max_min": 24.158
+        },
+        "fewshot_8_seed0": {
+          "counts": {
+            "0": 8,
+            "1": 8,
+            "2": 8,
+            "3": 8,
+            "4": 8,
+            "5": 8
+          },
+          "imbalance_max_min": 1.0
+        },
+        "fewshot_8_seed1": {
+          "counts": {
+            "0": 8,
+            "1": 8,
+            "2": 8,
+            "3": 8,
+            "4": 8,
+            "5": 8
+          },
+          "imbalance_max_min": 1.0
+        },
+        "fewshot_8_seed2": {
+          "counts": {
+            "0": 8,
+            "1": 8,
+            "2": 8,
+            "3": 8,
+            "4": 8,
+            "5": 8
+          },
+          "imbalance_max_min": 1.0
+        },
+        "fewshot_8_seed3": {
+          "counts": {
+            "0": 8,
+            "1": 8,
+            "2": 8,
+            "3": 8,
+            "4": 8,
+            "5": 8
+          },
+          "imbalance_max_min": 1.0
+        },
+        "fewshot_8_seed4": {
+          "counts": {
+            "0": 8,
+            "1": 8,
+            "2": 8,
+            "3": 8,
+            "4": 8,
+            "5": 8
+          },
+          "imbalance_max_min": 1.0
+        }
+      },
+      "sizinti": {
+        "normalizasyon": "text.lower().strip()",
+        "ham_train_bos_metin_cikarilan": 0,
+        "test_bos_metin": 0,
+        "test_ici_tekrar_ornek": 0,
+        "ham_train_kesisim_test_ornek_cikarilan": 11,
+        "ham_train_kesisim_test_benzersiz_metin": 11,
+        "train_ici_tekrar_cikarilan": 72,
+        "train_ici_etiket_catismali_cikarilan_ornek": 0,
+        "train_ici_etiket_catismali_grup": 0,
+        "son_durum": {
+          "train_pool∩test": 0,
+          "val∩test": 0,
+          "train_pool∩val": 0,
+          "fewshot_birlesim∩test": 0,
+          "fewshot_birlesim∩val": 0,
+          "unlabeled∩test": 0,
+          "unlabeled∩val": 0,
+          "unlabeled∩fewshot_birlesim": 0,
+          "fewshot_birlesim⊂train_pool (beklenen=birlesim boyutu)": 228
+        }
+      },
+      "literatur_test": 500,
+      "literatur_not": "Li & Roth 2002: train 5452 (train_5500.label), test 500 (TREC_10).",
+      "lisans": "HF kartlari (SetFit/TREC-QC lisans alani yok; CogComp/trec: 'unknown'). Kaynak: Li & Roth 2002 (COLING), UIUC CogComp. Acik lisans yok; akademik + atif.",
+      "atif": "Li & Roth 2002, Learning Question Classifiers, COLING.",
+      "dosyalar": {
+        "labels.json": {
+          "satir": null,
+          "bayt": 157,
+          "sha256": "652ea036f91076978b4c692e753e821b0e78aeb7eb2d34ed3d11be14aa1ca0b0"
+        },
+        "test.jsonl": {
+          "satir": 500,
+          "bayt": 47984,
+          "sha256": "11b9d3eb17c825bbe399484169983e7e9b10690805ad11efbe0834eadda6718e"
+        },
+        "val.jsonl": {
+          "satir": 500,
+          "bayt": 54383,
+          "sha256": "4b440cb87cf2ab16d87d7e2d3cdaaf8ae6529dccccd32222efb95f74c972a472"
+        },
+        "train_pool.jsonl": {
+          "satir": 4869,
+          "bayt": 531573,
+          "sha256": "0336adf332a6db926d60da8b29de49620f54d5206e1125cdcc423eb3c2278cb7"
+        },
+        "unlabeled_2000.jsonl": {
+          "satir": 2000,
+          "bayt": 193732,
+          "sha256": "2816c25529fddc77782ab4b2898fa3b331476da5a8fbbe3c2e4a7383cbc389d2"
+        },
+        "unlabeled_2000_gold.jsonl": {
+          "satir": 2000,
+          "bayt": 218786,
+          "sha256": "66a40ec52dc25736b6bb0239544a3db387cd1b84a2201c136ffeacbe752db934"
+        },
+        "fewshot_8_seed0.jsonl": {
+          "satir": 48,
+          "bayt": 5180,
+          "sha256": "82a0d7f78dcc59f3139063fe858212d1846adf0bc26f9073e530fc1facc49642"
+        },
+        "fewshot_8_seed1.jsonl": {
+          "satir": 48,
+          "bayt": 5034,
+          "sha256": "6e7855e4bed3c289482c248729b175fcea0600c11a67a8197e6ce6609a9aa35a"
+        },
+        "fewshot_8_seed2.jsonl": {
+          "satir": 48,
+          "bayt": 5249,
+          "sha256": "b80252fd9a7bd0254266d88fa2acc7a873339eff6b1463848593b6533e6d0d98"
+        },
+        "fewshot_8_seed3.jsonl": {
+          "satir": 48,
+          "bayt": 4973,
+          "sha256": "0d890cb751b34f314dced56b5b20823f9f8b3d1a2e8f462126bf76fb6ff963f7"
+        },
+        "fewshot_8_seed4.jsonl": {
+          "satir": 48,
+          "bayt": 5024,
+          "sha256": "124d10ed650d488701b57a91afdae400471b6c8e5c9b1c0582effa9dadadf14e"
+        }
+      }
+    },
+    "agnews": {
+      "hf_repo": "SetFit/ag_news",
+      "hf_revision": "ca5ba619eb034211db5f70932b6702efd21e7c73",
+      "label_field_kaynak": "label",
+      "label_text_field_kaynak": "label_text",
+      "labels": {
+        "0": "World",
+        "1": "Sports",
+        "2": "Business",
+        "3": "Sci/Tech"
+      },
+      "label_kodlari": null,
+      "n_classes": 4,
+      "ham_dosyalar": {
+        "train": {
+          "dosya": "train.jsonl",
+          "satir": 120000,
+          "bayt": 33838305,
+          "sha256": "ea432c816ef5219d8bd1e049d63f5e05ad76b35e5efd15420d48a96f15ddaa94",
+          "resmi_sha256": "ea432c816ef5219d8bd1e049d63f5e05ad76b35e5efd15420d48a96f15ddaa94",
+          "resmi_bayt": 33838305,
+          "sha256_eslesme": true,
+          "hf_datasets_server_satir": 120000
+        },
+        "test": {
+          "dosya": "test.jsonl",
+          "satir": 7600,
+          "bayt": 2133843,
+          "sha256": "68290dee715edcb5a28ff1f3fc933ea7649fb0f01263af94411cfec255c55284",
+          "resmi_sha256": "68290dee715edcb5a28ff1f3fc933ea7649fb0f01263af94411cfec255c55284",
+          "resmi_bayt": 2133843,
+          "sha256_eslesme": true,
+          "hf_datasets_server_satir": 7600
+        }
+      },
+      "temiz_train_satir": 119879,
+      "val_n": 500,
+      "val_kural": "min(500, max(300, round(0.1*N_temiz_train))), tabakali, seed=1234",
+      "fewshot_birlesim_benzersiz": 160,
+      "dagilim": {
+        "test": {
+          "counts": {
+            "0": 1900,
+            "1": 1900,
+            "2": 1900,
+            "3": 1900
+          },
+          "imbalance_max_min": 1.0
+        },
+        "val": {
+          "counts": {
+            "0": 125,
+            "1": 125,
+            "2": 125,
+            "3": 125
+          },
+          "imbalance_max_min": 1.0
+        },
+        "train_pool": {
+          "counts": {
+            "0": 29866,
+            "1": 29865,
+            "2": 29844,
+            "3": 29804
+          },
+          "imbalance_max_min": 1.002
+        },
+        "unlabeled_2000_gold": {
+          "counts": {
+            "0": 512,
+            "1": 510,
+            "2": 479,
+            "3": 499
+          },
+          "imbalance_max_min": 1.069
+        },
+        "fewshot_8_seed0": {
+          "counts": {
+            "0": 8,
+            "1": 8,
+            "2": 8,
+            "3": 8
+          },
+          "imbalance_max_min": 1.0
+        },
+        "fewshot_8_seed1": {
+          "counts": {
+            "0": 8,
+            "1": 8,
+            "2": 8,
+            "3": 8
+          },
+          "imbalance_max_min": 1.0
+        },
+        "fewshot_8_seed2": {
+          "counts": {
+            "0": 8,
+            "1": 8,
+            "2": 8,
+            "3": 8
+          },
+          "imbalance_max_min": 1.0
+        },
+        "fewshot_8_seed3": {
+          "counts": {
+            "0": 8,
+            "1": 8,
+            "2": 8,
+            "3": 8
+          },
+          "imbalance_max_min": 1.0
+        },
+        "fewshot_8_seed4": {
+          "counts": {
+            "0": 8,
+            "1": 8,
+            "2": 8,
+            "3": 8
+          },
+          "imbalance_max_min": 1.0
+        }
+      },
+      "sizinti": {
+        "normalizasyon": "text.lower().strip()",
+        "ham_train_bos_metin_cikarilan": 0,
+        "test_bos_metin": 0,
+        "test_ici_tekrar_ornek": 0,
+        "ham_train_kesisim_test_ornek_cikarilan": 7,
+        "ham_train_kesisim_test_benzersiz_metin": 7,
+        "train_ici_tekrar_cikarilan": 86,
+        "train_ici_etiket_catismali_cikarilan_ornek": 28,
+        "train_ici_etiket_catismali_grup": 14,
+        "son_durum": {
+          "train_pool∩test": 0,
+          "val∩test": 0,
+          "train_pool∩val": 0,
+          "fewshot_birlesim∩test": 0,
+          "fewshot_birlesim∩val": 0,
+          "unlabeled∩test": 0,
+          "unlabeled∩val": 0,
+          "unlabeled∩fewshot_birlesim": 0,
+          "fewshot_birlesim⊂train_pool (beklenen=birlesim boyutu)": 160
+        }
+      },
+      "literatur_test": 7600,
+      "literatur_not": "Zhang vd. 2015: train 120000, test 7600 (sinif basina 30000/1900).",
+      "lisans": "HF karti (fancyzhx/ag_news): lisans 'unknown'; kart 'akademik topluluk tarafindan arastirma ... ve ticari olmayan her turlu etkinlik' icin saglandigini belirtir -> TICARI KULLANIM KISITLI kabul edilir. Atif: Zhang vd. 2015.",
+      "atif": "Zhang, Zhao & LeCun 2015, Character-level Convolutional Networks for Text Classification, NeurIPS.",
+      "dosyalar": {
+        "labels.json": {
+          "satir": null,
+          "bayt": 74,
+          "sha256": "21a44d5830e3c8fad963ee7ce040e75ebdd494f14345daf33aece2fa534bc8b8"
+        },
+        "test.jsonl": {
+          "satir": 7600,
+          "bayt": 2168797,
+          "sha256": "7f9b0ea43aae8919d9872b5a75cfa28fc58149d512a269a281b8640b52d7d4fa"
+        },
+        "val.jsonl": {
+          "satir": 500,
+          "bayt": 142906,
+          "sha256": "ea9ead6d81b592d9cae71cc0b92498809c977d2a3cbad415a5959bc81f32d69d"
+        },
+        "train_pool.jsonl": {
+          "satir": 119379,
+          "bayt": 34211496,
+          "sha256": "99277b7d40b87953dacf7d446d306054ae50978d80289514ce99f3e4478c80fa"
+        },
+        "unlabeled_2000.jsonl": {
+          "satir": 2000,
+          "bayt": 560266,
+          "sha256": "53c3aefe684fdf098d821926991ae5622229fc68b8b5c822d894b7ee0ed1ed9a"
+        },
+        "unlabeled_2000_gold.jsonl": {
+          "satir": 2000,
+          "bayt": 567710,
+          "sha256": "c829742730dcc0dd5f7b4bab2ec57c57d957230a80f53f0cdf74a7e6a0d74e08"
+        },
+        "fewshot_8_seed0.jsonl": {
+          "satir": 32,
+          "bayt": 8745,
+          "sha256": "26a3cb0cd35a4067347ea7892d7481bc272a94217ec5ae9f690628437c7782eb"
+        },
+        "fewshot_8_seed1.jsonl": {
+          "satir": 32,
+          "bayt": 8766,
+          "sha256": "f4ab6839843e2c79cc14890aaf4bffea509fa0c60f609bb61c2750580be79c2d"
+        },
+        "fewshot_8_seed2.jsonl": {
+          "satir": 32,
+          "bayt": 8923,
+          "sha256": "dee3f82a82a1f1e261e9e2698d6a6e60cd79b9c49fb344397416ae27489d1916"
+        },
+        "fewshot_8_seed3.jsonl": {
+          "satir": 32,
+          "bayt": 8879,
+          "sha256": "0fbe1d87f141047991d5bd67b145509fc33ea90f92f3844462b971d3cd48d530"
+        },
+        "fewshot_8_seed4.jsonl": {
+          "satir": 32,
+          "bayt": 8707,
+          "sha256": "30196e37b93432d1d9a935197fc04ce3b3a64cd57083647007d5cd52d20fee61"
+        }
+      }
+    }
+  },
+  "belirsizlikler": [
+    "Lisanslar: dört setin HF kartında da açık lisans yok ('unknown' / alan yok). Akademik bildiri kullanımı yaygın ve atıfla yapılır; AG News kartı ticari olmayan kullanım ifade eder. Ticari kullanım iddiası yapılmaz.",
+    "SetFit makalesinde SST-2 ve TREC-QC 'geliştirme' setleridir (SetFit hiperparametreleri bunlarda seçilmiş) → bu iki sette SetFit lehine hafif iyimserlik olası; makalede belirtilmeli. SetFit makalesi TREC'i 50 ince sınıfla kullanır; biz 6 kaba sınıf kullanıyoruz (sayılar doğrudan karşılaştırılamaz).",
+    "SetFit makalesi 10 rastgele eğitim bölmesi kullanır; bu çalışma 5 (seed 0–4, konu kartı kısıtı).",
+    "CR'nin resmî test bölmesi yoktur; SetFit/SentEval-CR'nin rastgele %20 testi kullanıldı (başka çalışmaların CR sayıları farklı bölmelere/10-kat CV'ye dayanabilir).",
+    "Sızıntı denetimi yalnız tam normalize metin eşleşmesidir (lower+strip); yakın-kopya (paraphrase, noktalama farkı) tespit edilmez.",
+    "Sıfır-atış LLM (Qwen2.5-1.5B) ön-eğitim verisinde bu kamuya açık test kümelerini görmüş olabilir (veri kontaminasyonu); doğrulanamaz, makalede sınırlılık olarak yazılmalı."
+  ]
+}

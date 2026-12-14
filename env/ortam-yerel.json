@@ -1,0 +1,49 @@
+{
+  "zaman": "2026-10-18T00:37:21",
+  "makine": "<HOST>",
+  "os": "Windows 10 (AMD64)",
+  "python": "3.11.17",
+  "python_yolu": "<HOME>\\AppData\\Local\\dz\\1-9\\.venv\\Scripts\\python.exe",
+  "gpu": {
+    "nvidia_smi": false,
+    "gpular": [],
+    "surucu": null,
+    "cuda_surucu": null
+  },
+  "torch": {
+    "kurulu": true,
+    "surum": "2.14.1+cpu",
+    "cuda_derlenmis": null,
+    "cuda_kullanilabilir": false,
+    "mps": false
+  },
+  "kaynak": {
+    "ram_gb": 31.7,
+    "ram_bos_gb": 19.1,
+    "disk_bos_gb": 378.1
+  },
+  "paketler": {
+    "torch": "2.14.1+cpu",
+    "transformers": "5.20.1",
+    "datasets": "5.1.0",
+    "sklearn": "1.9.1",
+    "numpy": "2.4.6",
+    "pandas": "3.0.6",
+    "scipy": "1.17.1",
+    "setfit": "1.2.0",
+    "sentence_transformers": "6.1.0"
+  },
+  "araclar": {
+    "git": false,
+    "uv": false,
+    "conda": false,
+    "pip": true,
+    "ssh": true,
+    "nvcc": false,
+    "docker": false
+  },
+  "karar": {
+    "cikis_kodu": 10,
+    "ozet": "GPU YOK — bu makinede yalnız CPU-uygun konular (konu_sec.py list --gpu-yok); GPU isteyen konu için hesaplama-hedefi.md menüsü (C uzak / D Colab / E konu değiştir)"
+  }
+}

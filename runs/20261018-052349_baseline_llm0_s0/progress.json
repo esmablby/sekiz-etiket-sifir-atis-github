@@ -1,0 +1,7 @@
+{
+  "adim": 1801,
+  "set": "agnews",
+  "asama": "degerlendirme",
+  "val_acc": 0.572,
+  "val_sans_ustu": 0.32199999999999995
+}

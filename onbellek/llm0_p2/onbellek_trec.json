@@ -1,0 +1,87 @@
+{
+  "set": "trec",
+  "tamam": true,
+  "imza": {
+    "model_rev": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "prompt_sha256": "73a16980f4bf0f9e8d0ab322a862271c731d5378982ce9d75fcf26f329820097",
+    "batch": 8,
+    "dtype": "float32",
+    "limit_val": 0,
+    "limit_u": 100,
+    "neg_n": 400,
+    "girdi_sha256": {
+      "val": "1ac44c550602cfb459f73760c4efc88db75bfe17987e0c66596cdc902b7ca165",
+      "u2000": "ac969bab6fda412e104fb6dad17af1a892acd16766381a8b13ebe92551322dfc",
+      "icerikserbest": "e49f26f59983d44a4778c98f313624d76528187e376c52255b4682558d9f7116"
+    }
+  },
+  "sureler_sn": {
+    "val": 2610.458,
+    "u2000": 527.991,
+    "icerikserbest": 15.865
+  },
+  "puanlama": "toplam log-olasılık (çok jetonlu etiket var)",
+  "etiketler": [
+    "description and abstract concepts",
+    "entities",
+    "abbreviation",
+    "human beings",
+    "numeric values",
+    "locations"
+  ],
+  "verbalizer": [
+    "Description",
+    "Entity",
+    "Abbreviation",
+    "Person",
+    "Number",
+    "Location"
+  ],
+  "etiket_jeton_ids": [
+    [
+      5009
+    ],
+    [
+      3030
+    ],
+    [
+      80219,
+      7282,
+      7101
+    ],
+    [
+      10680
+    ],
+    [
+      2833
+    ],
+    [
+      4707
+    ]
+  ],
+  "n": {
+    "val": 500,
+    "u2000": 100,
+    "icerikserbest": 3
+  },
+  "dosya_sha256": {
+    "logp_trec_val.npy": "170bd3f80dd54d6c25da0bbd24b037fa529744ea855de7d49af467d880d65e45",
+    "idx_trec_val.npy": "44e9deb4b77534cc2039f5307edb9c19f72ed3d315538db870cd4d582e01e187",
+    "logp_trec_u100.npy": "62977f9d39cd9159300a2e5e666377b7d0ec0249d74e065db9201d14bb027c9a",
+    "idx_trec_u100.npy": "aef84747b1905539e2dde4baf4d7f37a7d03ef2b6950d6898c5e9ab3456b2a1d",
+    "logp_trec_icerikserbest.npy": "84a0abc523914c05b84ebb632ec5a21d864ba0b28e864b8ddcdb27e23e63d193",
+    "idx_trec_icerikserbest.npy": "eed7c944a674e7e9a3f4baf8393c37b9f169123e13a884a08b151a39da2adef5"
+  },
+  "u2000_dosya_sha256": "2816c25529fddc77782ab4b2898fa3b331476da5a8fbbe3c2e4a7383cbc389d2",
+  "val_dosya_sha256": "4b440cb87cf2ab16d87d7e2d3cdaaf8ae6529dccccd32222efb95f74c972a472",
+  "val_argmax_ebeveyn_uyum": 0.818,
+  "val_prob_maxfark_ebeveyn": 0.8584961547061779,
+  "ebeveyn_run": "20261018-052349_baseline_llm0_s0",
+  "olusturan_run": "20261018-213451_H05_prompt_v2_s0",
+  "icerik_serbest": [
+    "N/A",
+    "",
+    "[MASK]"
+  ],
+  "neg_kontrol": null
+}

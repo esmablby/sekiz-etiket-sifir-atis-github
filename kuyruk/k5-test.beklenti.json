@@ -1,0 +1,1459 @@
+{
+  "_aciklama": "ÖN-KAYIT (2026-10-19, deney-yurutucu, K5 test kuyruğu): kuyruk k5-test başlatılmadan ÖNCE, test kilidi AÇILMADAN yazıldı; koşum sonrası değiştirilmez. TEST ETİKETİ DİSİPLİNİ: (1) Aşama 1 (duman) ve aşama 2 (ön-uçuş) test etiketine DOKUNMAZ: tahminler etiketsiz data/<set>/test_metin.jsonl'dan (yalnız 'text'; varyantlar/K5_test/test_hazirla.py, sha256 test_metin_manifest.json) üretilir, data/<set>/test.jsonl hiç açılmaz (--test-etiket 0; audit hook metriği denetim_etiketli_testjsonl_erisim = 0 ve k5_etiket_okundu = 0 bu iki aşamanın kapı kuralıdır). Bu aşamalar yalnız VAL yeniden-üretimini (val preds ↔ aşama-3 ebeveyn preds / val önbelleği) ve etiketsiz test-metni boru hattını (sonlu olasılık, tahmin dağılımı/tek-etiket yığılması, ckpt kaydet-yükle eşitliği) sınar; hiçbir test doğruluğu hesaplanmaz. (2) Test etiketini okuyan İLK VE TEK koşumlar aşama-3 satırlarıdır (--test-etiket 1); onlarda da test.jsonl yalnız bütün tahminler diske yazıldıktan sonra açılır (denetim_etiketli_testjsonl_erisim_tahmin_sonu = 0). (3) AG alt1000 test açılmadan, tabakasız (etiket okunmadan) seed 1234 ile seçildi ve donduruldu: data/agnews/test_alt1000_idx.json sha256 0e7a7a6c7cf4877f1abe99169fe43147dac1b3f1932bd8bc99b3f93d16e003e3. (4) Aşama-3 kapısını kuyruk koşmaz (son aşama); şef elle beklenti_kontrol.py --asama 3 çalıştırır. Aşama-3 test bantlarının ihlali İNCELE demektir (sızıntı/protokol/yeniden-üretim teşhisi), SONUÇ YİNE RAPORLANIR: test bir kez açıldı, teste bakıp yeniden koşum/ayar YASAK (dongu-pipeline K5.2). Kaynaklar: orkestrasyon_durumu.md 2026-10-19 03:20 K4→K5 kararı, sonuclar/tahlil-tur2.md §6, sonuclar/k5-test-plani.md.",
+  "_bant_yontemi": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json). z=3 seçimi: tek koşum başına ~%0.3 yanlış alarm; val→test dağılım kayması bu modele dahil DEĞİL (kayma = bulgu, İNCELE).",
+  "_anahtar_notu": "ikincil_aralik metriği taşıyan HER koşuma uygulanır → doğruluk bantları kola özgü kopyalar üzerinden: sf_, h03_, h01_, llm1_, p2_..p5_ (k5_ortak.kol_kopya). Genel test_acc_* kuralları yalnız şans/KIRMIZI tavanı.",
+  "_sure_tahmini": "aşama 1 ≈ 0.25 sa, aşama 2 ≈ 1.2 sa, aşama 3 ≈ 21.1 sa (SF 5×41 dk, H03 5×34 dk, v1 5.6 sa, H01 <1 dk, v3 1.3, v5 1.5, v4 1.8, v2 4.7 sa) → toplam ≈ 22.5 CPU-sa",
+  "metrik": "val_acc_ort",
+  "yon": "max",
+  "asama": {
+    "1": {
+      "aciklama": "DUMAN (etiketsiz): SF s0 sst2 + H03 s0 sst2 (tam eğitim, tam val, test metni 20) · LLM v1 (val 8/set, test metni 8/set → onbellek/k5_duman/a1_v1) · H01 k0 (a1 önbelleği) · v2 (çok-jetonlu yol; val 4, test 4, AG alt1000 yolu).",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "aralik",
+          "alt": 0.0,
+          "ust": 1.0,
+          "kaynak": "metrik tanımı"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 5
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "denetim_etiketli_testjsonl_erisim_tahmin_sonu",
+          "alt": 0,
+          "ust": 0,
+          "kaynak": "K5 test disiplini: bütün tahminler data/<set>/test_metin.jsonl'dan (etiketsiz) üretilir; test.jsonl (etiketli) tahminler bitmeden açılmaz (audit hook)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "sf_valrep_uyum_min",
+          "alt": 0.99,
+          "ust": 1.0,
+          "kaynak": "şef K5 kapsamı (SF ≥ 0.99); ölçülen determinizm: k3-baseline aşama 1/2 vs aşama 3 s0 val preds 500/301/500/500 bit-aynı, maxdp 0"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "h03_valrep_uyum_min",
+          "alt": 0.99,
+          "ust": 1.0,
+          "kaynak": "aynı; tur1 H03 s0 aşama 2 vs 3: 100/100 × 4 set, maxdp 1e-6"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "llm1_valrep_uyum_min",
+          "alt": 1.0,
+          "ust": 1.0,
+          "kaynak": "şef K5 kapsamı (LLM 1.0); tur1-alt1 val argmax uyumu 1.0000, tur2 G1 1.000"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p2_valrep_uyum_min",
+          "alt": 1.0,
+          "ust": 1.0,
+          "kaynak": "aynı (H05 G1)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p3_valrep_uyum_min",
+          "alt": 1.0,
+          "ust": 1.0,
+          "kaynak": "aynı"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p4_valrep_uyum_min",
+          "alt": 1.0,
+          "ust": 1.0,
+          "kaynak": "aynı"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p5_valrep_uyum_min",
+          "alt": 1.0,
+          "ust": 1.0,
+          "kaynak": "aynı"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "h01_valrep_uyum_min",
+          "alt": 1.0,
+          "ust": 1.0,
+          "kaynak": "H01 son-işlem deterministik (aynı önbellek, aynı önsel)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "llm1_valrep_maxdlogp",
+          "alt": 0.0,
+          "ust": 0.001,
+          "kaynak": "tur2 _g1_notu: toplu-iş bileşimi farkı ≤ 1.34e-4 gözlendi; argmax uyumu asıl ölçüt, 1e-3 üstü = puanlama yolu farkı"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p2_valrep_maxdlogp",
+          "alt": 0.0,
+          "ust": 0.001,
+          "kaynak": "aynı"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p3_valrep_maxdlogp",
+          "alt": 0.0,
+          "ust": 0.001,
+          "kaynak": "aynı"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p4_valrep_maxdlogp",
+          "alt": 0.0,
+          "ust": 0.001,
+          "kaynak": "aynı"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p5_valrep_maxdlogp",
+          "alt": 0.0,
+          "ust": 0.001,
+          "kaynak": "aynı"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "ckpt_yeniden_yukleme_maxdp",
+          "alt": 0.0,
+          "ust": 1e-06,
+          "kaynak": "kaydedilen model = değerlendirilen model (duman: 0.0)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "k5_kanca_maxfark",
+          "alt": 0.0,
+          "ust": 1e-05,
+          "kaynak": "yakalanan model = rakip kodunun değerlendirdiği model (duman: 2.7e-7, batch 8 vs 64)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "denetim_gold_dosya_erisim",
+          "alt": 0,
+          "ust": 0,
+          "kaynak": "H03.md Sızıntı (hibrit_kos audit hook)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "testmetin_proba_sonlu_sst2",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "mekanik: sonlu olasılık"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "testmetin_proba_sonlu_cr",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "mekanik: sonlu olasılık"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "testmetin_proba_sonlu_trec",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "mekanik: sonlu olasılık"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "testmetin_proba_sonlu_agnews",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "mekanik: sonlu olasılık"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "testmetin_logp_sonlu_sst2",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "mekanik: sonlu log-olasılık"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "testmetin_logp_sonlu_cr",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "mekanik: sonlu log-olasılık"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "testmetin_logp_sonlu_trec",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "mekanik: sonlu log-olasılık"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "testmetin_logp_sonlu_agnews",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "mekanik: sonlu log-olasılık"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "denetim_etiketli_testjsonl_erisim",
+          "alt": 0,
+          "ust": 0,
+          "kaynak": "ŞEF TALİMATI: aşama 1–2 test etiketine DOKUNMAZ (test.jsonl hiç açılmaz)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "k5_etiket_okundu",
+          "alt": 0,
+          "ust": 0,
+          "kaynak": "aynı"
+        }
+      ]
+    },
+    "2": {
+      "aciklama": "ÖN-UÇUŞ (etiketsiz, bütün kollar): SF s0,s1 ve H03 s0,s1 (cr,trec; tam eğitim, tam val, test metni 100/set) · LLM v1 (val 50/set, test metni 25/set → a2) · H01 k0,k1 · v3, v5, v4, v2 (val 12/set, test metni 25/set, AG alt1000 yolu).",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "farkli_seedler_farkli"
+        },
+        {
+          "tur": "aralik",
+          "alt": 0.0,
+          "ust": 1.0,
+          "kaynak": "metrik tanımı"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 11
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "denetim_etiketli_testjsonl_erisim_tahmin_sonu",
+          "alt": 0,
+          "ust": 0,
+          "kaynak": "K5 test disiplini: bütün tahminler data/<set>/test_metin.jsonl'dan (etiketsiz) üretilir; test.jsonl (etiketli) tahminler bitmeden açılmaz (audit hook)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "sf_valrep_uyum_min",
+          "alt": 0.99,
+          "ust": 1.0,
+          "kaynak": "şef K5 kapsamı (SF ≥ 0.99); ölçülen determinizm: k3-baseline aşama 1/2 vs aşama 3 s0 val preds 500/301/500/500 bit-aynı, maxdp 0"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "h03_valrep_uyum_min",
+          "alt": 0.99,
+          "ust": 1.0,
+          "kaynak": "aynı; tur1 H03 s0 aşama 2 vs 3: 100/100 × 4 set, maxdp 1e-6"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "llm1_valrep_uyum_min",
+          "alt": 1.0,
+          "ust": 1.0,
+          "kaynak": "şef K5 kapsamı (LLM 1.0); tur1-alt1 val argmax uyumu 1.0000, tur2 G1 1.000"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p2_valrep_uyum_min",
+          "alt": 1.0,
+          "ust": 1.0,
+          "kaynak": "aynı (H05 G1)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p3_valrep_uyum_min",
+          "alt": 1.0,
+          "ust": 1.0,
+          "kaynak": "aynı"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p4_valrep_uyum_min",
+          "alt": 1.0,
+          "ust": 1.0,
+          "kaynak": "aynı"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p5_valrep_uyum_min",
+          "alt": 1.0,
+          "ust": 1.0,
+          "kaynak": "aynı"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "h01_valrep_uyum_min",
+          "alt": 1.0,
+          "ust": 1.0,
+          "kaynak": "H01 son-işlem deterministik (aynı önbellek, aynı önsel)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "llm1_valrep_maxdlogp",
+          "alt": 0.0,
+          "ust": 0.001,
+          "kaynak": "tur2 _g1_notu: toplu-iş bileşimi farkı ≤ 1.34e-4 gözlendi; argmax uyumu asıl ölçüt, 1e-3 üstü = puanlama yolu farkı"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p2_valrep_maxdlogp",
+          "alt": 0.0,
+          "ust": 0.001,
+          "kaynak": "aynı"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p3_valrep_maxdlogp",
+          "alt": 0.0,
+          "ust": 0.001,
+          "kaynak": "aynı"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p4_valrep_maxdlogp",
+          "alt": 0.0,
+          "ust": 0.001,
+          "kaynak": "aynı"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p5_valrep_maxdlogp",
+          "alt": 0.0,
+          "ust": 0.001,
+          "kaynak": "aynı"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "ckpt_yeniden_yukleme_maxdp",
+          "alt": 0.0,
+          "ust": 1e-06,
+          "kaynak": "kaydedilen model = değerlendirilen model (duman: 0.0)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "k5_kanca_maxfark",
+          "alt": 0.0,
+          "ust": 1e-05,
+          "kaynak": "yakalanan model = rakip kodunun değerlendirdiği model (duman: 2.7e-7, batch 8 vs 64)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "denetim_gold_dosya_erisim",
+          "alt": 0,
+          "ust": 0,
+          "kaynak": "H03.md Sızıntı (hibrit_kos audit hook)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "testmetin_proba_sonlu_sst2",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "mekanik: sonlu olasılık"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "testmetin_proba_sonlu_cr",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "mekanik: sonlu olasılık"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "testmetin_proba_sonlu_trec",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "mekanik: sonlu olasılık"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "testmetin_proba_sonlu_agnews",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "mekanik: sonlu olasılık"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "testmetin_logp_sonlu_sst2",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "mekanik: sonlu log-olasılık"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "testmetin_logp_sonlu_cr",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "mekanik: sonlu log-olasılık"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "testmetin_logp_sonlu_trec",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "mekanik: sonlu log-olasılık"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "testmetin_logp_sonlu_agnews",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "mekanik: sonlu log-olasılık"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "denetim_etiketli_testjsonl_erisim",
+          "alt": 0,
+          "ust": 0,
+          "kaynak": "ŞEF TALİMATI: aşama 1–2 test etiketine DOKUNMAZ (test.jsonl hiç açılmaz)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "k5_etiket_okundu",
+          "alt": 0,
+          "ust": 0,
+          "kaynak": "aynı"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "testmetin_cogunluk_orani_sst2",
+          "alt": 0.0,
+          "ust": 0.95,
+          "kaynak": "tek-etiket yığılması (tur2 beklentisiyle aynı eşik; k3-baseline aşama-2 arızası 0.98); etiketsiz tahmin dağılımı, n ≥ 25"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "testmetin_cogunluk_orani_cr",
+          "alt": 0.0,
+          "ust": 0.95,
+          "kaynak": "tek-etiket yığılması (tur2 beklentisiyle aynı eşik; k3-baseline aşama-2 arızası 0.98); etiketsiz tahmin dağılımı, n ≥ 25"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "testmetin_cogunluk_orani_trec",
+          "alt": 0.0,
+          "ust": 0.95,
+          "kaynak": "tek-etiket yığılması (tur2 beklentisiyle aynı eşik; k3-baseline aşama-2 arızası 0.98); etiketsiz tahmin dağılımı, n ≥ 25"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "testmetin_cogunluk_orani_agnews",
+          "alt": 0.0,
+          "ust": 0.95,
+          "kaynak": "tek-etiket yığılması (tur2 beklentisiyle aynı eşik; k3-baseline aşama-2 arızası 0.98); etiketsiz tahmin dağılımı, n ≥ 25"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "kal_testmetin_cogunluk_orani_sst2",
+          "alt": 0.0,
+          "ust": 0.95,
+          "kaynak": "aynı (kalibre)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "kal_testmetin_cogunluk_orani_cr",
+          "alt": 0.0,
+          "ust": 0.95,
+          "kaynak": "aynı (kalibre)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "kal_testmetin_cogunluk_orani_trec",
+          "alt": 0.0,
+          "ust": 0.95,
+          "kaynak": "aynı (kalibre)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "kal_testmetin_cogunluk_orani_agnews",
+          "alt": 0.0,
+          "ust": 0.95,
+          "kaynak": "aynı (kalibre)"
+        }
+      ]
+    },
+    "3": {
+      "aciklama": "TAM TEST (test etiketini okuyan ilk ve tek koşumlar): SF-8 s0–s4 → H03 s0–s4 → LLM v1 tam test (önbellek onbellek/llm0_test) → H01 k0–k4 (son-işlem) → v3, v5, v4, v2 (SST-2/CR/TREC tam + AG alt1000; önbellek onbellek/llm0_p{k}_test). Kapı şef tarafından elle; ihlal = İNCELE, sonuç raporlanır.",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "farkli_seedler_farkli"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 20
+        },
+        {
+          "tur": "aralik",
+          "varyant": "baseline_setfit-test",
+          "alt": 0.8336,
+          "ust": 0.8536,
+          "kaynak": "val yeniden-üretim: aşama-3 baseline_setfit val_acc_ort 0.8436; uyum ≥ 0.99 → |Δ| ≤ 0.01"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "H03_sifir_etiket_pl8-test",
+          "alt": 0.7998,
+          "ust": 0.8198,
+          "kaynak": "val yeniden-üretim: tur1 H03 val_acc_ort 0.8098 ± 0.01"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "H01_llm_kalib_u400-test",
+          "alt": 0.782,
+          "ust": 0.802,
+          "kaynak": "val yeniden-üretim: tur1 H01 val_acc_ort 0.7920 ± 0.01"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "baseline_llm0-test",
+          "alt": 0.404,
+          "ust": 0.95,
+          "kaynak": "val_acc_ort burada val'in tabakalı 100/set alt kümesi (yeniden-üretim denetimi); sağlık bandı (şans+0.05 ortalaması / KIRMIZI). Kesin denetim valrep_uyum = 1.0"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "H05_prompt_v2-test",
+          "alt": 0.404,
+          "ust": 0.95,
+          "kaynak": "aynı (50/set alt küme)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "H05_prompt_v3-test",
+          "alt": 0.404,
+          "ust": 0.95,
+          "kaynak": "aynı (50/set alt küme)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "H05_prompt_v4-test",
+          "alt": 0.404,
+          "ust": 0.95,
+          "kaynak": "aynı (50/set alt küme)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "H05_prompt_v5-test",
+          "alt": 0.404,
+          "ust": 0.95,
+          "kaynak": "aynı (50/set alt küme)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "denetim_etiketli_testjsonl_erisim_tahmin_sonu",
+          "alt": 0,
+          "ust": 0,
+          "kaynak": "K5 test disiplini: bütün tahminler data/<set>/test_metin.jsonl'dan (etiketsiz) üretilir; test.jsonl (etiketli) tahminler bitmeden açılmaz (audit hook)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "sf_valrep_uyum_min",
+          "alt": 0.99,
+          "ust": 1.0,
+          "kaynak": "şef K5 kapsamı (SF ≥ 0.99); ölçülen determinizm: k3-baseline aşama 1/2 vs aşama 3 s0 val preds 500/301/500/500 bit-aynı, maxdp 0"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "h03_valrep_uyum_min",
+          "alt": 0.99,
+          "ust": 1.0,
+          "kaynak": "aynı; tur1 H03 s0 aşama 2 vs 3: 100/100 × 4 set, maxdp 1e-6"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "llm1_valrep_uyum_min",
+          "alt": 1.0,
+          "ust": 1.0,
+          "kaynak": "şef K5 kapsamı (LLM 1.0); tur1-alt1 val argmax uyumu 1.0000, tur2 G1 1.000"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p2_valrep_uyum_min",
+          "alt": 1.0,
+          "ust": 1.0,
+          "kaynak": "aynı (H05 G1)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p3_valrep_uyum_min",
+          "alt": 1.0,
+          "ust": 1.0,
+          "kaynak": "aynı"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p4_valrep_uyum_min",
+          "alt": 1.0,
+          "ust": 1.0,
+          "kaynak": "aynı"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p5_valrep_uyum_min",
+          "alt": 1.0,
+          "ust": 1.0,
+          "kaynak": "aynı"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "h01_valrep_uyum_min",
+          "alt": 1.0,
+          "ust": 1.0,
+          "kaynak": "H01 son-işlem deterministik (aynı önbellek, aynı önsel)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "llm1_valrep_maxdlogp",
+          "alt": 0.0,
+          "ust": 0.001,
+          "kaynak": "tur2 _g1_notu: toplu-iş bileşimi farkı ≤ 1.34e-4 gözlendi; argmax uyumu asıl ölçüt, 1e-3 üstü = puanlama yolu farkı"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p2_valrep_maxdlogp",
+          "alt": 0.0,
+          "ust": 0.001,
+          "kaynak": "aynı"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p3_valrep_maxdlogp",
+          "alt": 0.0,
+          "ust": 0.001,
+          "kaynak": "aynı"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p4_valrep_maxdlogp",
+          "alt": 0.0,
+          "ust": 0.001,
+          "kaynak": "aynı"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p5_valrep_maxdlogp",
+          "alt": 0.0,
+          "ust": 0.001,
+          "kaynak": "aynı"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "ckpt_yeniden_yukleme_maxdp",
+          "alt": 0.0,
+          "ust": 1e-06,
+          "kaynak": "kaydedilen model = değerlendirilen model (duman: 0.0)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "k5_kanca_maxfark",
+          "alt": 0.0,
+          "ust": 1e-05,
+          "kaynak": "yakalanan model = rakip kodunun değerlendirdiği model (duman: 2.7e-7, batch 8 vs 64)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "denetim_gold_dosya_erisim",
+          "alt": 0,
+          "ust": 0,
+          "kaynak": "H03.md Sızıntı (hibrit_kos audit hook)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "testmetin_proba_sonlu_sst2",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "mekanik: sonlu olasılık"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "testmetin_proba_sonlu_cr",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "mekanik: sonlu olasılık"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "testmetin_proba_sonlu_trec",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "mekanik: sonlu olasılık"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "testmetin_proba_sonlu_agnews",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "mekanik: sonlu olasılık"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "testmetin_logp_sonlu_sst2",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "mekanik: sonlu log-olasılık"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "testmetin_logp_sonlu_cr",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "mekanik: sonlu log-olasılık"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "testmetin_logp_sonlu_trec",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "mekanik: sonlu log-olasılık"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "testmetin_logp_sonlu_agnews",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "mekanik: sonlu log-olasılık"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "testmetin_cogunluk_orani_sst2",
+          "alt": 0.0,
+          "ust": 0.95,
+          "kaynak": "tek-etiket yığılması (tur2 beklentisiyle aynı eşik; k3-baseline aşama-2 arızası 0.98); etiketsiz tahmin dağılımı, n ≥ 25"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "testmetin_cogunluk_orani_cr",
+          "alt": 0.0,
+          "ust": 0.95,
+          "kaynak": "tek-etiket yığılması (tur2 beklentisiyle aynı eşik; k3-baseline aşama-2 arızası 0.98); etiketsiz tahmin dağılımı, n ≥ 25"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "testmetin_cogunluk_orani_trec",
+          "alt": 0.0,
+          "ust": 0.95,
+          "kaynak": "tek-etiket yığılması (tur2 beklentisiyle aynı eşik; k3-baseline aşama-2 arızası 0.98); etiketsiz tahmin dağılımı, n ≥ 25"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "testmetin_cogunluk_orani_agnews",
+          "alt": 0.0,
+          "ust": 0.95,
+          "kaynak": "tek-etiket yığılması (tur2 beklentisiyle aynı eşik; k3-baseline aşama-2 arızası 0.98); etiketsiz tahmin dağılımı, n ≥ 25"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "kal_testmetin_cogunluk_orani_sst2",
+          "alt": 0.0,
+          "ust": 0.95,
+          "kaynak": "aynı (kalibre)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "kal_testmetin_cogunluk_orani_cr",
+          "alt": 0.0,
+          "ust": 0.95,
+          "kaynak": "aynı (kalibre)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "kal_testmetin_cogunluk_orani_trec",
+          "alt": 0.0,
+          "ust": 0.95,
+          "kaynak": "aynı (kalibre)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "kal_testmetin_cogunluk_orani_agnews",
+          "alt": 0.0,
+          "ust": 0.95,
+          "kaynak": "aynı (kalibre)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "denetim_etiketli_testjsonl_erisim",
+          "alt": 1,
+          "ust": 4,
+          "kaynak": "aşama 3: test.jsonl yalnız metrik için, set başına bir kez (audit hook benzersiz yol sayar; 4 set → 4, tek set → 1)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "k5_etiket_okundu",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "aşama 3 tam test"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "test_acc_sst2",
+          "alt": 0.5,
+          "ust": 0.95,
+          "kaynak": "şans / KIRMIZI tam-FT tavanı (tur1–2 kartlarıyla aynı: SST-2 0.950, CR 0.924, TREC 0.974, AG 0.938)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "kal_test_acc_sst2",
+          "alt": 0.5,
+          "ust": 0.95,
+          "kaynak": "aynı (kalibre)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "test_cogunluk_orani_sst2",
+          "alt": 0.0,
+          "ust": 0.95,
+          "kaynak": "tek-etiket yığılması (tur2 ile aynı)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "kal_test_cogunluk_orani_sst2",
+          "alt": 0.0,
+          "ust": 0.95,
+          "kaynak": "aynı"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "test_acc_cr",
+          "alt": 0.5,
+          "ust": 0.924,
+          "kaynak": "şans / KIRMIZI tam-FT tavanı (tur1–2 kartlarıyla aynı: SST-2 0.950, CR 0.924, TREC 0.974, AG 0.938)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "kal_test_acc_cr",
+          "alt": 0.5,
+          "ust": 0.924,
+          "kaynak": "aynı (kalibre)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "test_cogunluk_orani_cr",
+          "alt": 0.0,
+          "ust": 0.95,
+          "kaynak": "tek-etiket yığılması (tur2 ile aynı)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "kal_test_cogunluk_orani_cr",
+          "alt": 0.0,
+          "ust": 0.95,
+          "kaynak": "aynı"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "test_acc_trec",
+          "alt": 0.16666666666666666,
+          "ust": 0.974,
+          "kaynak": "şans / KIRMIZI tam-FT tavanı (tur1–2 kartlarıyla aynı: SST-2 0.950, CR 0.924, TREC 0.974, AG 0.938)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "kal_test_acc_trec",
+          "alt": 0.16666666666666666,
+          "ust": 0.974,
+          "kaynak": "aynı (kalibre)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "test_cogunluk_orani_trec",
+          "alt": 0.0,
+          "ust": 0.95,
+          "kaynak": "tek-etiket yığılması (tur2 ile aynı)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "kal_test_cogunluk_orani_trec",
+          "alt": 0.0,
+          "ust": 0.95,
+          "kaynak": "aynı"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "test_acc_agnews",
+          "alt": 0.25,
+          "ust": 0.938,
+          "kaynak": "şans / KIRMIZI tam-FT tavanı (tur1–2 kartlarıyla aynı: SST-2 0.950, CR 0.924, TREC 0.974, AG 0.938)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "kal_test_acc_agnews",
+          "alt": 0.25,
+          "ust": 0.938,
+          "kaynak": "aynı (kalibre)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "test_cogunluk_orani_agnews",
+          "alt": 0.0,
+          "ust": 0.95,
+          "kaynak": "tek-etiket yığılması (tur2 ile aynı)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "kal_test_cogunluk_orani_agnews",
+          "alt": 0.0,
+          "ust": 0.95,
+          "kaynak": "aynı"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "test_acc_agnews_alt1000",
+          "alt": 0.25,
+          "ust": 0.938,
+          "kaynak": "şans / KIRMIZI AG"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "kal_test_acc_agnews_alt1000",
+          "alt": 0.25,
+          "ust": 0.938,
+          "kaynak": "aynı"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "test_cogunluk_orani_agnews_alt1000",
+          "alt": 0.0,
+          "ust": 0.95,
+          "kaynak": "yığılma"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "kal_test_cogunluk_orani_agnews_alt1000",
+          "alt": 0.0,
+          "ust": 0.95,
+          "kaynak": "yığılma"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "sf_test_acc_sst2",
+          "alt": 0.7335,
+          "ust": 0.95,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val SF sst2 = 0.874 (σ 0.0399, n 5)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "sf_test_acc_cr",
+          "alt": 0.8157,
+          "ust": 0.924,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val SF cr = 0.887 (σ 0.0091, n 5)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "sf_test_acc_trec",
+          "alt": 0.6727,
+          "ust": 0.8601,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val SF trec = 0.7664 (σ 0.0147, n 5)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "sf_test_acc_agnews",
+          "alt": 0.7269,
+          "ust": 0.938,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val SF agnews = 0.8468 (σ 0.0332, n 5)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "sf_test_acc_ort",
+          "alt": 0.7805,
+          "ust": 0.9066,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val ort 0.8436 ± 0.0166"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "sf_test_acc_agnews_alt1000",
+          "alt": 0.7227,
+          "ust": 0.938,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); n_test 1000"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "h03_test_acc_sst2",
+          "alt": 0.7991,
+          "ust": 0.9481,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val H03 sst2 = 0.8736 (σ 0.0167, n 5)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "h03_test_acc_cr",
+          "alt": 0.7632,
+          "ust": 0.924,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val H03 cr = 0.8771 (σ 0.028, n 5)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "h03_test_acc_trec",
+          "alt": 0.5138,
+          "ust": 0.7254,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val H03 trec = 0.6196 (σ 0.0158, n 5)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "h03_test_acc_agnews",
+          "alt": 0.8192,
+          "ust": 0.9184,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val H03 agnews = 0.8688 (σ 0.005, n 5)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "h03_test_acc_ort",
+          "alt": 0.758,
+          "ust": 0.8616,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val ort 0.8098 ± 0.0121"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "h03_test_acc_agnews_alt1000",
+          "alt": 0.8109,
+          "ust": 0.9267,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); n_test 1000"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "h01_test_acc_sst2",
+          "alt": 0.8072,
+          "ust": 0.9128,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val H01 sst2 = 0.86 (σ 0.0014, n 5)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "h01_test_acc_cr",
+          "alt": 0.7433,
+          "ust": 0.9059,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val H01 cr = 0.8246 (σ 0.0072, n 5)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "h01_test_acc_trec",
+          "alt": 0.5322,
+          "ust": 0.7254,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val H01 trec = 0.6288 (σ 0.0092, n 5)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "h01_test_acc_agnews",
+          "alt": 0.8033,
+          "ust": 0.9063,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val H01 agnews = 0.8548 (σ 0.005, n 5)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "h01_test_acc_ort",
+          "alt": 0.7555,
+          "ust": 0.8286,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val ort 0.792 ± 0.0032"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "h01_test_acc_agnews_alt1000",
+          "alt": 0.7946,
+          "ust": 0.915,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); n_test 1000"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "h01_test_ham_acc_sst2",
+          "alt": 0.7151,
+          "ust": 0.8409,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val v1_ham sst2 = 0.778 (σ 0.0, n 1)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "h01_test_ham_acc_cr",
+          "alt": 0.7266,
+          "ust": 0.888,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val v1_ham cr = 0.8073 (σ 0.0, n 1)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "h01_test_ham_acc_trec",
+          "alt": 0.5468,
+          "ust": 0.7292,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val v1_ham trec = 0.638 (σ 0.0, n 1)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "h01_test_ham_acc_agnews",
+          "alt": 0.5035,
+          "ust": 0.6405,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val v1_ham agnews = 0.572 (σ 0.0, n 1)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "llm1_test_acc_sst2",
+          "alt": 0.7151,
+          "ust": 0.8409,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val v1_ham sst2 = 0.778 (deterministik; n_test tam)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "llm1_test_acc_cr",
+          "alt": 0.7266,
+          "ust": 0.888,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val v1_ham cr = 0.8073 (deterministik; n_test tam)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "llm1_test_acc_trec",
+          "alt": 0.5468,
+          "ust": 0.7292,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val v1_ham trec = 0.638 (deterministik; n_test tam)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "llm1_test_acc_agnews",
+          "alt": 0.5035,
+          "ust": 0.6405,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val v1_ham agnews = 0.572 (deterministik; n_test tam)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "llm1_test_acc_ort",
+          "alt": 0.6605,
+          "ust": 0.7371,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val v1_ham ort 0.6988"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "llm1_test_acc_agnews_alt1000",
+          "alt": 0.4907,
+          "ust": 0.6533,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); n_test 1000"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "llm1_kal_test_acc_sst2",
+          "alt": 0.8074,
+          "ust": 0.9126,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val v1_kal sst2 = 0.86 (deterministik; n_test tam)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "llm1_kal_test_acc_cr",
+          "alt": 0.7305,
+          "ust": 0.8908,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val v1_kal cr = 0.8106 (deterministik; n_test tam)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "llm1_kal_test_acc_trec",
+          "alt": 0.5532,
+          "ust": 0.7348,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val v1_kal trec = 0.644 (deterministik; n_test tam)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "llm1_kal_test_acc_agnews",
+          "alt": 0.796,
+          "ust": 0.896,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val v1_kal agnews = 0.846 (deterministik; n_test tam)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "llm1_kal_test_acc_ort",
+          "alt": 0.7549,
+          "ust": 0.8255,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val v1_kal ort 0.7902"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "llm1_kal_test_acc_agnews_alt1000",
+          "alt": 0.7867,
+          "ust": 0.9053,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); n_test 1000"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p2_test_acc_sst2",
+          "alt": 0.8667,
+          "ust": 0.95,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val v2_ham sst2 = 0.91 (deterministik; n_test tam)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p2_test_acc_cr",
+          "alt": 0.8058,
+          "ust": 0.924,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val v2_ham cr = 0.8738 (deterministik; n_test tam)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p2_test_acc_trec",
+          "alt": 0.6546,
+          "ust": 0.8214,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val v2_ham trec = 0.738 (deterministik; n_test tam)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p2_test_acc_agnews_alt1000",
+          "alt": 0.384,
+          "ust": 0.548,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val v2_ham agnews = 0.466 (deterministik; n_test 1000)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p2_test_acc_ort",
+          "alt": 0.7114,
+          "ust": 0.7824,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val v2_ham ort 0.7469 (AG alt1000 ile)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p2_kal_test_acc_sst2",
+          "alt": 0.8667,
+          "ust": 0.95,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val v2_kal sst2 = 0.91 (deterministik; n_test tam)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p2_kal_test_acc_cr",
+          "alt": 0.7421,
+          "ust": 0.8991,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val v2_kal cr = 0.8206 (deterministik; n_test tam)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p2_kal_test_acc_trec",
+          "alt": 0.6217,
+          "ust": 0.7943,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val v2_kal trec = 0.708 (deterministik; n_test tam)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p2_kal_test_acc_agnews_alt1000",
+          "alt": 0.7433,
+          "ust": 0.8727,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val v2_kal agnews = 0.808 (deterministik; n_test 1000)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p2_kal_test_acc_ort",
+          "alt": 0.7766,
+          "ust": 0.8467,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val v2_kal ort 0.8116 (AG alt1000 ile)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p3_test_acc_sst2",
+          "alt": 0.8308,
+          "ust": 0.9292,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val v3_ham sst2 = 0.88 (deterministik; n_test tam)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p3_test_acc_cr",
+          "alt": 0.8348,
+          "ust": 0.924,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val v3_ham cr = 0.897 (deterministik; n_test tam)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p3_test_acc_trec",
+          "alt": 0.3812,
+          "ust": 0.5708,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val v3_ham trec = 0.476 (deterministik; n_test tam)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p3_test_acc_agnews_alt1000",
+          "alt": 0.7253,
+          "ust": 0.8587,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val v3_ham agnews = 0.792 (deterministik; n_test 1000)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p3_test_acc_ort",
+          "alt": 0.7261,
+          "ust": 0.7964,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val v3_ham ort 0.7613 (AG alt1000 ile)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p3_kal_test_acc_sst2",
+          "alt": 0.8691,
+          "ust": 0.95,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val v3_kal sst2 = 0.912 (deterministik; n_test tam)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p3_kal_test_acc_cr",
+          "alt": 0.7977,
+          "ust": 0.924,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val v3_kal cr = 0.8671 (deterministik; n_test tam)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p3_kal_test_acc_trec",
+          "alt": 0.507,
+          "ust": 0.693,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val v3_kal trec = 0.6 (deterministik; n_test tam)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p3_kal_test_acc_agnews_alt1000",
+          "alt": 0.7798,
+          "ust": 0.9002,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val v3_kal agnews = 0.84 (deterministik; n_test 1000)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p3_kal_test_acc_ort",
+          "alt": 0.7704,
+          "ust": 0.8392,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val v3_kal ort 0.8048 (AG alt1000 ile)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p4_test_acc_sst2",
+          "alt": 0.6844,
+          "ust": 0.8156,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val v4_ham sst2 = 0.75 (deterministik; n_test tam)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p4_test_acc_cr",
+          "alt": 0.6255,
+          "ust": 0.8097,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val v4_ham cr = 0.7176 (deterministik; n_test tam)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p4_test_acc_trec",
+          "alt": 0.4111,
+          "ust": 0.6009,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val v4_ham trec = 0.506 (deterministik; n_test tam)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p4_test_acc_agnews_alt1000",
+          "alt": 0.8147,
+          "ust": 0.9253,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val v4_ham agnews = 0.87 (deterministik; n_test 1000)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p4_test_acc_ort",
+          "alt": 0.6715,
+          "ust": 0.7503,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val v4_ham ort 0.7109 (AG alt1000 ile)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p4_kal_test_acc_sst2",
+          "alt": 0.8074,
+          "ust": 0.9126,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val v4_kal sst2 = 0.86 (deterministik; n_test tam)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p4_kal_test_acc_cr",
+          "alt": 0.6885,
+          "ust": 0.8596,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val v4_kal cr = 0.7741 (deterministik; n_test tam)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p4_kal_test_acc_trec",
+          "alt": 0.5195,
+          "ust": 0.7045,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val v4_kal trec = 0.612 (deterministik; n_test tam)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p4_kal_test_acc_agnews_alt1000",
+          "alt": 0.8077,
+          "ust": 0.9203,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val v4_kal agnews = 0.864 (deterministik; n_test 1000)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p4_kal_test_acc_ort",
+          "alt": 0.7406,
+          "ust": 0.8144,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val v4_kal ort 0.7775 (AG alt1000 ile)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p5_test_acc_sst2",
+          "alt": 0.8498,
+          "ust": 0.9422,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val v5_ham sst2 = 0.896 (deterministik; n_test tam)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p5_test_acc_cr",
+          "alt": 0.814,
+          "ust": 0.924,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val v5_ham cr = 0.8804 (deterministik; n_test tam)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p5_test_acc_trec",
+          "alt": 0.5979,
+          "ust": 0.7741,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val v5_ham trec = 0.686 (deterministik; n_test tam)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p5_test_acc_agnews_alt1000",
+          "alt": 0.8242,
+          "ust": 0.9318,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val v5_ham agnews = 0.878 (deterministik; n_test 1000)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p5_test_acc_ort",
+          "alt": 0.8023,
+          "ust": 0.8679,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val v5_ham ort 0.8351 (AG alt1000 ile)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p5_kal_test_acc_sst2",
+          "alt": 0.8642,
+          "ust": 0.95,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val v5_kal sst2 = 0.908 (deterministik; n_test tam)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p5_kal_test_acc_cr",
+          "alt": 0.8099,
+          "ust": 0.924,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val v5_kal cr = 0.8771 (deterministik; n_test tam)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p5_kal_test_acc_trec",
+          "alt": 0.5553,
+          "ust": 0.7367,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val v5_kal trec = 0.646 (deterministik; n_test tam)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p5_kal_test_acc_agnews_alt1000",
+          "alt": 0.8507,
+          "ust": 0.938,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val v5_kal agnews = 0.9 (deterministik; n_test 1000)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "p5_kal_test_acc_ort",
+          "alt": 0.8001,
+          "ust": 0.8655,
+          "kaynak": "K5 bandı: merkez = kolun val değeri (aşama-3), ±3·sqrt(σ_seed²(1+1/n) + c(1−c)/n_val + c(1−c)/n_test), [şans, KIRMIZI] ile kırpık (varyantlar/K5_test/beklenti_uret.py → beklenti_bantlari.json); val v5_kal ort 0.8328 (AG alt1000 ile)"
+        }
+      ]
+    }
+  },
+  "_olusturma": "2026-10-19T03:27:32",
+  "_kollar_farkli_notu": "kollar_farkli kuralı BİLİNÇLİ olarak yok: K5 koşumları ebeveynin yeniden yürütülmesidir (plasebo kol sorusu yok); LLM şablonları seed 0 ve val yeniden-üretim alt kümesi küçük (12–50/set) olduğundan val_acc_ort eşitliği tesadüfen oluşabilir ve yanlış İHLAL üretir. Kolların farklılığı prompt sha256 ve önbellek imzasıyla sabit."
+}

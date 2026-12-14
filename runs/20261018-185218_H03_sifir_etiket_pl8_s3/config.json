@@ -1,0 +1,31 @@
+{
+  "run_id": "20261018-185218_H03_sifir_etiket_pl8_s3",
+  "varyant": "H03_sifir_etiket_pl8",
+  "seed": "3",
+  "etiket": "H03: SetFit egitim = yalniz P_3 (0 insan etiketi)",
+  "ebeveyn": "20261018-043535_baseline_setfit_s3",
+  "hipotez": "H03",
+  "kuyruk": "tur1",
+  "asama": 3,
+  "kural": {
+    "nan_kes": true,
+    "min_adim": 0,
+    "alt_sinir": {
+      "val_sans_ustu": 0.0
+    },
+    "sabit_sn": 900
+  },
+  "komut": [
+    "<HOME>\\AppData\\Local\\dz\\1-9\\.venv\\Scripts\\python.exe",
+    "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\\varyantlar\\H02_hibrit_pl\\hibrit_kos.py",
+    "--mod",
+    "sifir_etiket",
+    "--seed",
+    "3",
+    "--out",
+    "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\\runs\\20261018-185218_H03_sifir_etiket_pl8_s3"
+  ],
+  "cwd": "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro",
+  "baslangic": "2026-10-18T18:52:18",
+  "makine": "<HOST>"
+}

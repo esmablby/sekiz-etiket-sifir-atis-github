@@ -1,0 +1,75 @@
+{
+  "_aciklama": "ÖN-KAYIT (2026-10-18, deney-yurutucu, K4b tur 2): H04 koşumlarından ÖNCE, kart (hipotezler/H04.md) mtime'ından SONRA yazıldı; koşum sonrası değiştirilmez. H04 yalnız son-işlem (< 5 s/koşum) olduğundan kuyruk.py kos yerine kosum.py ile foreground koşulur (--kuyruk tur2-h04, aşama 1→2→3) ve her aşamadan sonra beklenti_kontrol.py elle çağrılır. Kaynak: H04.md 'Kuyruk beklentisi', 'Literatürde görülmemiş kadar iyi eşiği', 'Öldürme kuralı (iii)', 'Yan etkiler'.",
+  "_ebeveyn_referansi": "Ebeveyn baseline_setfit (k3-baseline-v2 aşama 3) yeniden koşturulmaz; yön/tavan kuralları kola özgü anahtarlar üzerinden ikincil_aralik ile yazıldı: h04_delta_* = router − SF_k (aynı run içinde, seed-eşli). SF s0 val_acc_ort 0.831922; 5 seed ort 0.8436.",
+  "_oldurme_notu": "Öldürme (i) ort Δ ≤ +0.005 ve (ii) ≥3/5 seed Δ_k ≤ 0 sonuç kararıdır → tahlilci. Kapıda yalnız (iii) altyapı denetimi, devir oranı, oracle/sağlık bandı ve İNCELE/KIRMIZI üst sınırları.",
+  "metrik": "val_acc_ort",
+  "yon": "max",
+  "asama": {
+    "1": {
+      "aciklama": "DUMAN — H04_router_q10 s0 yalnız sst2 (kart: duman k=0, sst2) + altyapı denetimi (iii) koşumları H04_denetim_q0 s0 ve H04_denetim_q1 s0 (4 set; aynı betik --q 0 / --q 1).",
+      "kurallar": [
+        {"tur": "sonlu"},
+        {"tur": "aralik", "alt": 0.0, "ust": 1.0, "kaynak": "metrik tanımı gereği [0,1]"},
+        {"tur": "min_kosum", "n": 3},
+        {"tur": "ikincil_aralik", "metrik": "denetim_iii_gecti", "alt": 1, "ust": 1, "kaynak": "H04.md öldürme (iii): q=0 → SF_k, q=1 → H01_k birebir (|fark| < 1e-9), metin sırası uyumlu"},
+        {"tur": "ikincil_aralik", "metrik": "denetim_q0_sf_fark", "alt": 0, "ust": 1e-9, "kaynak": "H04.md (iii)"},
+        {"tur": "ikincil_aralik", "metrik": "denetim_q1_h01_fark", "alt": 0, "ust": 1e-9, "kaynak": "H04.md (iii)"},
+        {"tur": "ikincil_aralik", "metrik": "denetim_devir_orani_sapma_max", "alt": 0, "ust": 0.0034, "kaynak": "H04.md kuyruk beklentisi: router_devir_orani = q ± 1/N_d (en büyük 1/301); denetim koşumlarında q=0/q=1'e göre"},
+        {"tur": "ikincil_aralik", "metrik": "denetim_gold_dosya_erisim", "alt": 0, "ust": 0, "kaynak": "H04.md kuyruk beklentisi: denetim_gold_dosya_erisim = 0"},
+        {"tur": "ikincil_aralik", "metrik": "denetim_test_dosya_erisim", "alt": 0, "ust": 0, "kaynak": "M4 test kilidi"},
+        {"tur": "ikincil_aralik", "metrik": "denetim_oracle_ihlal", "alt": 0, "ust": 0, "kaynak": "H04.md KIRMIZI: router > oracle_k mantıksal olarak imkânsız"},
+        {"tur": "ikincil_aralik", "metrik": "denetim_saglik_bandi_ihlal", "alt": 0, "ust": 0, "kaynak": "H04.md kuyruk beklentisi: acc ∈ [SF_k − q, oracle_k]"}
+      ]
+    },
+    "2": {
+      "aciklama": "ÖN-UÇUŞ — H04_router_q10 s0, 4 set tam val (kart: ön-uçuş k=0, 4 set).",
+      "kurallar": [
+        {"tur": "sonlu"},
+        {"tur": "min_kosum", "n": 1},
+        {"tur": "aralik", "alt": 0.731922, "ust": 0.861922, "kaynak": "alt: SF_0 0.831922 − 0.10 (H04.md sağlık bandı: q=0.10'da router SF_k'den en fazla devir oranı kadar sapabilir); üst: SF_0 + 0.03 (H04.md İNCELE (1) ort Δ > +3.0 puan)"},
+        {"tur": "ikincil_aralik", "metrik": "h04_delta_ort", "alt": -0.10, "ust": 0.03, "kaynak": "H04.md sağlık bandı / İNCELE (1)"},
+        {"tur": "ikincil_aralik", "metrik": "h04_delta_sst2", "alt": -0.10, "ust": 0.08, "kaynak": "H04.md İNCELE (3) seed-başı set Δ > +8.0"},
+        {"tur": "ikincil_aralik", "metrik": "h04_delta_cr", "alt": -0.10, "ust": 0.08, "kaynak": "H04.md İNCELE (3)"},
+        {"tur": "ikincil_aralik", "metrik": "h04_delta_trec", "alt": -0.10, "ust": 0.08, "kaynak": "H04.md İNCELE (3)"},
+        {"tur": "ikincil_aralik", "metrik": "h04_delta_agnews", "alt": -0.10, "ust": 0.08, "kaynak": "H04.md İNCELE (3)"},
+        {"tur": "ikincil_aralik", "metrik": "val_acc_sst2", "alt": 0.55, "ust": 0.950, "kaynak": "şans+0.05 / H04.md KIRMIZI tam-FT SST-2 0.950"},
+        {"tur": "ikincil_aralik", "metrik": "val_acc_cr", "alt": 0.55, "ust": 0.924, "kaynak": "şans+0.05 / KIRMIZI CR 0.924"},
+        {"tur": "ikincil_aralik", "metrik": "val_acc_trec", "alt": 0.2167, "ust": 0.974, "kaynak": "şans+0.05 / KIRMIZI TREC 0.974"},
+        {"tur": "ikincil_aralik", "metrik": "val_acc_agnews", "alt": 0.30, "ust": 0.938, "kaynak": "şans+0.05 / KIRMIZI AG 0.938"},
+        {"tur": "ikincil_aralik", "metrik": "router_devir_orani_sst2", "alt": 0.098, "ust": 0.102, "kaynak": "H04.md: 0.10 ± 1/N (500)"},
+        {"tur": "ikincil_aralik", "metrik": "router_devir_orani_cr", "alt": 0.0967, "ust": 0.1033, "kaynak": "H04.md: 0.10 ± 1/N (301; ⌊30.1⌋=30)"},
+        {"tur": "ikincil_aralik", "metrik": "router_devir_orani_trec", "alt": 0.098, "ust": 0.102, "kaynak": "H04.md: 0.10 ± 1/N"},
+        {"tur": "ikincil_aralik", "metrik": "router_devir_orani_agnews", "alt": 0.098, "ust": 0.102, "kaynak": "H04.md: 0.10 ± 1/N"},
+        {"tur": "ikincil_aralik", "metrik": "router_degisen_tahmin_n_agnews", "alt": 1, "ust": 50, "kaynak": "plasebo yakalayıcı: devredilen 50 örnekte LLM tahmini en az birinde SF'den farklı olmalı (ebeveynden gerçekten farklı)"},
+        {"tur": "ikincil_aralik", "metrik": "denetim_iii_gecti", "alt": 1, "ust": 1, "kaynak": "H04.md (iii)"},
+        {"tur": "ikincil_aralik", "metrik": "denetim_oracle_ihlal", "alt": 0, "ust": 0, "kaynak": "H04.md KIRMIZI"},
+        {"tur": "ikincil_aralik", "metrik": "denetim_saglik_bandi_ihlal", "alt": 0, "ust": 0, "kaynak": "H04.md sağlık bandı"},
+        {"tur": "ikincil_aralik", "metrik": "denetim_gold_dosya_erisim", "alt": 0, "ust": 0, "kaynak": "H04.md"},
+        {"tur": "ikincil_aralik", "metrik": "denetim_test_dosya_erisim", "alt": 0, "ust": 0, "kaynak": "M4"}
+      ]
+    },
+    "3": {
+      "aciklama": "TAM — H04_router_q10 s0–s4 (ebeveynle aynı seed kümesi, M5).",
+      "kurallar": [
+        {"tur": "sonlu"},
+        {"tur": "min_kosum", "n": 5},
+        {"tur": "farkli_seedler_farkli"},
+        {"tur": "aralik", "varyant": "H04_router_q10", "alt": 0.7436, "ust": 0.8736, "kaynak": "alt: SF 5-seed ort 0.8436 − 0.10 (sağlık bandı); üst: H04.md İNCELE (1) ort Δ > +3.0 puan. Öldürme (i)/(ii) tahlilcide"},
+        {"tur": "ikincil_aralik", "metrik": "h04_delta_sst2", "alt": -0.10, "ust": 0.08, "kaynak": "H04.md İNCELE (3) seed-başı set Δ > +8.0"},
+        {"tur": "ikincil_aralik", "metrik": "h04_delta_cr", "alt": -0.10, "ust": 0.08, "kaynak": "H04.md İNCELE (3)"},
+        {"tur": "ikincil_aralik", "metrik": "h04_delta_trec", "alt": -0.10, "ust": 0.08, "kaynak": "H04.md İNCELE (3)"},
+        {"tur": "ikincil_aralik", "metrik": "h04_delta_agnews", "alt": -0.10, "ust": 0.08, "kaynak": "H04.md İNCELE (3)"},
+        {"tur": "ikincil_aralik", "metrik": "val_acc_sst2", "alt": 0.55, "ust": 0.950, "kaynak": "KIRMIZI tam-FT"},
+        {"tur": "ikincil_aralik", "metrik": "val_acc_cr", "alt": 0.55, "ust": 0.924, "kaynak": "KIRMIZI tam-FT"},
+        {"tur": "ikincil_aralik", "metrik": "val_acc_trec", "alt": 0.2167, "ust": 0.974, "kaynak": "KIRMIZI tam-FT"},
+        {"tur": "ikincil_aralik", "metrik": "val_acc_agnews", "alt": 0.30, "ust": 0.938, "kaynak": "KIRMIZI tam-FT"},
+        {"tur": "ikincil_aralik", "metrik": "denetim_iii_gecti", "alt": 1, "ust": 1, "kaynak": "H04.md (iii)"},
+        {"tur": "ikincil_aralik", "metrik": "denetim_oracle_ihlal", "alt": 0, "ust": 0, "kaynak": "H04.md KIRMIZI"},
+        {"tur": "ikincil_aralik", "metrik": "denetim_saglik_bandi_ihlal", "alt": 0, "ust": 0, "kaynak": "H04.md sağlık bandı"},
+        {"tur": "ikincil_aralik", "metrik": "denetim_devir_orani_sapma_max", "alt": 0, "ust": 0.0034, "kaynak": "H04.md: devir oranı 0.10 ± 1/N_d (en büyük 1/301)"},
+        {"tur": "ikincil_aralik", "metrik": "denetim_gold_dosya_erisim", "alt": 0, "ust": 0, "kaynak": "H04.md"},
+        {"tur": "ikincil_aralik", "metrik": "denetim_test_dosya_erisim", "alt": 0, "ust": 0, "kaynak": "M4"}
+      ]
+    }
+  }
+}

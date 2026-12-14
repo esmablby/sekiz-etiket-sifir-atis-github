@@ -1,0 +1,126 @@
+{
+  "sst2": {
+    "devir_gold_dagilim": {
+      "negative": 239,
+      "positive": 261
+    },
+    "devir_sfpred_dagilim": {
+      "negative": 320,
+      "positive": 180
+    },
+    "devir_llmpred_dagilim": {
+      "negative": 309,
+      "positive": 191
+    },
+    "val_gold_dagilim": {
+      "negative": 239,
+      "positive": 261
+    },
+    "yanlis_secim": {
+      "sf1_l1": 382,
+      "sf1_l0_zararli": 21,
+      "sf0_l1_yararli": 48,
+      "sf0_l0": 49
+    },
+    "esik": 0.968301
+  },
+  "cr": {
+    "devir_gold_dagilim": {
+      "negative": 108,
+      "positive": 193
+    },
+    "devir_sfpred_dagilim": {
+      "negative": 118,
+      "positive": 183
+    },
+    "devir_llmpred_dagilim": {
+      "negative": 158,
+      "positive": 143
+    },
+    "val_gold_dagilim": {
+      "negative": 108,
+      "positive": 193
+    },
+    "yanlis_secim": {
+      "sf1_l1": 230,
+      "sf1_l0_zararli": 39,
+      "sf0_l1_yararli": 15,
+      "sf0_l0": 17
+    },
+    "esik": 0.96663
+  },
+  "trec": {
+    "devir_gold_dagilim": {
+      "description and abstract concepts": 107,
+      "entities": 116,
+      "abbreviation": 8,
+      "human beings": 113,
+      "numeric values": 80,
+      "locations": 76
+    },
+    "devir_sfpred_dagilim": {
+      "description and abstract concepts": 89,
+      "entities": 100,
+      "abbreviation": 19,
+      "human beings": 97,
+      "numeric values": 85,
+      "locations": 110
+    },
+    "devir_llmpred_dagilim": {
+      "description and abstract concepts": 127,
+      "entities": 70,
+      "abbreviation": 47,
+      "human beings": 72,
+      "numeric values": 93,
+      "locations": 91
+    },
+    "val_gold_dagilim": {
+      "description and abstract concepts": 107,
+      "entities": 116,
+      "abbreviation": 8,
+      "human beings": 113,
+      "numeric values": 80,
+      "locations": 76
+    },
+    "yanlis_secim": {
+      "sf1_l1": 285,
+      "sf1_l0_zararli": 99,
+      "sf0_l1_yararli": 36,
+      "sf0_l0": 80
+    },
+    "esik": 0.965011
+  },
+  "agnews": {
+    "devir_gold_dagilim": {
+      "World": 125,
+      "Sports": 125,
+      "Business": 125,
+      "Sci/Tech": 125
+    },
+    "devir_sfpred_dagilim": {
+      "World": 126,
+      "Sports": 128,
+      "Business": 108,
+      "Sci/Tech": 138
+    },
+    "devir_llmpred_dagilim": {
+      "World": 141,
+      "Sports": 128,
+      "Business": 134,
+      "Sci/Tech": 97
+    },
+    "val_gold_dagilim": {
+      "World": 125,
+      "Sports": 125,
+      "Business": 125,
+      "Sci/Tech": 125
+    },
+    "yanlis_secim": {
+      "sf1_l1": 395,
+      "sf1_l0_zararli": 35,
+      "sf0_l1_yararli": 31,
+      "sf0_l0": 39
+    },
+    "esik": 0.963797
+  }
+}

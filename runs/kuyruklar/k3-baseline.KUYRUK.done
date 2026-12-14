@@ -1,0 +1,53 @@
+{
+  "kuyruk": "k3-baseline",
+  "toplam": 10,
+  "koşulan": 4,
+  "basarili": 4,
+  "basarisiz": 0,
+  "sure_sn": 2900.9,
+  "bitis": "2026-10-18T02:27:01",
+  "kademeli": true,
+  "durduruldu_asama": 2,
+  "kapi_raporlari": [
+    {
+      "asama": 1,
+      "rc": 0,
+      "rapor": "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\\sonuclar\\beklenti-k3-baseline-asama1.md"
+    },
+    {
+      "asama": 2,
+      "rc": 2,
+      "rapor": "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\\sonuclar\\beklenti-k3-baseline-asama2.md"
+    }
+  ],
+  "sonuclar": [
+    {
+      "sira": 0,
+      "varyant": "baseline_setfit",
+      "seed": "0",
+      "asama": 1,
+      "rc": 0
+    },
+    {
+      "sira": 1,
+      "varyant": "baseline_llm0",
+      "seed": "0",
+      "asama": 1,
+      "rc": 0
+    },
+    {
+      "sira": 2,
+      "varyant": "baseline_setfit",
+      "seed": "0",
+      "asama": 2,
+      "rc": 0
+    },
+    {
+      "sira": 3,
+      "varyant": "baseline_llm0",
+      "seed": "0",
+      "asama": 2,
+      "rc": 0
+    }
+  ]
+}

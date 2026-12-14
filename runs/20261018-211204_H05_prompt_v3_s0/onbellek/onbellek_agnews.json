@@ -1,0 +1,75 @@
+{
+  "set": "agnews",
+  "tamam": true,
+  "imza": {
+    "model_rev": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "prompt_sha256": "d90732ff38251815e295917892817c5fba6455aff9bc1e7c0f1bfb1ea4cc1631",
+    "batch": 8,
+    "dtype": "float32",
+    "limit_val": 50,
+    "limit_u": 20,
+    "neg_n": 400,
+    "girdi_sha256": {
+      "val": "f9857fa97223e9219078bb5d9aacbc56b5a91f7f95bd8d6375521694d95a0fb8",
+      "u2000": "e63b669a77e67814e8f44cefe8d6a09698e50f1fe6b45d8c643333185cb0ecce",
+      "icerikserbest": "e49f26f59983d44a4778c98f313624d76528187e376c52255b4682558d9f7116"
+    }
+  },
+  "sureler_sn": {
+    "val": 73.052,
+    "u2000": 30.224,
+    "icerikserbest": 2.384
+  },
+  "puanlama": "ilk-jeton (tam etiket olasılığına eşit)",
+  "etiketler": [
+    "World",
+    "Sports",
+    "Business",
+    "Sci/Tech"
+  ],
+  "verbalizer": [
+    "World",
+    "Sports",
+    "Business",
+    "Technology"
+  ],
+  "etiket_jeton_ids": [
+    [
+      10134
+    ],
+    [
+      40979
+    ],
+    [
+      22727
+    ],
+    [
+      62407
+    ]
+  ],
+  "n": {
+    "val": 50,
+    "u2000": 20,
+    "icerikserbest": 3
+  },
+  "dosya_sha256": {
+    "logp_agnews_val.npy": "bf2326e0edbe5e218735cc3f60329b045436fe8eddd2121499ef690349b688dc",
+    "idx_agnews_val.npy": "76acbfd2a9472501a6c69aa01fbbcb6db8e1b3f279ef69e1dbfed8f04a6bda05",
+    "logp_agnews_u20.npy": "f6a2572d731303346c7945bd683a3275dd0b6997479d5b3e01aff75de703a0e0",
+    "idx_agnews_u20.npy": "52c71610084f298d1f76a7f07740280606ebcf87ed0c2ba4017a9ee75c52d28f",
+    "logp_agnews_icerikserbest.npy": "189d8bc89f86afd2b424f1699797a7b49a4a8579ed44b43e2f68f87f452212c3",
+    "idx_agnews_icerikserbest.npy": "eed7c944a674e7e9a3f4baf8393c37b9f169123e13a884a08b151a39da2adef5"
+  },
+  "u2000_dosya_sha256": "53c3aefe684fdf098d821926991ae5622229fc68b8b5c822d894b7ee0ed1ed9a",
+  "val_dosya_sha256": "ea9ead6d81b592d9cae71cc0b92498809c977d2a3cbad415a5959bc81f32d69d",
+  "val_argmax_ebeveyn_uyum": 0.7,
+  "val_prob_maxfark_ebeveyn": 0.8696095049737075,
+  "ebeveyn_run": "20261018-052349_baseline_llm0_s0",
+  "olusturan_run": "20261018-211204_H05_prompt_v3_s0",
+  "icerik_serbest": [
+    "N/A",
+    "",
+    "[MASK]"
+  ],
+  "neg_kontrol": null
+}

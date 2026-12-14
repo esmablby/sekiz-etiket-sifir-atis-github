@@ -1,0 +1,30 @@
+{
+  "acilan_data_dosyalari": [
+    "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\\data\\sst2\\unlabeled_2000.jsonl",
+    "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\\data\\sst2\\val.jsonl",
+    "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\\data\\data_manifest.json",
+    "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\\data\\sst2\\pseudo_llm0_k8_seed0.jsonl",
+    "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\\data\\sst2\\pseudo_llm0_k8_seed0.meta.json.tmp",
+    "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\\data\\sst2\\labels.json",
+    "<HOME>\\AppData\\Local\\dz\\1-9\\.venv\\Lib\\site-packages\\torch\\utils\\data\\dataloader.py",
+    "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\\data\\sst2\\test_metin.jsonl",
+    "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\\data\\cr\\unlabeled_2000.jsonl",
+    "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\\data\\cr\\val.jsonl",
+    "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\\data\\cr\\pseudo_llm0_k8_seed0.jsonl",
+    "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\\data\\cr\\pseudo_llm0_k8_seed0.meta.json.tmp",
+    "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\\data\\cr\\labels.json",
+    "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\\data\\cr\\test_metin.jsonl",
+    "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\\data\\trec\\unlabeled_2000.jsonl",
+    "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\\data\\trec\\val.jsonl",
+    "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\\data\\trec\\pseudo_llm0_k8_seed0.jsonl",
+    "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\\data\\trec\\pseudo_llm0_k8_seed0.meta.json.tmp",
+    "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\\data\\trec\\labels.json",
+    "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\\data\\trec\\test_metin.jsonl",
+    "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\\data\\agnews\\unlabeled_2000.jsonl",
+    "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\\data\\agnews\\val.jsonl",
+    "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\\data\\agnews\\pseudo_llm0_k8_seed0.jsonl",
+    "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\\data\\agnews\\pseudo_llm0_k8_seed0.meta.json.tmp",
+    "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\\data\\agnews\\labels.json",
+    "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\\data\\agnews\\test_metin.jsonl"
+  ]
+}

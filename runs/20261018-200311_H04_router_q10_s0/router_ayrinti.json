@@ -1,0 +1,27 @@
+{
+  "sst2": {
+    "devir_gold_dagilim": {
+      "negative": 12,
+      "positive": 38
+    },
+    "devir_sfpred_dagilim": {
+      "negative": 30,
+      "positive": 20
+    },
+    "devir_llmpred_dagilim": {
+      "negative": 24,
+      "positive": 26
+    },
+    "val_gold_dagilim": {
+      "negative": 239,
+      "positive": 261
+    },
+    "yanlis_secim": {
+      "sf1_l1": 22,
+      "sf1_l0_zararli": 4,
+      "sf0_l1_yararli": 16,
+      "sf0_l0": 8
+    },
+    "esik": 0.699715
+  }
+}

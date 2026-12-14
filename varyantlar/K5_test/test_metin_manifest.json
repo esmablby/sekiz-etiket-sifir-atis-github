@@ -1,0 +1,24 @@
+{
+  "aciklama": "K5 test etiketsiz metin dosyaları + AG alt1000 (test_hazirla.py; test kilidi açılmadan dondurulmuş)",
+  "kaynak_test_sha256": {
+    "sst2": "3a6a254b8260deae1f82cc2ba31e060b22c0e5b372a44012732bb5c30e5729b4",
+    "cr": "9ca4a6efe084cdca564effc332a2c4f6efd471c0c9351fafea51f8077f92d112",
+    "trec": "11b9d3eb17c825bbe399484169983e7e9b10690805ad11efbe0834eadda6718e",
+    "agnews": "7f9b0ea43aae8919d9872b5a75cfa28fc58149d512a269a281b8640b52d7d4fa"
+  },
+  "n_test": {
+    "sst2": 1821,
+    "cr": 753,
+    "trec": 500,
+    "agnews": 7600
+  },
+  "test_metin_sha256": {
+    "sst2": "37c78fa5850f64aee927a6af9dad9a9608ecfa0e2b8a84dbe09e5e1f5a34465e",
+    "cr": "3818f9534459c3e4fc9666c4ed4ba42179bbc693f7a6821ea1dbcf3e27719a2a",
+    "trec": "d460cd99cff12aa664bb4f0d5ca3ef6095684f9527c94892ac559456fbc7c8bd",
+    "agnews": "ab9d85fd427c51d3e6d4ad44b2140d140f2aa46a83bb2f2f69c3e44de95f8c41"
+  },
+  "agnews_alt1000_sha256": "0e7a7a6c7cf4877f1abe99169fe43147dac1b3f1932bd8bc99b3f93d16e003e3",
+  "agnews_alt1000_seed": 1234,
+  "agnews_alt1000_n": 1000
+}

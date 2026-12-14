@@ -1,0 +1,28 @@
+{
+  "surum": "v2",
+  "not": "H05 v2 (literatür verbalizer'ı): system, talimat, kullanici_sablonu v1 ile aynı; etiket_aciklama'daki tanım metni aynı, yalnız etiket sözcükleri değişir. SST-2/CR terrible/great (Gao 2021, Min 2022); TREC Zhao 2021; AG veri setinin kendi adları (Pauli 2023). Koşumdan önce donduruldu (sha256 kuyruk/tur2.beklenti.json).",
+  "system": "You are a careful text classification assistant. You answer with exactly one label from the given list and nothing else.",
+  "setler": {
+    "sst2": {
+      "talimat": "Classify the sentiment of the following movie review sentence.",
+      "etiket_aciklama": "terrible = the sentence expresses a negative opinion; great = the sentence expresses a positive opinion.",
+      "verbalizer": ["terrible", "great"]
+    },
+    "cr": {
+      "talimat": "Classify the sentiment of the following customer review of a product.",
+      "etiket_aciklama": "terrible = the reviewer is dissatisfied or criticizes the product; great = the reviewer is satisfied or praises the product.",
+      "verbalizer": ["terrible", "great"]
+    },
+    "trec": {
+      "talimat": "Classify the following question by the type of answer it expects.",
+      "etiket_aciklama": "Description = a description, definition, reason or manner (abstract concepts); Entity = an entity such as an object, animal, color, product, event or term; Abbreviation = an abbreviation or its expansion; Person = a person, group or organization; Number = a numeric value such as a date, count, amount, distance or percentage; Location = a place such as a city, country or mountain.",
+      "verbalizer": ["Description", "Entity", "Abbreviation", "Person", "Number", "Location"]
+    },
+    "agnews": {
+      "talimat": "Classify the topic of the following news article.",
+      "etiket_aciklama": "World = world news and politics; Sports = sports; Business = business, economy and finance; Sci/Tech = science and technology.",
+      "verbalizer": ["World", "Sports", "Business", "Sci/Tech"]
+    }
+  },
+  "kullanici_sablonu": "{talimat}\nLabels: {etiket_listesi}.\n{etiket_aciklama}\n\nText: {metin}\n\nAnswer with exactly one label from the list."
+}

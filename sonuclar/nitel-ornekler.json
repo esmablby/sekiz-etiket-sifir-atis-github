@@ -1,0 +1,499 @@
+{
+ "_uretim": {
+  "betik": "varyantlar/K6_makale/nitel_ornek_sec.py",
+  "tarih": "2026-10-23 03:57",
+  "seed": 20261023,
+  "not": "makale için sonradan eklendi; ölçüt önceden yazılı",
+  "olcut": "SEÇİM ÖLÇÜTÜ (koşumdan/sonuca bakmadan önce yazıldı; 2026-10-23, deney-gelistirici; şef onaylı öneriyle aynı)\n1. Havuz: her setin TAM resmî test kümesi (SST-2 1821, CR 753, TREC 500, AG News 7600). Geçerli test koşumları k5_analiz\n   tanımıyla (aşama 3, kuyruk k5-test-v2…v5, rc=0).\n2. Kollar: LLM v1 ham = `baseline_llm0-test` `pred`; LLM v1 kalibre = aynı koşumun `pred_kal` (U0[:100] önseli);\n   SF = `baseline_setfit-test` s0..s4. \"SF doğru\" = 5 seed'in en az 3'ünde doğru; \"SF yanlış\" = en çok 2'sinde doğru.\n3. Kategoriler (örtüşebilir; her biri ayrı ayrı tanımlıdır):\n   (i)   ham LLM yanlış ∧ kalibre LLM doğru\n   (ii)  kalibre LLM doğru ∧ SF yanlış\n   (iii) SF doğru ∧ kalibre LLM yanlış\n   (iv)  SF yanlış ∧ ham LLM yanlış ∧ kalibre LLM yanlış\n4. Seçim: her (set, kategori) için kategori üyeleri test_index'e göre sıralanır; numpy default_rng([20261023, set_no, kat_no])\n   ile 1 örnek seçilir (set_no: sst2=0, cr=1, trec=2, agnews=3; kat_no: i=0 … iv=3). Kategori boşsa \"—\".\n5. Her (set, kategori) için kategori boyutu (üye sayısı ve setteki payı) raporlanır.\n6. Metin boşlukları tekleştirilip 200 karakterde kırpılır (\"…\"). Başka hiçbir süzme/değiştirme yapılmaz.\n",
+  "kosumlar": {
+   "llm_v1": "20261019-123454_baseline_llm0-test_s0",
+   "sf": [
+    "20261019-044923_baseline_setfit-test_s0",
+    "20261019-052645_baseline_setfit-test_s1",
+    "20261019-060128_baseline_setfit-test_s2",
+    "20261019-063755_baseline_setfit-test_s3",
+    "20261019-070931_baseline_setfit-test_s4"
+   ]
+  }
+ },
+ "kategori_boyutlari": {
+  "sst2": {
+   "i": {
+    "n": 182,
+    "pay": 0.09994508511806699
+   },
+   "ii": {
+    "n": 107,
+    "pay": 0.05875892366831411
+   },
+   "iii": {
+    "n": 178,
+    "pay": 0.09774848984074684
+   },
+   "iv": {
+    "n": 69,
+    "pay": 0.03789126853377265
+   },
+   "n_set": 1821
+  },
+  "cr": {
+   "i": {
+    "n": 5,
+    "pay": 0.006640106241699867
+   },
+   "ii": {
+    "n": 37,
+    "pay": 0.049136786188579015
+   },
+   "iii": {
+    "n": 83,
+    "pay": 0.1102257636122178
+   },
+   "iv": {
+    "n": 28,
+    "pay": 0.03718459495351926
+   },
+   "n_set": 753
+  },
+  "trec": {
+   "i": {
+    "n": 62,
+    "pay": 0.124
+   },
+   "ii": {
+    "n": 58,
+    "pay": 0.116
+   },
+   "iii": {
+    "n": 64,
+    "pay": 0.128
+   },
+   "iv": {
+    "n": 44,
+    "pay": 0.088
+   },
+   "n_set": 500
+  },
+  "agnews": {
+   "i": {
+    "n": 2215,
+    "pay": 0.2914473684210526
+   },
+   "ii": {
+    "n": 409,
+    "pay": 0.05381578947368421
+   },
+   "iii": {
+    "n": 521,
+    "pay": 0.06855263157894737
+   },
+   "iv": {
+    "n": 629,
+    "pay": 0.08276315789473684
+   },
+   "n_set": 7600
+  }
+ },
+ "ornekler": [
+  {
+   "set": "sst2",
+   "kategori": "i",
+   "kategori_ad": "ham LLM yanlış → kalibre LLM doğru",
+   "kategori_n": 182,
+   "ornek": {
+    "test_index": 950,
+    "metin": "this road movie gives you emotional whiplash , and you 'll be glad you went along for the ride .",
+    "metin_kirpildi": false,
+    "gold": "positive",
+    "llm_ham": "negative",
+    "llm_ham_olasilik": 0.995,
+    "llm_kal": "positive",
+    "llm_kal_olasilik": 0.659,
+    "sf_dogru_seed": 5,
+    "sf_tahminler_s0_s4": [
+     "positive",
+     "positive",
+     "positive",
+     "positive",
+     "positive"
+    ],
+    "sf_cogunluk": "positive"
+   }
+  },
+  {
+   "set": "sst2",
+   "kategori": "ii",
+   "kategori_ad": "kalibre LLM doğru ∧ SF yanlış",
+   "kategori_n": 107,
+   "ornek": {
+    "test_index": 643,
+    "metin": "it will come as no surprise that the movie is n't scary .",
+    "metin_kirpildi": false,
+    "gold": "negative",
+    "llm_ham": "negative",
+    "llm_ham_olasilik": 1.0,
+    "llm_kal": "negative",
+    "llm_kal_olasilik": 0.999,
+    "sf_dogru_seed": 2,
+    "sf_tahminler_s0_s4": [
+     "negative",
+     "positive",
+     "positive",
+     "negative",
+     "positive"
+    ],
+    "sf_cogunluk": "positive"
+   }
+  },
+  {
+   "set": "sst2",
+   "kategori": "iii",
+   "kategori_ad": "SF doğru ∧ kalibre LLM yanlış",
+   "kategori_n": 178,
+   "ornek": {
+    "test_index": 103,
+    "metin": "at heart the movie is a deftly wrought suspense yarn whose richer shadings work as coloring rather than substance .",
+    "metin_kirpildi": false,
+    "gold": "positive",
+    "llm_ham": "negative",
+    "llm_ham_olasilik": 1.0,
+    "llm_kal": "negative",
+    "llm_kal_olasilik": 0.996,
+    "sf_dogru_seed": 3,
+    "sf_tahminler_s0_s4": [
+     "negative",
+     "negative",
+     "positive",
+     "positive",
+     "positive"
+    ],
+    "sf_cogunluk": "positive"
+   }
+  },
+  {
+   "set": "sst2",
+   "kategori": "iv",
+   "kategori_ad": "hepsi yanlış (SF, ham, kalibre)",
+   "kategori_n": 69,
+   "ornek": {
+    "test_index": 85,
+    "metin": "writer-director burger imaginatively fans the embers of a dormant national grief and curiosity that has calcified into chronic cynicism and fear .",
+    "metin_kirpildi": false,
+    "gold": "positive",
+    "llm_ham": "negative",
+    "llm_ham_olasilik": 1.0,
+    "llm_kal": "negative",
+    "llm_kal_olasilik": 0.992,
+    "sf_dogru_seed": 2,
+    "sf_tahminler_s0_s4": [
+     "negative",
+     "negative",
+     "positive",
+     "positive",
+     "negative"
+    ],
+    "sf_cogunluk": "negative"
+   }
+  },
+  {
+   "set": "cr",
+   "kategori": "i",
+   "kategori_ad": "ham LLM yanlış → kalibre LLM doğru",
+   "kategori_n": 5,
+   "ornek": {
+    "test_index": 108,
+    "metin": "having usb 2 . 0 makes for very fast transfers .",
+    "metin_kirpildi": false,
+    "gold": "positive",
+    "llm_ham": "negative",
+    "llm_ham_olasilik": 0.523,
+    "llm_kal": "positive",
+    "llm_kal_olasilik": 0.535,
+    "sf_dogru_seed": 5,
+    "sf_tahminler_s0_s4": [
+     "positive",
+     "positive",
+     "positive",
+     "positive",
+     "positive"
+    ],
+    "sf_cogunluk": "positive"
+   }
+  },
+  {
+   "set": "cr",
+   "kategori": "ii",
+   "kategori_ad": "kalibre LLM doğru ∧ SF yanlış",
+   "kategori_n": 37,
+   "ornek": {
+    "test_index": 722,
+    "metin": "i wash ours out with lysol each time i empty it , and that helps , but when its hot out- well , just be prepared .",
+    "metin_kirpildi": false,
+    "gold": "negative",
+    "llm_ham": "negative",
+    "llm_ham_olasilik": 1.0,
+    "llm_kal": "negative",
+    "llm_kal_olasilik": 1.0,
+    "sf_dogru_seed": 1,
+    "sf_tahminler_s0_s4": [
+     "positive",
+     "positive",
+     "positive",
+     "negative",
+     "positive"
+    ],
+    "sf_cogunluk": "positive"
+   }
+  },
+  {
+   "set": "cr",
+   "kategori": "iii",
+   "kategori_ad": "SF doğru ∧ kalibre LLM yanlış",
+   "kategori_n": 83,
+   "ornek": {
+    "test_index": 464,
+    "metin": "when you learn how to change some settings , you can make the quality even better",
+    "metin_kirpildi": false,
+    "gold": "positive",
+    "llm_ham": "negative",
+    "llm_ham_olasilik": 0.575,
+    "llm_kal": "negative",
+    "llm_kal_olasilik": 0.517,
+    "sf_dogru_seed": 5,
+    "sf_tahminler_s0_s4": [
+     "positive",
+     "positive",
+     "positive",
+     "positive",
+     "positive"
+    ],
+    "sf_cogunluk": "positive"
+   }
+  },
+  {
+   "set": "cr",
+   "kategori": "iv",
+   "kategori_ad": "hepsi yanlış (SF, ham, kalibre)",
+   "kategori_n": 28,
+   "ornek": {
+    "test_index": 420,
+    "metin": "i didnt get ipod because i dont especially like itunes ( no music i want , but thats just me ) and the creative product was cheaper ; . and i needed to be able to use wma files .",
+    "metin_kirpildi": false,
+    "gold": "positive",
+    "llm_ham": "negative",
+    "llm_ham_olasilik": 1.0,
+    "llm_kal": "negative",
+    "llm_kal_olasilik": 1.0,
+    "sf_dogru_seed": 1,
+    "sf_tahminler_s0_s4": [
+     "negative",
+     "positive",
+     "negative",
+     "negative",
+     "negative"
+    ],
+    "sf_cogunluk": "negative"
+   }
+  },
+  {
+   "set": "trec",
+   "kategori": "i",
+   "kategori_ad": "ham LLM yanlış → kalibre LLM doğru",
+   "kategori_n": 62,
+   "ornek": {
+    "test_index": 84,
+    "metin": "When was Rosa Parks born ?",
+    "metin_kirpildi": false,
+    "gold": "NUM",
+    "llm_ham": "LOC",
+    "llm_ham_olasilik": 0.934,
+    "llm_kal": "NUM",
+    "llm_kal_olasilik": 0.761,
+    "sf_dogru_seed": 5,
+    "sf_tahminler_s0_s4": [
+     "NUM",
+     "NUM",
+     "NUM",
+     "NUM",
+     "NUM"
+    ],
+    "sf_cogunluk": "NUM"
+   }
+  },
+  {
+   "set": "trec",
+   "kategori": "ii",
+   "kategori_ad": "kalibre LLM doğru ∧ SF yanlış",
+   "kategori_n": 58,
+   "ornek": {
+    "test_index": 181,
+    "metin": "What is neuropathy ?",
+    "metin_kirpildi": false,
+    "gold": "DESC",
+    "llm_ham": "DESC",
+    "llm_ham_olasilik": 0.896,
+    "llm_kal": "DESC",
+    "llm_kal_olasilik": 0.861,
+    "sf_dogru_seed": 2,
+    "sf_tahminler_s0_s4": [
+     "DESC",
+     "DESC",
+     "ABBR",
+     "ABBR",
+     "ABBR"
+    ],
+    "sf_cogunluk": "ABBR"
+   }
+  },
+  {
+   "set": "trec",
+   "kategori": "iii",
+   "kategori_ad": "SF doğru ∧ kalibre LLM yanlış",
+   "kategori_n": 64,
+   "ornek": {
+    "test_index": 325,
+    "metin": "What does the technical term ISDN mean ?",
+    "metin_kirpildi": false,
+    "gold": "ABBR",
+    "llm_ham": "DESC",
+    "llm_ham_olasilik": 0.998,
+    "llm_kal": "DESC",
+    "llm_kal_olasilik": 0.645,
+    "sf_dogru_seed": 5,
+    "sf_tahminler_s0_s4": [
+     "ABBR",
+     "ABBR",
+     "ABBR",
+     "ABBR",
+     "ABBR"
+    ],
+    "sf_cogunluk": "ABBR"
+   }
+  },
+  {
+   "set": "trec",
+   "kategori": "iv",
+   "kategori_ad": "hepsi yanlış (SF, ham, kalibre)",
+   "kategori_n": 44,
+   "ornek": {
+    "test_index": 3,
+    "metin": "What is an atom ?",
+    "metin_kirpildi": false,
+    "gold": "DESC",
+    "llm_ham": "ENTY",
+    "llm_ham_olasilik": 0.95,
+    "llm_kal": "ENTY",
+    "llm_kal_olasilik": 0.955,
+    "sf_dogru_seed": 2,
+    "sf_tahminler_s0_s4": [
+     "DESC",
+     "DESC",
+     "ABBR",
+     "ABBR",
+     "ABBR"
+    ],
+    "sf_cogunluk": "ABBR"
+   }
+  },
+  {
+   "set": "agnews",
+   "kategori": "i",
+   "kategori_ad": "ham LLM yanlış → kalibre LLM doğru",
+   "kategori_n": 2215,
+   "ornek": {
+    "test_index": 2708,
+    "metin": "Hackers Target Flaw in Microsoft's JPEG NEW YORK (AP) -- In a harbinger of security threats to come, hackers have exploited a newly announced flaw in Microsoft Corp. (MSFT) programs and begun circula…",
+    "metin_kirpildi": true,
+    "gold": "Sci/Tech",
+    "llm_ham": "World",
+    "llm_ham_olasilik": 0.516,
+    "llm_kal": "Sci/Tech",
+    "llm_kal_olasilik": 0.978,
+    "sf_dogru_seed": 5,
+    "sf_tahminler_s0_s4": [
+     "Sci/Tech",
+     "Sci/Tech",
+     "Sci/Tech",
+     "Sci/Tech",
+     "Sci/Tech"
+    ],
+    "sf_cogunluk": "Sci/Tech"
+   }
+  },
+  {
+   "set": "agnews",
+   "kategori": "ii",
+   "kategori_ad": "kalibre LLM doğru ∧ SF yanlış",
+   "kategori_n": 409,
+   "ornek": {
+    "test_index": 5935,
+    "metin": "Swedes beam poetry into outer space (Reuters) Reuters - Swedish poets have broadcast their work into outer space by radio to give alien life forms -- if they exist -- a taste\\of earthling literature.",
+    "metin_kirpildi": false,
+    "gold": "World",
+    "llm_ham": "World",
+    "llm_ham_olasilik": 0.99,
+    "llm_kal": "World",
+    "llm_kal_olasilik": 0.592,
+    "sf_dogru_seed": 2,
+    "sf_tahminler_s0_s4": [
+     "World",
+     "World",
+     "Sci/Tech",
+     "Sci/Tech",
+     "Sci/Tech"
+    ],
+    "sf_cogunluk": "Sci/Tech"
+   }
+  },
+  {
+   "set": "agnews",
+   "kategori": "iii",
+   "kategori_ad": "SF doğru ∧ kalibre LLM yanlış",
+   "kategori_n": 521,
+   "ornek": {
+    "test_index": 2580,
+    "metin": "Hurricane Ivan blows Courts #39; profits away MILLIONS of pounds are likely to be wiped off profits at the Caribbean arm of furniture retailer Courts following the devastating impact of Hurricane Iva…",
+    "metin_kirpildi": true,
+    "gold": "Business",
+    "llm_ham": "World",
+    "llm_ham_olasilik": 0.998,
+    "llm_kal": "World",
+    "llm_kal_olasilik": 0.793,
+    "sf_dogru_seed": 3,
+    "sf_tahminler_s0_s4": [
+     "Business",
+     "World",
+     "Sports",
+     "Business",
+     "Business"
+    ],
+    "sf_cogunluk": "Business"
+   }
+  },
+  {
+   "set": "agnews",
+   "kategori": "iv",
+   "kategori_ad": "hepsi yanlış (SF, ham, kalibre)",
+   "kategori_n": 629,
+   "ornek": {
+    "test_index": 336,
+    "metin": "Chavez victory confirmed Caracas, Venezuela - The results of an audit support the official vote count showing that President Hugo Chavez won this month #39;s recall referendum in Venezuela, the head…",
+    "metin_kirpildi": true,
+    "gold": "Business",
+    "llm_ham": "World",
+    "llm_ham_olasilik": 1.0,
+    "llm_kal": "World",
+    "llm_kal_olasilik": 0.999,
+    "sf_dogru_seed": 0,
+    "sf_tahminler_s0_s4": [
+     "World",
+     "World",
+     "World",
+     "World",
+     "World"
+    ],
+    "sf_cogunluk": "World"
+   }
+  }
+ ]
+}

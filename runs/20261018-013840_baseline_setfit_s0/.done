@@ -1,0 +1,30 @@
+{
+  "rc": 0,
+  "sure_sn": 230.8,
+  "bitis": "2026-10-18T01:42:31",
+  "metrics_var": true,
+  "metrics": {
+    "val_acc_sst2": 0.85,
+    "setfit_val_acc_sst2": 0.85,
+    "val_f1macro_sst2": 0.8400000000000001,
+    "egitim_sure_sn_sst2": 220.48,
+    "ornek_basina_ms_sst2": 48.13,
+    "n_val_sst2": 20,
+    "n_egitim_cift_sst2": 640,
+    "val_cogunluk_orani_sst2": 0.7,
+    "val_tahmin_entropi_sst2": 0.8812908992306927,
+    "val_acc_ort": 0.85,
+    "val_f1macro_ort": 0.8400000000000001,
+    "egitim_sure_sn": 220.48,
+    "cikarim_sure_sn": 0.96,
+    "param_sayisi": 109486464,
+    "seed": 0,
+    "cihaz": "cpu / i7-1165G7",
+    "govde_rev": "6cc9279c672dc57f94445ef259b28a1b736fec8f",
+    "setfit_surum": "1.2.0",
+    "alt_grup": {
+      "sst2_negative": 1.0,
+      "sst2_positive": 0.6666666666666666
+    }
+  }
+}

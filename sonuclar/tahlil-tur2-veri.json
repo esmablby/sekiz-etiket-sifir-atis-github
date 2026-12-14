@@ -1,0 +1,1393 @@
+{
+ "sablon": {
+  "v1": {
+   "sst2": {
+    "ham": 0.778,
+    "kal": 0.86,
+    "kutle_val": 0.9999783283887227,
+    "kutle_u": 0.9999797104238535,
+    "cog_ham": 0.7,
+    "cog_sinif_ham": "negative",
+    "cog_kal": 0.618,
+    "cog_sinif_kal": "negative",
+    "tahmin_orani_ham": {
+     "negative": 0.7,
+     "positive": 0.3
+    },
+    "tv_ham": 0.222,
+    "tv_kal": 0.14,
+    "ece_ham": 0.20046220381250066,
+    "ece_kal": 0.113398551041786,
+    "onsel_u100_merkez": {
+     "negative": 2.96,
+     "positive": -2.96
+    },
+    "onsel_cf_merkez": {
+     "negative": 5.75,
+     "positive": -5.75
+    },
+    "u100_argmax_cog": 0.72,
+    "u100_argmax_cog_sinif": "negative",
+    "recall_ham": {
+     "negative": 1.0,
+     "positive": 0.575
+    },
+    "recall_kal": {
+     "negative": 1.0,
+     "positive": 0.732
+    }
+   },
+   "cr": {
+    "ham": 0.8073089700996677,
+    "kal": 0.8106312292358804,
+    "kutle_val": 0.9999670547405107,
+    "kutle_u": 0.999973673097148,
+    "cog_ham": 0.5382059800664452,
+    "cog_sinif_ham": "negative",
+    "cog_kal": 0.5282392026578073,
+    "cog_sinif_kal": "negative",
+    "tahmin_orani_ham": {
+     "negative": 0.538,
+     "positive": 0.462
+    },
+    "tv_ham": 0.17940199335548168,
+    "tv_kal": 0.16943521594684385,
+    "ece_ham": 0.16690178222855767,
+    "ece_kal": 0.16279934165543203,
+    "onsel_u100_merkez": {
+     "negative": 0.12,
+     "positive": -0.12
+    },
+    "onsel_cf_merkez": {
+     "negative": 5.2,
+     "positive": -5.2
+    },
+    "u100_argmax_cog": 0.54,
+    "u100_argmax_cog_sinif": "positive",
+    "recall_ham": {
+     "negative": 0.981,
+     "positive": 0.71
+    },
+    "recall_kal": {
+     "negative": 0.972,
+     "positive": 0.72
+    }
+   },
+   "trec": {
+    "ham": 0.638,
+    "kal": 0.644,
+    "kutle_val": 0.9057077983621855,
+    "kutle_u": 0.9015143078162445,
+    "cog_ham": 0.336,
+    "cog_sinif_ham": "description and abstract concepts",
+    "cog_kal": 0.24,
+    "cog_sinif_kal": "description and abstract concepts",
+    "tahmin_orani_ham": {
+     "description and abstract concepts": 0.336,
+     "entities": 0.204,
+     "abbreviation": 0.016,
+     "human beings": 0.172,
+     "numeric values": 0.11,
+     "locations": 0.162
+    },
+    "tv_ham": 0.13200000000000003,
+    "tv_kal": 0.16400000000000003,
+    "ece_ham": 0.21300431546565343,
+    "ece_kal": 0.1991588011992236,
+    "onsel_u100_merkez": {
+     "description and abstract concepts": 2.97,
+     "entities": 2.65,
+     "abbreviation": -4.3,
+     "human beings": 3.25,
+     "numeric values": -4.82,
+     "locations": 0.25
+    },
+    "onsel_cf_merkez": {
+     "description and abstract concepts": 4.99,
+     "entities": 2.25,
+     "abbreviation": -2.48,
+     "human beings": 2.7,
+     "numeric values": -5.36,
+     "locations": -2.09
+    },
+    "u100_argmax_cog": 0.38,
+    "u100_argmax_cog_sinif": "description and abstract concepts",
+    "recall_ham": {
+     "description and abstract concepts": 0.813,
+     "entities": 0.405,
+     "abbreviation": 0.875,
+     "human beings": 0.602,
+     "numeric values": 0.625,
+     "locations": 0.789
+    },
+    "recall_kal": {
+     "description and abstract concepts": 0.645,
+     "entities": 0.328,
+     "abbreviation": 0.875,
+     "human beings": 0.566,
+     "numeric values": 0.95,
+     "locations": 0.895
+    }
+   },
+   "agnews": {
+    "ham": 0.572,
+    "kal": 0.846,
+    "kutle_val": 0.9948237837116378,
+    "kutle_u": 0.9784814179675458,
+    "cog_ham": 0.612,
+    "cog_sinif_ham": "World",
+    "cog_kal": 0.292,
+    "cog_sinif_kal": "World",
+    "tahmin_orani_ham": {
+     "World": 0.612,
+     "Sports": 0.086,
+     "Business": 0.158,
+     "Sci/Tech": 0.144
+    },
+    "tv_ham": 0.362,
+    "tv_kal": 0.07,
+    "ece_ham": 0.31596532646254616,
+    "ece_kal": 0.05486408491862785,
+    "onsel_u100_merkez": {
+     "World": 4.38,
+     "Sports": -4.31,
+     "Business": -0.29,
+     "Sci/Tech": 0.22
+    },
+    "onsel_cf_merkez": {
+     "World": 10.71,
+     "Sports": -6.02,
+     "Business": -3.43,
+     "Sci/Tech": -1.27
+    },
+    "u100_argmax_cog": 0.63,
+    "u100_argmax_cog_sinif": "World",
+    "recall_ham": {
+     "World": 0.976,
+     "Sports": 0.336,
+     "Business": 0.48,
+     "Sci/Tech": 0.496
+    },
+    "recall_kal": {
+     "World": 0.928,
+     "Sports": 0.96,
+     "Business": 0.848,
+     "Sci/Tech": 0.648
+    }
+   },
+   "ham_ort": 0.6988272425249169,
+   "kal_ort": 0.7901578073089701
+  },
+  "v2": {
+   "sst2": {
+    "ham": 0.91,
+    "kal": 0.91,
+    "kutle_val": 0.9999487027617772,
+    "kutle_u": 0.9999463419815967,
+    "cog_ham": 0.552,
+    "cog_sinif_ham": "negative",
+    "cog_kal": 0.552,
+    "cog_sinif_kal": "negative",
+    "tahmin_orani_ham": {
+     "negative": 0.552,
+     "positive": 0.448
+    },
+    "tv_ham": 0.07400000000000004,
+    "tv_kal": 0.07400000000000004,
+    "ece_ham": 0.07584592653429997,
+    "ece_kal": 0.07309222432472642,
+    "onsel_u100_merkez": {
+     "negative": 0.05,
+     "positive": -0.05
+    },
+    "onsel_cf_merkez": {
+     "negative": 4.53,
+     "positive": -4.53
+    },
+    "u100_argmax_cog": 0.52,
+    "u100_argmax_cog_sinif": "negative",
+    "recall_ham": {
+     "negative": 0.983,
+     "positive": 0.843
+    },
+    "recall_kal": {
+     "negative": 0.983,
+     "positive": 0.843
+    }
+   },
+   "cr": {
+    "ham": 0.8737541528239202,
+    "kal": 0.8205980066445183,
+    "kutle_val": 0.9999264831564444,
+    "kutle_u": 0.9999183785435393,
+    "cog_ham": 0.5681063122923588,
+    "cog_sinif_ham": "positive",
+    "cog_kal": 0.5083056478405316,
+    "cog_sinif_kal": "positive",
+    "tahmin_orani_ham": {
+     "negative": 0.432,
+     "positive": 0.568
+    },
+    "tv_ham": 0.07308970099667775,
+    "tv_kal": 0.13289036544850497,
+    "ece_ham": 0.11048137816070937,
+    "ece_kal": 0.14781780175507042,
+    "onsel_u100_merkez": {
+     "negative": -2.15,
+     "positive": 2.15
+    },
+    "onsel_cf_merkez": {
+     "negative": 4.29,
+     "positive": -4.29
+    },
+    "u100_argmax_cog": 0.59,
+    "u100_argmax_cog_sinif": "positive",
+    "recall_ham": {
+     "negative": 0.926,
+     "positive": 0.845
+    },
+    "recall_kal": {
+     "negative": 0.935,
+     "positive": 0.756
+    }
+   },
+   "trec": {
+    "ham": 0.738,
+    "kal": 0.708,
+    "kutle_val": 0.92402023641761,
+    "kutle_u": 0.913532401177143,
+    "cog_ham": 0.254,
+    "cog_sinif_ham": "description and abstract concepts",
+    "cog_kal": 0.234,
+    "cog_sinif_kal": "description and abstract concepts",
+    "tahmin_orani_ham": {
+     "description and abstract concepts": 0.254,
+     "entities": 0.222,
+     "abbreviation": 0.016,
+     "human beings": 0.202,
+     "numeric values": 0.124,
+     "locations": 0.182
+    },
+    "tv_ham": 0.07,
+    "tv_kal": 0.14200000000000002,
+    "ece_ham": 0.15138899736175787,
+    "ece_kal": 0.16858922222214817,
+    "onsel_u100_merkez": {
+     "description and abstract concepts": 1.88,
+     "entities": 3.24,
+     "abbreviation": -5.28,
+     "human beings": 2.39,
+     "numeric values": -3.53,
+     "locations": 1.3
+    },
+    "onsel_cf_merkez": {
+     "description and abstract concepts": 5.61,
+     "entities": 2.43,
+     "abbreviation": -4.04,
+     "human beings": 0.78,
+     "numeric values": -4.15,
+     "locations": -0.64
+    },
+    "u100_argmax_cog": 0.27,
+    "u100_argmax_cog_sinif": "description and abstract concepts",
+    "recall_ham": {
+     "description and abstract concepts": 0.748,
+     "entities": 0.603,
+     "abbreviation": 0.875,
+     "human beings": 0.77,
+     "numeric values": 0.713,
+     "locations": 0.895
+    },
+    "recall_kal": {
+     "description and abstract concepts": 0.71,
+     "entities": 0.336,
+     "abbreviation": 0.875,
+     "human beings": 0.779,
+     "numeric values": 0.938,
+     "locations": 0.908
+    }
+   },
+   "agnews": {
+    "ham": 0.466,
+    "kal": 0.808,
+    "kutle_val": 0.9938801182743885,
+    "kutle_u": 0.9865081362300933,
+    "cog_ham": 0.678,
+    "cog_sinif_ham": "World",
+    "cog_kal": 0.332,
+    "cog_sinif_kal": "Business",
+    "tahmin_orani_ham": {
+     "World": 0.678,
+     "Sports": 0.086,
+     "Business": 0.228,
+     "Sci/Tech": 0.008
+    },
+    "tv_ham": 0.42800000000000005,
+    "tv_kal": 0.09400000000000001,
+    "ece_ham": 0.43148807317532184,
+    "ece_kal": 0.09644779596187614,
+    "onsel_u100_merkez": {
+     "World": 5.76,
+     "Sports": -2.75,
+     "Business": 0.98,
+     "Sci/Tech": -3.99
+    },
+    "onsel_cf_merkez": {
+     "World": 12.91,
+     "Sports": -3.67,
+     "Business": -1.7,
+     "Sci/Tech": -7.53
+    },
+    "u100_argmax_cog": 0.71,
+    "u100_argmax_cog_sinif": "World",
+    "recall_ham": {
+     "World": 0.976,
+     "Sports": 0.336,
+     "Business": 0.52,
+     "Sci/Tech": 0.032
+    },
+    "recall_kal": {
+     "World": 0.904,
+     "Sports": 0.968,
+     "Business": 0.856,
+     "Sci/Tech": 0.504
+    }
+   },
+   "ham_ort": 0.7469385382059801,
+   "kal_ort": 0.8116495016611296
+  },
+  "v3": {
+   "sst2": {
+    "ham": 0.88,
+    "kal": 0.912,
+    "kutle_val": 0.31480172103617576,
+    "kutle_u": 0.2964842929228903,
+    "cog_ham": 0.598,
+    "cog_sinif_ham": "negative",
+    "cog_kal": 0.566,
+    "cog_sinif_kal": "negative",
+    "tahmin_orani_ham": {
+     "negative": 0.598,
+     "positive": 0.402
+    },
+    "tv_ham": 0.12,
+    "tv_kal": 0.088,
+    "ece_ham": 0.09465833674255544,
+    "ece_kal": 0.06798223669648389,
+    "onsel_u100_merkez": {
+     "negative": 0.81,
+     "positive": -0.81
+    },
+    "onsel_cf_merkez": {
+     "negative": 0.68,
+     "positive": -0.68
+    },
+    "u100_argmax_cog": 0.6,
+    "u100_argmax_cog_sinif": "negative",
+    "recall_ham": {
+     "negative": 1.0,
+     "positive": 0.77
+    },
+    "recall_kal": {
+     "negative": 1.0,
+     "positive": 0.831
+    }
+   },
+   "cr": {
+    "ham": 0.8970099667774086,
+    "kal": 0.867109634551495,
+    "kutle_val": 0.49202382908703224,
+    "kutle_u": 0.48989566269818147,
+    "cog_ham": 0.5913621262458472,
+    "cog_sinif_ham": "positive",
+    "cog_kal": 0.5614617940199336,
+    "cog_sinif_kal": "positive",
+    "tahmin_orani_ham": {
+     "negative": 0.409,
+     "positive": 0.591
+    },
+    "tv_ham": 0.04983388704318936,
+    "tv_kal": 0.07973421926910296,
+    "ece_ham": 0.10428187441349972,
+    "ece_kal": 0.10964452126394542,
+    "onsel_u100_merkez": {
+     "negative": -0.98,
+     "positive": 0.98
+    },
+    "onsel_cf_merkez": {
+     "negative": 0.35,
+     "positive": -0.35
+    },
+    "u100_argmax_cog": 0.64,
+    "u100_argmax_cog_sinif": "positive",
+    "recall_ham": {
+     "negative": 0.926,
+     "positive": 0.881
+    },
+    "recall_kal": {
+     "negative": 0.926,
+     "positive": 0.834
+    }
+   },
+   "trec": {
+    "ham": 0.476,
+    "kal": 0.6,
+    "kutle_val": 0.06856830199909209,
+    "kutle_u": 0.06340684129916849,
+    "cog_ham": 0.364,
+    "cog_sinif_ham": "description and abstract concepts",
+    "cog_kal": 0.228,
+    "cog_sinif_kal": "description and abstract concepts",
+    "tahmin_orani_ham": {
+     "description and abstract concepts": 0.364,
+     "entities": 0.192,
+     "abbreviation": 0.0,
+     "human beings": 0.36,
+     "numeric values": 0.05,
+     "locations": 0.034
+    },
+    "tv_ham": 0.284,
+    "tv_kal": 0.15000000000000002,
+    "ece_ham": 0.20103828998870177,
+    "ece_kal": 0.1043177944338329,
+    "onsel_u100_merkez": {
+     "description and abstract concepts": 4.66,
+     "entities": 4.08,
+     "abbreviation": -5.75,
+     "human beings": 5.11,
+     "numeric values": -4.81,
+     "locations": -3.29
+    },
+    "onsel_cf_merkez": {
+     "description and abstract concepts": 0.49,
+     "entities": 0.74,
+     "abbreviation": -0.35,
+     "human beings": 0.62,
+     "numeric values": -1.63,
+     "locations": 0.13
+    },
+    "u100_argmax_cog": 0.38,
+    "u100_argmax_cog_sinif": "description and abstract concepts",
+    "recall_ham": {
+     "description and abstract concepts": 0.86,
+     "entities": 0.267,
+     "abbreviation": 0.0,
+     "human beings": 0.646,
+     "numeric values": 0.312,
+     "locations": 0.224
+    },
+    "recall_kal": {
+     "description and abstract concepts": 0.682,
+     "entities": 0.388,
+     "abbreviation": 0.875,
+     "human beings": 0.336,
+     "numeric values": 0.95,
+     "locations": 0.803
+    }
+   },
+   "agnews": {
+    "ham": 0.792,
+    "kal": 0.84,
+    "kutle_val": 0.08197603838449491,
+    "kutle_u": 0.07646671524581285,
+    "cog_ham": 0.354,
+    "cog_sinif_ham": "World",
+    "cog_kal": 0.286,
+    "cog_sinif_kal": "Business",
+    "tahmin_orani_ham": {
+     "World": 0.354,
+     "Sports": 0.206,
+     "Business": 0.268,
+     "Sci/Tech": 0.172
+    },
+    "tv_ham": 0.12200000000000001,
+    "tv_kal": 0.08399999999999998,
+    "ece_ham": 0.05044080037667739,
+    "ece_kal": 0.06290300215443832,
+    "onsel_u100_merkez": {
+     "World": 0.87,
+     "Sports": -1.53,
+     "Business": 0.26,
+     "Sci/Tech": 0.4
+    },
+    "onsel_cf_merkez": {
+     "World": 2.61,
+     "Sports": -1.14,
+     "Business": -2.17,
+     "Sci/Tech": 0.71
+    },
+    "u100_argmax_cog": 0.3,
+    "u100_argmax_cog_sinif": "World",
+    "recall_ham": {
+     "World": 0.952,
+     "Sports": 0.816,
+     "Business": 0.776,
+     "Sci/Tech": 0.624
+    },
+    "recall_kal": {
+     "World": 0.928,
+     "Sports": 0.976,
+     "Business": 0.856,
+     "Sci/Tech": 0.6
+    }
+   },
+   "ham_ort": 0.7612524916943522,
+   "kal_ort": 0.8047774086378737
+  },
+  "v4": {
+   "sst2": {
+    "ham": 0.75,
+    "kal": 0.86,
+    "kutle_val": 0.9994641943301787,
+    "kutle_u": 0.9995026575920815,
+    "cog_ham": 0.728,
+    "cog_sinif_ham": "negative",
+    "cog_kal": 0.61,
+    "cog_sinif_kal": "negative",
+    "tahmin_orani_ham": {
+     "negative": 0.728,
+     "positive": 0.272
+    },
+    "tv_ham": 0.25,
+    "tv_kal": 0.132,
+    "ece_ham": 0.2176021570886349,
+    "ece_kal": 0.1195513798019299,
+    "onsel_u100_merkez": {
+     "negative": 3.28,
+     "positive": -3.28
+    },
+    "onsel_cf_merkez": {
+     "negative": 5.09,
+     "positive": -5.09
+    },
+    "u100_argmax_cog": 0.78,
+    "u100_argmax_cog_sinif": "negative",
+    "recall_ham": {
+     "negative": 1.0,
+     "positive": 0.521
+    },
+    "recall_kal": {
+     "negative": 0.992,
+     "positive": 0.739
+    }
+   },
+   "cr": {
+    "ham": 0.717607973421927,
+    "kal": 0.7740863787375415,
+    "kutle_val": 0.9993678548811622,
+    "kutle_u": 0.9993576526483718,
+    "cog_ham": 0.6411960132890365,
+    "cog_sinif_ham": "negative",
+    "cog_kal": 0.584717607973422,
+    "cog_sinif_kal": "negative",
+    "tahmin_orani_ham": {
+     "negative": 0.641,
+     "positive": 0.359
+    },
+    "tv_ham": 0.28239202657807305,
+    "tv_kal": 0.22591362126245848,
+    "ece_ham": 0.2550326214750554,
+    "ece_kal": 0.20650641707186754,
+    "onsel_u100_merkez": {
+     "negative": 1.17,
+     "positive": -1.17
+    },
+    "onsel_cf_merkez": {
+     "negative": 4.78,
+     "positive": -4.78
+    },
+    "u100_argmax_cog": 0.6,
+    "u100_argmax_cog_sinif": "negative",
+    "recall_ham": {
+     "negative": 1.0,
+     "positive": 0.56
+    },
+    "recall_kal": {
+     "negative": 1.0,
+     "positive": 0.648
+    }
+   },
+   "trec": {
+    "ham": 0.506,
+    "kal": 0.612,
+    "kutle_val": 0.9976138049940153,
+    "kutle_u": 0.998239163195462,
+    "cog_ham": 0.504,
+    "cog_sinif_ham": "description and abstract concepts",
+    "cog_kal": 0.33,
+    "cog_sinif_kal": "description and abstract concepts",
+    "tahmin_orani_ham": {
+     "description and abstract concepts": 0.504,
+     "entities": 0.218,
+     "abbreviation": 0.016,
+     "human beings": 0.044,
+     "numeric values": 0.09,
+     "locations": 0.128
+    },
+    "tv_ham": 0.29000000000000004,
+    "tv_kal": 0.17000000000000004,
+    "ece_ham": 0.4296355223971393,
+    "ece_kal": 0.27331085311749037,
+    "onsel_u100_merkez": {
+     "description and abstract concepts": 6.91,
+     "entities": 4.72,
+     "abbreviation": -6.42,
+     "human beings": -0.57,
+     "numeric values": -5.33,
+     "locations": 0.69
+    },
+    "onsel_cf_merkez": {
+     "description and abstract concepts": 10.65,
+     "entities": 0.64,
+     "abbreviation": -3.95,
+     "human beings": 1.58,
+     "numeric values": -6.09,
+     "locations": -2.83
+    },
+    "u100_argmax_cog": 0.45,
+    "u100_argmax_cog_sinif": "description and abstract concepts",
+    "recall_ham": {
+     "description and abstract concepts": 0.963,
+     "entities": 0.172,
+     "abbreviation": 0.875,
+     "human beings": 0.186,
+     "numeric values": 0.55,
+     "locations": 0.763
+    },
+    "recall_kal": {
+     "description and abstract concepts": 0.701,
+     "entities": 0.25,
+     "abbreviation": 0.875,
+     "human beings": 0.628,
+     "numeric values": 0.7,
+     "locations": 0.895
+    }
+   },
+   "agnews": {
+    "ham": 0.87,
+    "kal": 0.864,
+    "kutle_val": 0.9949526643201575,
+    "kutle_u": 0.9977758261106239,
+    "cog_ham": 0.286,
+    "cog_sinif_ham": "World",
+    "cog_kal": 0.296,
+    "cog_sinif_kal": "World",
+    "tahmin_orani_ham": {
+     "World": 0.286,
+     "Sports": 0.248,
+     "Business": 0.28,
+     "Sci/Tech": 0.186
+    },
+    "tv_ham": 0.066,
+    "tv_kal": 0.046,
+    "ece_ham": 0.1082864085142265,
+    "ece_kal": 0.1145029189937741,
+    "onsel_u100_merkez": {
+     "World": -0.37,
+     "Sports": -2.11,
+     "Business": 2.07,
+     "Sci/Tech": 0.41
+    },
+    "onsel_cf_merkez": {
+     "World": 8.39,
+     "Sports": -5.4,
+     "Business": -2.31,
+     "Sci/Tech": -0.69
+    },
+    "u100_argmax_cog": 0.26,
+    "u100_argmax_cog_sinif": "Sports",
+    "recall_ham": {
+     "World": 0.944,
+     "Sports": 0.952,
+     "Business": 0.888,
+     "Sci/Tech": 0.696
+    },
+    "recall_kal": {
+     "World": 0.944,
+     "Sports": 0.96,
+     "Business": 0.824,
+     "Sci/Tech": 0.728
+    }
+   },
+   "ham_ort": 0.7109019933554818,
+   "kal_ort": 0.7775215946843853
+  },
+  "v5": {
+   "sst2": {
+    "ham": 0.896,
+    "kal": 0.908,
+    "kutle_val": 0.9997738943154171,
+    "kutle_u": 0.9997811074403691,
+    "cog_ham": 0.558,
+    "cog_sinif_ham": "negative",
+    "cog_kal": 0.546,
+    "cog_sinif_kal": "negative",
+    "tahmin_orani_ham": {
+     "negative": 0.558,
+     "positive": 0.442
+    },
+    "tv_ham": 0.08000000000000004,
+    "tv_kal": 0.06800000000000003,
+    "ece_ham": 0.09863323599776931,
+    "ece_kal": 0.08794615091556557,
+    "onsel_u100_merkez": {
+     "negative": 0.79,
+     "positive": -0.79
+    },
+    "onsel_cf_merkez": {
+     "negative": 4.52,
+     "positive": -4.52
+    },
+    "u100_argmax_cog": 0.54,
+    "u100_argmax_cog_sinif": "negative",
+    "recall_ham": {
+     "negative": 0.975,
+     "positive": 0.824
+    },
+    "recall_kal": {
+     "negative": 0.975,
+     "positive": 0.847
+    }
+   },
+   "cr": {
+    "ham": 0.8803986710963455,
+    "kal": 0.8770764119601329,
+    "kutle_val": 0.9989676380543338,
+    "kutle_u": 0.9996638926234912,
+    "cog_ham": 0.5548172757475083,
+    "cog_sinif_ham": "positive",
+    "cog_kal": 0.5514950166112956,
+    "cog_sinif_kal": "positive",
+    "tahmin_orani_ham": {
+     "negative": 0.445,
+     "positive": 0.555
+    },
+    "tv_ham": 0.08637873754152822,
+    "tv_kal": 0.08970099667774087,
+    "ece_ham": 0.11677934187398376,
+    "ece_kal": 0.11604498017125604,
+    "onsel_u100_merkez": {
+     "negative": -1.09,
+     "positive": 1.09
+    },
+    "onsel_cf_merkez": {
+     "negative": 3.35,
+     "positive": -3.35
+    },
+    "u100_argmax_cog": 0.6,
+    "u100_argmax_cog_sinif": "positive",
+    "recall_ham": {
+     "negative": 0.954,
+     "positive": 0.839
+    },
+    "recall_kal": {
+     "negative": 0.954,
+     "positive": 0.834
+    }
+   },
+   "trec": {
+    "ham": 0.686,
+    "kal": 0.646,
+    "kutle_val": 0.9565665681788437,
+    "kutle_u": 0.9642557205108931,
+    "cog_ham": 0.268,
+    "cog_sinif_ham": "human beings",
+    "cog_kal": 0.218,
+    "cog_sinif_kal": "human beings",
+    "tahmin_orani_ham": {
+     "description and abstract concepts": 0.118,
+     "entities": 0.224,
+     "abbreviation": 0.02,
+     "human beings": 0.268,
+     "numeric values": 0.154,
+     "locations": 0.216
+    },
+    "tv_ham": 0.11000000000000001,
+    "tv_kal": 0.14400000000000002,
+    "ece_ham": 0.20054835132348078,
+    "ece_kal": 0.24113052522549083,
+    "onsel_u100_merkez": {
+     "description and abstract concepts": -0.34,
+     "entities": 2.69,
+     "abbreviation": -5.25,
+     "human beings": 2.79,
+     "numeric values": -1.53,
+     "locations": 1.64
+    },
+    "onsel_cf_merkez": {
+     "description and abstract concepts": 1.29,
+     "entities": 3.81,
+     "abbreviation": -4.36,
+     "human beings": 7.64,
+     "numeric values": -4.47,
+     "locations": -3.92
+    },
+    "u100_argmax_cog": 0.29,
+    "u100_argmax_cog_sinif": "locations",
+    "recall_ham": {
+     "description and abstract concepts": 0.364,
+     "entities": 0.621,
+     "abbreviation": 0.875,
+     "human beings": 0.761,
+     "numeric values": 0.812,
+     "locations": 0.974
+    },
+    "recall_kal": {
+     "description and abstract concepts": 0.486,
+     "entities": 0.336,
+     "abbreviation": 0.875,
+     "human beings": 0.735,
+     "numeric values": 0.912,
+     "locations": 0.908
+    }
+   },
+   "agnews": {
+    "ham": 0.878,
+    "kal": 0.9,
+    "kutle_val": 0.9658070554098224,
+    "kutle_u": 0.9767795282701668,
+    "cog_ham": 0.316,
+    "cog_sinif_ham": "Business",
+    "cog_kal": 0.26,
+    "cog_sinif_kal": "Sports",
+    "tahmin_orani_ham": {
+     "World": 0.232,
+     "Sports": 0.256,
+     "Business": 0.316,
+     "Sci/Tech": 0.196
+    },
+    "tv_ham": 0.072,
+    "tv_kal": 0.02800000000000001,
+    "ece_ham": 0.09143624635155546,
+    "ece_kal": 0.0819239922305354,
+    "onsel_u100_merkez": {
+     "World": -3.1,
+     "Sports": -0.89,
+     "Business": 3.03,
+     "Sci/Tech": 0.95
+    },
+    "onsel_cf_merkez": {
+     "World": 3.24,
+     "Sports": -5.69,
+     "Business": 0.33,
+     "Sci/Tech": 2.13
+    },
+    "u100_argmax_cog": 0.27,
+    "u100_argmax_cog_sinif": "Business",
+    "recall_ham": {
+     "World": 0.864,
+     "Sports": 0.984,
+     "Business": 0.944,
+     "Sci/Tech": 0.72
+    },
+    "recall_kal": {
+     "World": 0.928,
+     "Sports": 0.992,
+     "Business": 0.888,
+     "Sci/Tech": 0.792
+    }
+   },
+   "ham_ort": 0.8350996677740864,
+   "kal_ort": 0.8327691029900331
+  }
+ },
+ "sf": {
+  "sst2": 0.874,
+  "cr": 0.8870431893687708,
+  "trec": 0.7664,
+  "agnews": 0.8468,
+  "ort": 0.8435607973421927
+ },
+ "sf_eksi_llm": {
+  "v1_ham": {
+   "set": {
+    "sst2": [
+     0.096,
+     0.06239000000000001,
+     0.12919999999999998
+    ],
+    "cr": [
+     0.07973421926910298,
+     0.037209302325581395,
+     0.12491694352159466
+    ],
+    "trec": [
+     0.12840000000000001,
+     0.08359,
+     0.17279999999999998
+    ],
+    "agnews": [
+     0.27479999999999993,
+     0.23199,
+     0.3184099999999999
+    ]
+   },
+   "ort": [
+    0.14473355481727573,
+    0.12354715946843856,
+    0.16510789867109635
+   ]
+  },
+  "v1_kal": {
+   "set": {
+    "sst2": [
+     0.014000000000000007,
+     -0.013199999999999995,
+     0.04160999999999996
+    ],
+    "cr": [
+     0.07641196013289037,
+     0.034534883720930235,
+     0.12159468438538204
+    ],
+    "trec": [
+     0.12240000000000001,
+     0.08479,
+     0.16200999999999996
+    ],
+    "agnews": [
+     0.0008000000000000043,
+     -0.024409999999999994,
+     0.02600999999999995
+    ]
+   },
+   "ort": [
+    0.053402990033222596,
+    0.035746777408637874,
+    0.07065568106312292
+   ]
+  },
+  "v2_ham": {
+   "set": {
+    "sst2": [
+     -0.03599999999999999,
+     -0.06119999999999999,
+     -0.008399999999999996
+    ],
+    "cr": [
+     0.013289036544850504,
+     -0.02126245847176079,
+     0.04916943521594684
+    ],
+    "trec": [
+     0.0284,
+     -0.0104,
+     0.06720000000000001
+    ],
+    "agnews": [
+     0.38079999999999997,
+     0.3372,
+     0.4264
+    ]
+   },
+   "ort": [
+    0.09662225913621263,
+    0.07814668604651163,
+    0.11558109634551494
+   ]
+  },
+  "v2_kal": {
+   "set": {
+    "sst2": [
+     -0.03599999999999999,
+     -0.06119999999999999,
+     -0.008399999999999996
+    ],
+    "cr": [
+     0.0664451827242525,
+     0.025913621262458473,
+     0.10832225913621253
+    ],
+    "trec": [
+     0.05840000000000001,
+     0.021589999999999998,
+     0.0952
+    ],
+    "agnews": [
+     0.03880000000000001,
+     0.0039900000000000005,
+     0.074
+    ]
+   },
+   "ort": [
+    0.03191129568106313,
+    0.014055921926910304,
+    0.04963783222591363
+   ]
+  },
+  "v3_ham": {
+   "set": {
+    "sst2": [
+     -0.005999999999999995,
+     -0.031599999999999996,
+     0.021209999999999955
+    ],
+    "cr": [
+     -0.009966777408637873,
+     -0.04186046511627906,
+     0.022607973421926823
+    ],
+    "trec": [
+     0.2904,
+     0.24,
+     0.34041
+    ],
+    "agnews": [
+     0.05480000000000001,
+     0.021200000000000007,
+     0.0872
+    ]
+   },
+   "ort": [
+    0.08230830564784053,
+    0.06309760797342193,
+    0.10085725913621262
+   ]
+  },
+  "v3_kal": {
+   "set": {
+    "sst2": [
+     -0.038,
+     -0.06359999999999999,
+     -0.011999999999999997
+    ],
+    "cr": [
+     0.019933554817275746,
+     -0.016611295681063117,
+     0.059800664451827246
+    ],
+    "trec": [
+     0.1664,
+     0.12479,
+     0.20760999999999996
+    ],
+    "agnews": [
+     0.006800000000000003,
+     -0.019599999999999996,
+     0.0328
+    ]
+   },
+   "ort": [
+    0.03878338870431893,
+    0.02216210132890366,
+    0.05584694352159469
+   ]
+  },
+  "v4_ham": {
+   "set": {
+    "sst2": [
+     0.124,
+     0.08760000000000001,
+     0.16240000000000002
+    ],
+    "cr": [
+     0.16943521594684383,
+     0.11495016611295682,
+     0.22725913621262453
+    ],
+    "trec": [
+     0.26039999999999996,
+     0.214,
+     0.308
+    ],
+    "agnews": [
+     -0.023199999999999995,
+     -0.045599999999999995,
+     0.0004000000000000039
+    ]
+   },
+   "ort": [
+    0.13265880398671095,
+    0.11203400332225913,
+    0.15446795681063122
+   ]
+  },
+  "v4_kal": {
+   "set": {
+    "sst2": [
+     0.014000000000000007,
+     -0.013199999999999993,
+     0.04160000000000001
+    ],
+    "cr": [
+     0.11295681063122924,
+     0.0637873754152824,
+     0.16546511627906968
+    ],
+    "trec": [
+     0.1544,
+     0.11119000000000001,
+     0.1956
+    ],
+    "agnews": [
+     -0.017199999999999993,
+     -0.03839999999999999,
+     0.006009999999999954
+    ]
+   },
+   "ort": [
+    0.06603920265780731,
+    0.04784430232558139,
+    0.08505070598006644
+   ]
+  },
+  "v5_ham": {
+   "set": {
+    "sst2": [
+     -0.021999999999999992,
+     -0.04319999999999999,
+     0.0016099999999999548
+    ],
+    "cr": [
+     0.006644518272425249,
+     -0.026611295681063123,
+     0.0432059800664451
+    ],
+    "trec": [
+     0.0804,
+     0.04599,
+     0.11520999999999994
+    ],
+    "agnews": [
+     -0.031199999999999995,
+     -0.05439999999999999,
+     -0.007999999999999991
+    ]
+   },
+   "ort": [
+    0.008461129568106317,
+    -0.005882491694352152,
+    0.023044725913621264
+   ]
+  },
+  "v5_kal": {
+   "set": {
+    "sst2": [
+     -0.033999999999999996,
+     -0.054799999999999995,
+     -0.010799999999999994
+    ],
+    "cr": [
+     0.009966777408637873,
+     -0.025249169435215945,
+     0.04717607973421927
+    ],
+    "trec": [
+     0.12040000000000001,
+     0.086,
+     0.1564
+    ],
+    "agnews": [
+     -0.0532,
+     -0.07319999999999999,
+     -0.031990000000000046
+    ]
+   },
+   "ort": [
+    0.010791694352159473,
+    -0.0040402657807308865,
+    0.025619925249169437
+   ]
+  },
+  "sablon_ort_ham": {
+   "set": {
+    "sst2": [
+     0.031200000000000002,
+     0.007590000000000003,
+     0.054799999999999995
+    ],
+    "cr": [
+     0.051827242524916946,
+     0.019269102990033222,
+     0.08704318936877076
+    ],
+    "trec": [
+     0.1576,
+     0.12598999999999996,
+     0.18839999999999998
+    ],
+    "agnews": [
+     0.13119999999999998,
+     0.10840000000000001,
+     0.1548
+    ]
+   },
+   "ort": [
+    0.09295681063122924,
+    0.0787402657807309,
+    0.10703139534883718
+   ]
+  },
+  "sablon_ort_kal": {
+   "set": {
+    "sst2": [
+     -0.015999999999999993,
+     -0.03719999999999999,
+     0.005600000000000005
+    ],
+    "cr": [
+     0.05714285714285713,
+     0.023255813953488365,
+     0.09370431893687699
+    ],
+    "trec": [
+     0.1244,
+     0.09439000000000002,
+     0.15439999999999998
+    ],
+    "agnews": [
+     -0.004799999999999999,
+     -0.0224,
+     0.014009999999999946
+    ]
+   },
+   "ort": [
+    0.04018571428571428,
+    0.026795332225913623,
+    0.053743911960132895
+   ]
+  }
+ },
+ "router_kesifsel": {
+  "v1_kal": {
+   "ort": 0.8440352159468439,
+   "delta_k": [
+    -0.23,
+    1.0,
+    0.37,
+    -0.43,
+    -0.47
+   ],
+   "delta_ort": 0.047441860465116115,
+   "n_pozitif": 2,
+   "oracle_ort": 0.9161754152823921,
+   "isabet": 0.5188172043010753
+  },
+  "v1_ham": {
+   "ort": 0.8401691029900332,
+   "delta_k": [
+    -1.01,
+    -0.05,
+    0.07,
+    -0.42,
+    -0.28
+   ],
+   "delta_ort": -0.33916943521595133,
+   "n_pozitif": 1,
+   "oracle_ort": 0.9155415282392025,
+   "isabet": 0.46875
+  },
+  "v2_kal": {
+   "ort": 0.8503674418604652,
+   "delta_k": [
+    0.65,
+    1.43,
+    1.27,
+    -0.33,
+    0.38
+   ],
+   "delta_ort": 0.6806644518272398,
+   "n_pozitif": 4,
+   "oracle_ort": 0.9269126245847176,
+   "isabet": 0.5913461538461539
+  },
+  "v2_ham": {
+   "ort": 0.8452930232558138,
+   "delta_k": [
+    0.27,
+    0.37,
+    0.52,
+    -0.53,
+    0.25
+   ],
+   "delta_ort": 0.1732225913621277,
+   "n_pozitif": 4,
+   "oracle_ort": 0.9235076411960131,
+   "isabet": 0.5201005025125628
+  },
+  "v3_kal": {
+   "ort": 0.8495946843853821,
+   "delta_k": [
+    0.25,
+    1.72,
+    0.87,
+    0.03,
+    0.15
+   ],
+   "delta_ort": 0.6033887043189323,
+   "n_pozitif": 5,
+   "oracle_ort": 0.9206398671096345,
+   "isabet": 0.5868945868945868
+  },
+  "v3_ham": {
+   "ort": 0.8478913621262458,
+   "delta_k": [
+    0.5,
+    0.72,
+    0.52,
+    0.45,
+    -0.02
+   ],
+   "delta_ort": 0.4330564784053115,
+   "n_pozitif": 4,
+   "oracle_ort": 0.9215382059800664,
+   "isabet": 0.556497175141243
+  },
+  "v4_kal": {
+   "ort": 0.8431385382059802,
+   "delta_k": [
+    -0.5,
+    0.27,
+    0.2,
+    0.18,
+    -0.37
+   ],
+   "delta_ort": -0.04222591362126327,
+   "n_pozitif": 3,
+   "oracle_ort": 0.9154398671096345,
+   "isabet": 0.5123287671232877
+  },
+  "v4_ham": {
+   "ort": 0.8412401993355483,
+   "delta_k": [
+    -1.08,
+    0.37,
+    0.22,
+    -0.3,
+    -0.37
+   ],
+   "delta_ort": -0.23205980066445475,
+   "n_pozitif": 2,
+   "oracle_ort": 0.9171398671096345,
+   "isabet": 0.4895833333333333
+  },
+  "v5_kal": {
+   "ort": 0.8498285714285714,
+   "delta_k": [
+    0.55,
+    1.03,
+    0.95,
+    0.75,
+    -0.15
+   ],
+   "delta_ort": 0.626777408637873,
+   "n_pozitif": 4,
+   "oracle_ort": 0.9175398671096346,
+   "isabet": 0.5855614973262032
+  },
+  "v5_ham": {
+   "ort": 0.847894684385382,
+   "delta_k": [
+    0.43,
+    0.78,
+    0.4,
+    0.8,
+    -0.25
+   ],
+   "delta_ort": 0.43338870431892884,
+   "n_pozitif": 4,
+   "oracle_ort": 0.9203398671096344,
+   "isabet": 0.5591397849462365
+  }
+ }
+}

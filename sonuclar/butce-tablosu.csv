@@ -1,0 +1,26 @@
+faz,kuyruk,asama,n_kosum,n_rc0,rc_dagilimi,cpu_sa_toplam,cpu_sa_rc0,kuyruk_acikligi_sa,ilk_baslangic,son_bitis,n_varyant,varyantlar
+K3 baseline/replikasyon,k3-baseline,1,2,2,0:2,0.1335,0.1335,0.1336,2026-10-18T01:38:40,2026-10-18T01:46:41,2,baseline_llm0 baseline_setfit
+K3 baseline/replikasyon,k3-baseline,2,2,2,0:2,0.6721,0.6721,0.6722,2026-10-18T01:46:41,2026-10-18T02:27:01,2,baseline_llm0 baseline_setfit
+K3 baseline/replikasyon,k3-baseline-v2,1,2,2,0:2,0.1361,0.1361,0.1361,2026-10-18T02:28:02,2026-10-18T02:36:12,2,baseline_llm0 baseline_setfit
+K3 baseline/replikasyon,k3-baseline-v2,2,2,2,0:2,0.6752,0.6752,0.6753,2026-10-18T02:36:12,2026-10-18T03:16:43,2,baseline_llm0 baseline_setfit
+K3 baseline/replikasyon,k3-baseline-v2,3,6,6,0:6,2.9941,2.9941,2.9944,2026-10-18T03:16:43,2026-10-18T06:16:23,2,baseline_llm0 baseline_setfit
+K4 tur 1,tur1,1,3,3,0:3,0.1508,0.1508,0.1508,2026-10-18T12:40:19,2026-10-18T12:49:22,3,H01_llm_kalib_u400 H02_hibrit_pl8 H03_sifir_etiket_pl8
+K4 tur 1,tur1,2,4,4,0:4,1.1645,1.1645,1.1647,2026-10-18T12:49:22,2026-10-18T13:59:15,3,H01_llm_kalib_u400 H02_hibrit_pl8 H03_sifir_etiket_pl8
+K4 tur 1,tur1,3,15,15,0:15,5.5433,5.5433,5.5439,2026-10-18T13:59:15,2026-10-18T19:31:53,3,H01_llm_kalib_u400 H02_hibrit_pl8 H03_sifir_etiket_pl8
+K4 tur 1,tur1-alt1,1,1,1,0:1,0.1105,0.1105,0.1106,2026-10-18T07:02:44,2026-10-18T07:09:22,1,alt1_onbellek
+K4 tur 1,tur1-alt1,2,1,1,0:1,0.4756,0.4756,0.4758,2026-10-18T07:09:22,2026-10-18T07:37:55,1,alt1_onbellek
+K4 tur 1,tur1-alt1,3,1,1,0:1,5.0368,5.0368,5.0367,2026-10-18T07:37:55,2026-10-18T12:40:07,1,alt1_onbellek
+K4 tur 2,tur2,1,5,5,0:5,0.4703,0.4703,0.4706,2026-10-18T20:20:30,2026-10-18T20:48:44,5,H05_prompt_v1_tekrar H05_prompt_v2 H05_prompt_v3 H05_prompt_v4 H05_prompt_v5
+K4 tur 2,tur2,2,4,4,0:4,0.7512,0.7512,0.7514,2026-10-18T20:48:45,2026-10-18T21:33:50,4,H05_prompt_v2 H05_prompt_v3 H05_prompt_v4 H05_prompt_v5
+K4 tur 2,tur2-fg,1,5,5,0:5,0.1074,0.1074,0.1342,2026-10-18T20:08:30,2026-10-18T20:16:33,5,H05_prompt_v1_tekrar H05_prompt_v2 H05_prompt_v3 H05_prompt_v4 H05_prompt_v5
+K4 tur 2,tur2-h04,1,5,3,0:3; 96:2,0.0003,0.0003,0.0072,2026-10-18T20:02:33,2026-10-18T20:02:59,3,H04_denetim_q0 H04_denetim_q1 H04_router_q10
+K4 tur 2,tur2-h04-v2,1,3,3,0:3,0.0003,0.0003,0.0006,2026-10-18T20:03:11,2026-10-18T20:03:13,3,H04_denetim_q0 H04_denetim_q1 H04_router_q10
+K4 tur 2,tur2-h04-v2,2,1,1,0:1,0.0001,0.0001,0.0000,2026-10-18T20:03:20,2026-10-18T20:03:20,1,H04_router_q10
+K4 tur 2,tur2-h04-v2,3,5,5,0:5,0.0005,0.0005,0.0006,2026-10-18T20:03:30,2026-10-18T20:03:32,1,H04_router_q10
+K4 tur 2,tur2-v2,3,4,4,0:4,5.1256,5.1256,5.1256,2026-10-18T21:34:51,2026-10-19T02:42:23,4,H05_prompt_v2 H05_prompt_v3 H05_prompt_v4 H05_prompt_v5
+K5 test,k5-test,1,5,5,0:5,0.1962,0.1962,0.1964,2026-10-19T03:30:32,2026-10-19T03:42:19,5,H01_llm_kalib_u400-test H03_sifir_etiket_pl8-test H05_prompt_v2-test baseline_llm0-test baseline_setfit-test
+K5 test,k5-test,2,11,11,0:11,1.0912,1.0912,1.0919,2026-10-19T03:42:19,2026-10-19T04:47:50,8,H01_llm_kalib_u400-test H03_sifir_etiket_pl8-test H05_prompt_v2-test H05_prompt_v3-test H05_prompt_v4-test H05_prompt_v5-test baseline_llm0-test baseline_setfit-test
+K5 test,k5-test-v2,3,6,5,0:5; 96:1,2.8992,2.8992,3.0494,2026-10-19T04:49:23,2026-10-19T07:52:21,2,H03_sifir_etiket_pl8-test baseline_setfit-test
+K5 test,k5-test-v3,3,12,11,0:11; 96:1,7.8883,7.8883,89.6439,2026-10-19T10:02:35,2026-10-23T03:41:13,4,H01_llm_kalib_u400-test H03_sifir_etiket_pl8-test H05_prompt_v3-test baseline_llm0-test
+K5 test,k5-test-v4,3,4,3,-1:1; 0:3,6.8856,4.4616,6.8858,2026-10-20T09:49:35,2026-10-20T16:42:44,4,H05_prompt_v2-test H05_prompt_v3-test H05_prompt_v4-test H05_prompt_v5-test
+K5 test,k5-test-v5,3,1,1,0:1,2.4455,2.4455,2.4456,2026-10-23T00:56:12,2026-10-23T03:22:56,1,H05_prompt_v2-test

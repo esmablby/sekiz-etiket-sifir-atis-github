@@ -1,0 +1,67 @@
+{
+  "sst2": {
+    "set": "sst2",
+    "tamam": true,
+    "imza": {
+      "model_rev": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+      "prompt_sha256": "62c22fa9fa8d6471a725b97cf3bfe603c816bbb7fd6b64ad341a9e54101ccef6",
+      "batch": 8,
+      "dtype": "float32",
+      "limit_val": 8,
+      "limit_u": 4,
+      "neg_n": 400,
+      "girdi_sha256": {
+        "val": "da9ffdc7dfa5f5f562c234d3e01baedace097ce0dc4e2721c9bb867aa44835e7",
+        "u2000": "3fa314a7281d4957acf4409bdc03b1e2a82ca75c6ba50c68a4fc7492d9aaa29f",
+        "icerikserbest": "e49f26f59983d44a4778c98f313624d76528187e376c52255b4682558d9f7116"
+      }
+    },
+    "sureler_sn": {
+      "val": 10.712,
+      "u2000": 4.578,
+      "icerikserbest": 2.601
+    },
+    "puanlama": "ilk-jeton (tam etiket olasılığına eşit)",
+    "etiketler": [
+      "negative",
+      "positive"
+    ],
+    "verbalizer": [
+      "negative",
+      "positive"
+    ],
+    "etiket_jeton_ids": [
+      [
+        42224
+      ],
+      [
+        30487
+      ]
+    ],
+    "n": {
+      "val": 8,
+      "u2000": 4,
+      "icerikserbest": 3
+    },
+    "dosya_sha256": {
+      "logp_sst2_val.npy": "70692b1f0bcc010c5311c4e91c1b2317b476be2b427ae3ca857b296c950144d9",
+      "idx_sst2_val.npy": "fe6ff5956acf8e300657bca7c1e400dd24f633cf2db61a042d281e593826ee69",
+      "logp_sst2_u4.npy": "8e563a0882c67830726dbdd9f98a46e588eb6ad44c41e681e87620cbc6ceba0b",
+      "idx_sst2_u4.npy": "debe095668aa4bf71789bcc36bc24e52b02ebf7b6018b4190aea90dc9be5f23e",
+      "logp_sst2_icerikserbest.npy": "fb62457f66c3d7764870443c6193132a6df66fb157ab1893b2a9b8200a3d62e8",
+      "idx_sst2_icerikserbest.npy": "eed7c944a674e7e9a3f4baf8393c37b9f169123e13a884a08b151a39da2adef5"
+    },
+    "u2000_dosya_sha256": "c270953ce9e8e25fa4fcc116a21f61ce2550a78188531f70a1afdff8610a8cc9",
+    "val_dosya_sha256": "1f5b9ac7424557f045364df7c6eed3104fc9de244a3c48c9c09367c7d8b6bdcb",
+    "val_argmax_ebeveyn_uyum": 0.75,
+    "val_prob_maxfark_ebeveyn": 0.9948491601474506,
+    "ebeveyn_run": "20261018-052349_baseline_llm0_s0",
+    "olusturan_run": "20261018-201542_H05_prompt_v5_s0",
+    "icerik_serbest": [
+      "N/A",
+      "",
+      "[MASK]"
+    ],
+    "neg_kontrol": null
+  }
+}

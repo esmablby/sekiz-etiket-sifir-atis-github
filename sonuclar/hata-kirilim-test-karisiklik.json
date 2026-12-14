@@ -1,0 +1,1988 @@
+{
+ "_uretim": {
+  "betik": "varyantlar/K6_makale/hata_kirilim_test.py",
+  "tarih": "2026-10-23 03:56",
+  "not": "makale için sonradan eklendi; satır=gold, sütun=tahmin; çok birimli kollarda ortalama sayım"
+ },
+ "matrisler": {
+  "SF-8|sst2": {
+   "kol": "SF-8",
+   "birim": "sst2",
+   "n_birim": 5,
+   "sinif_ad": [
+    "negative",
+    "positive"
+   ],
+   "satir_gold_sutun_tahmin": [
+    [
+     795.6,
+     116.4
+    ],
+    [
+     127.8,
+     781.2
+    ]
+   ]
+  },
+  "SF-8|cr": {
+   "kol": "SF-8",
+   "birim": "cr",
+   "n_birim": 5,
+   "sinif_ad": [
+    "negative",
+    "positive"
+   ],
+   "satir_gold_sutun_tahmin": [
+    [
+     245.4,
+     40.6
+    ],
+    [
+     42.6,
+     424.4
+    ]
+   ]
+  },
+  "SF-8|trec": {
+   "kol": "SF-8",
+   "birim": "trec",
+   "n_birim": 5,
+   "sinif_ad": [
+    "DESC",
+    "ENTY",
+    "ABBR",
+    "HUM",
+    "NUM",
+    "LOC"
+   ],
+   "satir_gold_sutun_tahmin": [
+    [
+     69.6,
+     2.2,
+     63.4,
+     0.2,
+     2.4,
+     0.2
+    ],
+    [
+     12.4,
+     58.4,
+     7.4,
+     2.8,
+     6.4,
+     6.6
+    ],
+    [
+     0.8,
+     0.2,
+     8.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.2,
+     4.6,
+     0.6,
+     57.0,
+     0.2,
+     2.4
+    ],
+    [
+     0.6,
+     1.4,
+     0.0,
+     2.6,
+     103.8,
+     4.6
+    ],
+    [
+     0.2,
+     1.4,
+     0.0,
+     0.0,
+     0.0,
+     79.4
+    ]
+   ]
+  },
+  "SF-8|agnews": {
+   "kol": "SF-8",
+   "birim": "agnews",
+   "n_birim": 5,
+   "sinif_ad": [
+    "World",
+    "Sports",
+    "Business",
+    "Sci/Tech"
+   ],
+   "satir_gold_sutun_tahmin": [
+    [
+     1621.0,
+     87.0,
+     123.0,
+     69.0
+    ],
+    [
+     23.4,
+     1850.8,
+     20.6,
+     5.2
+    ],
+    [
+     152.0,
+     42.4,
+     1458.0,
+     247.6
+    ],
+    [
+     213.4,
+     66.0,
+     343.8,
+     1276.8
+    ]
+   ]
+  },
+  "SF-8|agnews_alt1000": {
+   "kol": "SF-8",
+   "birim": "agnews_alt1000",
+   "n_birim": 5,
+   "sinif_ad": [
+    "World",
+    "Sports",
+    "Business",
+    "Sci/Tech"
+   ],
+   "satir_gold_sutun_tahmin": [
+    [
+     218.4,
+     8.0,
+     13.0,
+     7.6
+    ],
+    [
+     3.8,
+     255.0,
+     3.2,
+     1.0
+    ],
+    [
+     24.0,
+     7.6,
+     182.6,
+     28.8
+    ],
+    [
+     28.8,
+     7.8,
+     47.2,
+     163.2
+    ]
+   ]
+  },
+  "H03|sst2": {
+   "kol": "H03",
+   "birim": "sst2",
+   "n_birim": 5,
+   "sinif_ad": [
+    "negative",
+    "positive"
+   ],
+   "satir_gold_sutun_tahmin": [
+    [
+     765.8,
+     146.2
+    ],
+    [
+     98.2,
+     810.8
+    ]
+   ]
+  },
+  "H03|cr": {
+   "kol": "H03",
+   "birim": "cr",
+   "n_birim": 5,
+   "sinif_ad": [
+    "negative",
+    "positive"
+   ],
+   "satir_gold_sutun_tahmin": [
+    [
+     256.4,
+     29.6
+    ],
+    [
+     57.8,
+     409.2
+    ]
+   ]
+  },
+  "H03|trec": {
+   "kol": "H03",
+   "birim": "trec",
+   "n_birim": 5,
+   "sinif_ad": [
+    "DESC",
+    "ENTY",
+    "ABBR",
+    "HUM",
+    "NUM",
+    "LOC"
+   ],
+   "satir_gold_sutun_tahmin": [
+    [
+     64.0,
+     55.6,
+     13.8,
+     1.2,
+     3.0,
+     0.4
+    ],
+    [
+     4.2,
+     70.8,
+     13.4,
+     1.8,
+     2.6,
+     1.2
+    ],
+    [
+     0.8,
+     1.0,
+     7.2,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     8.8,
+     0.2,
+     55.6,
+     0.0,
+     0.4
+    ],
+    [
+     0.0,
+     21.2,
+     0.0,
+     13.2,
+     61.8,
+     16.8
+    ],
+    [
+     0.0,
+     20.6,
+     0.0,
+     0.0,
+     0.0,
+     60.4
+    ]
+   ]
+  },
+  "H03|agnews": {
+   "kol": "H03",
+   "birim": "agnews",
+   "n_birim": 5,
+   "sinif_ad": [
+    "World",
+    "Sports",
+    "Business",
+    "Sci/Tech"
+   ],
+   "satir_gold_sutun_tahmin": [
+    [
+     1698.6,
+     81.6,
+     93.6,
+     26.2
+    ],
+    [
+     22.6,
+     1860.8,
+     15.2,
+     1.4
+    ],
+    [
+     105.2,
+     35.2,
+     1634.8,
+     124.8
+    ],
+    [
+     227.8,
+     67.2,
+     421.2,
+     1183.8
+    ]
+   ]
+  },
+  "H03|agnews_alt1000": {
+   "kol": "H03",
+   "birim": "agnews_alt1000",
+   "n_birim": 5,
+   "sinif_ad": [
+    "World",
+    "Sports",
+    "Business",
+    "Sci/Tech"
+   ],
+   "satir_gold_sutun_tahmin": [
+    [
+     226.6,
+     8.0,
+     9.6,
+     2.8
+    ],
+    [
+     5.2,
+     256.2,
+     1.4,
+     0.2
+    ],
+    [
+     22.0,
+     8.2,
+     200.6,
+     12.2
+    ],
+    [
+     34.2,
+     7.8,
+     59.0,
+     146.0
+    ]
+   ]
+  },
+  "H01_kal|sst2": {
+   "kol": "H01_kal",
+   "birim": "sst2",
+   "n_birim": 5,
+   "sinif_ad": [
+    "negative",
+    "positive"
+   ],
+   "satir_gold_sutun_tahmin": [
+    [
+     908.0,
+     4.0
+    ],
+    [
+     244.4,
+     664.6
+    ]
+   ]
+  },
+  "H01_kal|cr": {
+   "kol": "H01_kal",
+   "birim": "cr",
+   "n_birim": 5,
+   "sinif_ad": [
+    "negative",
+    "positive"
+   ],
+   "satir_gold_sutun_tahmin": [
+    [
+     276.8,
+     9.2
+    ],
+    [
+     92.4,
+     374.6
+    ]
+   ]
+  },
+  "H01_kal|trec": {
+   "kol": "H01_kal",
+   "birim": "trec",
+   "n_birim": 5,
+   "sinif_ad": [
+    "DESC",
+    "ENTY",
+    "ABBR",
+    "HUM",
+    "NUM",
+    "LOC"
+   ],
+   "satir_gold_sutun_tahmin": [
+    [
+     103.6,
+     17.2,
+     15.2,
+     1.0,
+     0.0,
+     1.0
+    ],
+    [
+     26.0,
+     42.8,
+     17.0,
+     0.0,
+     3.0,
+     5.2
+    ],
+    [
+     1.0,
+     0.0,
+     8.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     1.0,
+     8.4,
+     1.0,
+     52.6,
+     0.0,
+     2.0
+    ],
+    [
+     4.2,
+     0.0,
+     1.6,
+     0.0,
+     89.6,
+     17.6
+    ],
+    [
+     1.0,
+     0.2,
+     1.2,
+     0.0,
+     1.0,
+     77.6
+    ]
+   ]
+  },
+  "H01_kal|agnews": {
+   "kol": "H01_kal",
+   "birim": "agnews",
+   "n_birim": 5,
+   "sinif_ad": [
+    "World",
+    "Sports",
+    "Business",
+    "Sci/Tech"
+   ],
+   "satir_gold_sutun_tahmin": [
+    [
+     1678.0,
+     82.8,
+     88.8,
+     50.4
+    ],
+    [
+     21.6,
+     1872.4,
+     5.0,
+     1.0
+    ],
+    [
+     182.6,
+     29.2,
+     1542.4,
+     145.8
+    ],
+    [
+     212.4,
+     74.6,
+     286.0,
+     1327.0
+    ]
+   ]
+  },
+  "H01_kal|agnews_alt1000": {
+   "kol": "H01_kal",
+   "birim": "agnews_alt1000",
+   "n_birim": 5,
+   "sinif_ad": [
+    "World",
+    "Sports",
+    "Business",
+    "Sci/Tech"
+   ],
+   "satir_gold_sutun_tahmin": [
+    [
+     220.8,
+     8.2,
+     9.2,
+     8.8
+    ],
+    [
+     4.0,
+     259.0,
+     0.0,
+     0.0
+    ],
+    [
+     29.2,
+     6.4,
+     192.4,
+     15.0
+    ],
+    [
+     32.8,
+     7.4,
+     37.4,
+     169.4
+    ]
+   ]
+  },
+  "v1_ham|sst2": {
+   "kol": "v1_ham",
+   "birim": "sst2",
+   "n_birim": 1,
+   "sinif_ad": [
+    "negative",
+    "positive"
+   ],
+   "satir_gold_sutun_tahmin": [
+    [
+     911.0,
+     1.0
+    ],
+    [
+     427.0,
+     482.0
+    ]
+   ]
+  },
+  "v1_ham|cr": {
+   "kol": "v1_ham",
+   "birim": "cr",
+   "n_birim": 1,
+   "sinif_ad": [
+    "negative",
+    "positive"
+   ],
+   "satir_gold_sutun_tahmin": [
+    [
+     278.0,
+     8.0
+    ],
+    [
+     108.0,
+     359.0
+    ]
+   ]
+  },
+  "v1_ham|trec": {
+   "kol": "v1_ham",
+   "birim": "trec",
+   "n_birim": 1,
+   "sinif_ad": [
+    "DESC",
+    "ENTY",
+    "ABBR",
+    "HUM",
+    "NUM",
+    "LOC"
+   ],
+   "satir_gold_sutun_tahmin": [
+    [
+     108.0,
+     28.0,
+     1.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     31.0,
+     57.0,
+     1.0,
+     1.0,
+     0.0,
+     4.0
+    ],
+    [
+     1.0,
+     1.0,
+     7.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     1.0,
+     9.0,
+     0.0,
+     54.0,
+     0.0,
+     1.0
+    ],
+    [
+     31.0,
+     0.0,
+     0.0,
+     4.0,
+     42.0,
+     36.0
+    ],
+    [
+     3.0,
+     5.0,
+     0.0,
+     0.0,
+     0.0,
+     73.0
+    ]
+   ]
+  },
+  "v1_ham|agnews": {
+   "kol": "v1_ham",
+   "birim": "agnews",
+   "n_birim": 1,
+   "sinif_ad": [
+    "World",
+    "Sports",
+    "Business",
+    "Sci/Tech"
+   ],
+   "satir_gold_sutun_tahmin": [
+    [
+     1833.0,
+     15.0,
+     40.0,
+     12.0
+    ],
+    [
+     1171.0,
+     716.0,
+     12.0,
+     1.0
+    ],
+    [
+     892.0,
+     0.0,
+     913.0,
+     95.0
+    ],
+    [
+     810.0,
+     5.0,
+     199.0,
+     886.0
+    ]
+   ]
+  },
+  "v1_ham|agnews_alt1000": {
+   "kol": "v1_ham",
+   "birim": "agnews_alt1000",
+   "n_birim": 1,
+   "sinif_ad": [
+    "World",
+    "Sports",
+    "Business",
+    "Sci/Tech"
+   ],
+   "satir_gold_sutun_tahmin": [
+    [
+     237.0,
+     2.0,
+     5.0,
+     3.0
+    ],
+    [
+     161.0,
+     101.0,
+     1.0,
+     0.0
+    ],
+    [
+     121.0,
+     0.0,
+     112.0,
+     10.0
+    ],
+    [
+     102.0,
+     1.0,
+     27.0,
+     117.0
+    ]
+   ]
+  },
+  "v1_kal|sst2": {
+   "kol": "v1_kal",
+   "birim": "sst2",
+   "n_birim": 1,
+   "sinif_ad": [
+    "negative",
+    "positive"
+   ],
+   "satir_gold_sutun_tahmin": [
+    [
+     908.0,
+     4.0
+    ],
+    [
+     245.0,
+     664.0
+    ]
+   ]
+  },
+  "v1_kal|cr": {
+   "kol": "v1_kal",
+   "birim": "cr",
+   "n_birim": 1,
+   "sinif_ad": [
+    "negative",
+    "positive"
+   ],
+   "satir_gold_sutun_tahmin": [
+    [
+     277.0,
+     9.0
+    ],
+    [
+     103.0,
+     364.0
+    ]
+   ]
+  },
+  "v1_kal|trec": {
+   "kol": "v1_kal",
+   "birim": "trec",
+   "n_birim": 1,
+   "sinif_ad": [
+    "DESC",
+    "ENTY",
+    "ABBR",
+    "HUM",
+    "NUM",
+    "LOC"
+   ],
+   "satir_gold_sutun_tahmin": [
+    [
+     94.0,
+     25.0,
+     18.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     22.0,
+     47.0,
+     17.0,
+     0.0,
+     5.0,
+     3.0
+    ],
+    [
+     1.0,
+     0.0,
+     8.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     9.0,
+     2.0,
+     53.0,
+     0.0,
+     1.0
+    ],
+    [
+     3.0,
+     0.0,
+     1.0,
+     0.0,
+     99.0,
+     10.0
+    ],
+    [
+     1.0,
+     2.0,
+     1.0,
+     0.0,
+     1.0,
+     76.0
+    ]
+   ]
+  },
+  "v1_kal|agnews": {
+   "kol": "v1_kal",
+   "birim": "agnews",
+   "n_birim": 1,
+   "sinif_ad": [
+    "World",
+    "Sports",
+    "Business",
+    "Sci/Tech"
+   ],
+   "satir_gold_sutun_tahmin": [
+    [
+     1694.0,
+     81.0,
+     86.0,
+     39.0
+    ],
+    [
+     23.0,
+     1872.0,
+     5.0,
+     0.0
+    ],
+    [
+     203.0,
+     31.0,
+     1549.0,
+     117.0
+    ],
+    [
+     245.0,
+     89.0,
+     337.0,
+     1229.0
+    ]
+   ]
+  },
+  "v1_kal|agnews_alt1000": {
+   "kol": "v1_kal",
+   "birim": "agnews_alt1000",
+   "n_birim": 1,
+   "sinif_ad": [
+    "World",
+    "Sports",
+    "Business",
+    "Sci/Tech"
+   ],
+   "satir_gold_sutun_tahmin": [
+    [
+     223.0,
+     8.0,
+     9.0,
+     7.0
+    ],
+    [
+     4.0,
+     259.0,
+     0.0,
+     0.0
+    ],
+    [
+     31.0,
+     7.0,
+     196.0,
+     9.0
+    ],
+    [
+     38.0,
+     7.0,
+     47.0,
+     155.0
+    ]
+   ]
+  },
+  "v2_ham|sst2": {
+   "kol": "v2_ham",
+   "birim": "sst2",
+   "n_birim": 1,
+   "sinif_ad": [
+    "negative",
+    "positive"
+   ],
+   "satir_gold_sutun_tahmin": [
+    [
+     890.0,
+     22.0
+    ],
+    [
+     129.0,
+     780.0
+    ]
+   ]
+  },
+  "v2_ham|cr": {
+   "kol": "v2_ham",
+   "birim": "cr",
+   "n_birim": 1,
+   "sinif_ad": [
+    "negative",
+    "positive"
+   ],
+   "satir_gold_sutun_tahmin": [
+    [
+     255.0,
+     31.0
+    ],
+    [
+     59.0,
+     408.0
+    ]
+   ]
+  },
+  "v2_ham|trec": {
+   "kol": "v2_ham",
+   "birim": "trec",
+   "n_birim": 1,
+   "sinif_ad": [
+    "DESC",
+    "ENTY",
+    "ABBR",
+    "HUM",
+    "NUM",
+    "LOC"
+   ],
+   "satir_gold_sutun_tahmin": [
+    [
+     97.0,
+     38.0,
+     0.0,
+     1.0,
+     0.0,
+     2.0
+    ],
+    [
+     23.0,
+     59.0,
+     1.0,
+     4.0,
+     0.0,
+     7.0
+    ],
+    [
+     1.0,
+     3.0,
+     5.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     7.0,
+     0.0,
+     57.0,
+     0.0,
+     1.0
+    ],
+    [
+     20.0,
+     2.0,
+     0.0,
+     2.0,
+     54.0,
+     35.0
+    ],
+    [
+     1.0,
+     3.0,
+     0.0,
+     0.0,
+     0.0,
+     77.0
+    ]
+   ]
+  },
+  "v2_ham|agnews_alt1000": {
+   "kol": "v2_ham",
+   "birim": "agnews_alt1000",
+   "n_birim": 1,
+   "sinif_ad": [
+    "World",
+    "Sports",
+    "Business",
+    "Sci/Tech"
+   ],
+   "satir_gold_sutun_tahmin": [
+    [
+     240.0,
+     2.0,
+     5.0,
+     0.0
+    ],
+    [
+     166.0,
+     96.0,
+     1.0,
+     0.0
+    ],
+    [
+     123.0,
+     0.0,
+     120.0,
+     0.0
+    ],
+    [
+     162.0,
+     1.0,
+     74.0,
+     10.0
+    ]
+   ]
+  },
+  "v2_kal|sst2": {
+   "kol": "v2_kal",
+   "birim": "sst2",
+   "n_birim": 1,
+   "sinif_ad": [
+    "negative",
+    "positive"
+   ],
+   "satir_gold_sutun_tahmin": [
+    [
+     890.0,
+     22.0
+    ],
+    [
+     124.0,
+     785.0
+    ]
+   ]
+  },
+  "v2_kal|cr": {
+   "kol": "v2_kal",
+   "birim": "cr",
+   "n_birim": 1,
+   "sinif_ad": [
+    "negative",
+    "positive"
+   ],
+   "satir_gold_sutun_tahmin": [
+    [
+     271.0,
+     15.0
+    ],
+    [
+     96.0,
+     371.0
+    ]
+   ]
+  },
+  "v2_kal|trec": {
+   "kol": "v2_kal",
+   "birim": "trec",
+   "n_birim": 1,
+   "sinif_ad": [
+    "DESC",
+    "ENTY",
+    "ABBR",
+    "HUM",
+    "NUM",
+    "LOC"
+   ],
+   "satir_gold_sutun_tahmin": [
+    [
+     108.0,
+     18.0,
+     9.0,
+     1.0,
+     0.0,
+     2.0
+    ],
+    [
+     23.0,
+     41.0,
+     15.0,
+     4.0,
+     3.0,
+     8.0
+    ],
+    [
+     1.0,
+     0.0,
+     8.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     4.0,
+     1.0,
+     58.0,
+     0.0,
+     2.0
+    ],
+    [
+     5.0,
+     0.0,
+     1.0,
+     0.0,
+     97.0,
+     10.0
+    ],
+    [
+     1.0,
+     2.0,
+     0.0,
+     0.0,
+     1.0,
+     77.0
+    ]
+   ]
+  },
+  "v2_kal|agnews_alt1000": {
+   "kol": "v2_kal",
+   "birim": "agnews_alt1000",
+   "n_birim": 1,
+   "sinif_ad": [
+    "World",
+    "Sports",
+    "Business",
+    "Sci/Tech"
+   ],
+   "satir_gold_sutun_tahmin": [
+    [
+     220.0,
+     8.0,
+     8.0,
+     11.0
+    ],
+    [
+     3.0,
+     258.0,
+     0.0,
+     2.0
+    ],
+    [
+     27.0,
+     5.0,
+     196.0,
+     15.0
+    ],
+    [
+     20.0,
+     2.0,
+     91.0,
+     134.0
+    ]
+   ]
+  },
+  "v3_ham|sst2": {
+   "kol": "v3_ham",
+   "birim": "sst2",
+   "n_birim": 1,
+   "sinif_ad": [
+    "negative",
+    "positive"
+   ],
+   "satir_gold_sutun_tahmin": [
+    [
+     908.0,
+     4.0
+    ],
+    [
+     191.0,
+     718.0
+    ]
+   ]
+  },
+  "v3_ham|cr": {
+   "kol": "v3_ham",
+   "birim": "cr",
+   "n_birim": 1,
+   "sinif_ad": [
+    "negative",
+    "positive"
+   ],
+   "satir_gold_sutun_tahmin": [
+    [
+     262.0,
+     24.0
+    ],
+    [
+     44.0,
+     423.0
+    ]
+   ]
+  },
+  "v3_ham|trec": {
+   "kol": "v3_ham",
+   "birim": "trec",
+   "n_birim": 1,
+   "sinif_ad": [
+    "DESC",
+    "ENTY",
+    "ABBR",
+    "HUM",
+    "NUM",
+    "LOC"
+   ],
+   "satir_gold_sutun_tahmin": [
+    [
+     137.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     47.0,
+     33.0,
+     0.0,
+     14.0,
+     0.0,
+     0.0
+    ],
+    [
+     2.0,
+     0.0,
+     0.0,
+     7.0,
+     0.0,
+     0.0
+    ],
+    [
+     1.0,
+     12.0,
+     0.0,
+     52.0,
+     0.0,
+     0.0
+    ],
+    [
+     5.0,
+     1.0,
+     0.0,
+     100.0,
+     7.0,
+     0.0
+    ],
+    [
+     3.0,
+     36.0,
+     0.0,
+     17.0,
+     0.0,
+     25.0
+    ]
+   ]
+  },
+  "v3_ham|agnews_alt1000": {
+   "kol": "v3_ham",
+   "birim": "agnews_alt1000",
+   "n_birim": 1,
+   "sinif_ad": [
+    "World",
+    "Sports",
+    "Business",
+    "Sci/Tech"
+   ],
+   "satir_gold_sutun_tahmin": [
+    [
+     226.0,
+     5.0,
+     10.0,
+     6.0
+    ],
+    [
+     28.0,
+     227.0,
+     7.0,
+     1.0
+    ],
+    [
+     53.0,
+     0.0,
+     181.0,
+     9.0
+    ],
+    [
+     48.0,
+     2.0,
+     46.0,
+     151.0
+    ]
+   ]
+  },
+  "v3_kal|sst2": {
+   "kol": "v3_kal",
+   "birim": "sst2",
+   "n_birim": 1,
+   "sinif_ad": [
+    "negative",
+    "positive"
+   ],
+   "satir_gold_sutun_tahmin": [
+    [
+     907.0,
+     5.0
+    ],
+    [
+     136.0,
+     773.0
+    ]
+   ]
+  },
+  "v3_kal|cr": {
+   "kol": "v3_kal",
+   "birim": "cr",
+   "n_birim": 1,
+   "sinif_ad": [
+    "negative",
+    "positive"
+   ],
+   "satir_gold_sutun_tahmin": [
+    [
+     270.0,
+     16.0
+    ],
+    [
+     60.0,
+     407.0
+    ]
+   ]
+  },
+  "v3_kal|trec": {
+   "kol": "v3_kal",
+   "birim": "trec",
+   "n_birim": 1,
+   "sinif_ad": [
+    "DESC",
+    "ENTY",
+    "ABBR",
+    "HUM",
+    "NUM",
+    "LOC"
+   ],
+   "satir_gold_sutun_tahmin": [
+    [
+     129.0,
+     0.0,
+     9.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     36.0,
+     27.0,
+     17.0,
+     1.0,
+     5.0,
+     8.0
+    ],
+    [
+     0.0,
+     0.0,
+     9.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     1.0,
+     35.0,
+     1.0,
+     27.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     2.0,
+     0.0,
+     103.0,
+     8.0
+    ],
+    [
+     1.0,
+     8.0,
+     0.0,
+     0.0,
+     2.0,
+     70.0
+    ]
+   ]
+  },
+  "v3_kal|agnews_alt1000": {
+   "kol": "v3_kal",
+   "birim": "agnews_alt1000",
+   "n_birim": 1,
+   "sinif_ad": [
+    "World",
+    "Sports",
+    "Business",
+    "Sci/Tech"
+   ],
+   "satir_gold_sutun_tahmin": [
+    [
+     217.0,
+     14.0,
+     12.0,
+     4.0
+    ],
+    [
+     3.0,
+     259.0,
+     0.0,
+     1.0
+    ],
+    [
+     34.0,
+     6.0,
+     194.0,
+     9.0
+    ],
+    [
+     39.0,
+     13.0,
+     54.0,
+     141.0
+    ]
+   ]
+  },
+  "v4_ham|sst2": {
+   "kol": "v4_ham",
+   "birim": "sst2",
+   "n_birim": 1,
+   "sinif_ad": [
+    "negative",
+    "positive"
+   ],
+   "satir_gold_sutun_tahmin": [
+    [
+     911.0,
+     1.0
+    ],
+    [
+     488.0,
+     421.0
+    ]
+   ]
+  },
+  "v4_ham|cr": {
+   "kol": "v4_ham",
+   "birim": "cr",
+   "n_birim": 1,
+   "sinif_ad": [
+    "negative",
+    "positive"
+   ],
+   "satir_gold_sutun_tahmin": [
+    [
+     284.0,
+     2.0
+    ],
+    [
+     199.0,
+     268.0
+    ]
+   ]
+  },
+  "v4_ham|trec": {
+   "kol": "v4_ham",
+   "birim": "trec",
+   "n_birim": 1,
+   "sinif_ad": [
+    "DESC",
+    "ENTY",
+    "ABBR",
+    "HUM",
+    "NUM",
+    "LOC"
+   ],
+   "satir_gold_sutun_tahmin": [
+    [
+     137.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     56.0,
+     36.0,
+     0.0,
+     0.0,
+     0.0,
+     2.0
+    ],
+    [
+     2.0,
+     0.0,
+     7.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     4.0,
+     49.0,
+     0.0,
+     10.0,
+     0.0,
+     2.0
+    ],
+    [
+     39.0,
+     32.0,
+     0.0,
+     2.0,
+     34.0,
+     6.0
+    ],
+    [
+     3.0,
+     7.0,
+     0.0,
+     0.0,
+     0.0,
+     71.0
+    ]
+   ]
+  },
+  "v4_ham|agnews_alt1000": {
+   "kol": "v4_ham",
+   "birim": "agnews_alt1000",
+   "n_birim": 1,
+   "sinif_ad": [
+    "World",
+    "Sports",
+    "Business",
+    "Sci/Tech"
+   ],
+   "satir_gold_sutun_tahmin": [
+    [
+     228.0,
+     6.0,
+     12.0,
+     1.0
+    ],
+    [
+     5.0,
+     257.0,
+     1.0,
+     0.0
+    ],
+    [
+     27.0,
+     3.0,
+     207.0,
+     6.0
+    ],
+    [
+     42.0,
+     1.0,
+     37.0,
+     167.0
+    ]
+   ]
+  },
+  "v4_kal|sst2": {
+   "kol": "v4_kal",
+   "birim": "sst2",
+   "n_birim": 1,
+   "sinif_ad": [
+    "negative",
+    "positive"
+   ],
+   "satir_gold_sutun_tahmin": [
+    [
+     902.0,
+     10.0
+    ],
+    [
+     240.0,
+     669.0
+    ]
+   ]
+  },
+  "v4_kal|cr": {
+   "kol": "v4_kal",
+   "birim": "cr",
+   "n_birim": 1,
+   "sinif_ad": [
+    "negative",
+    "positive"
+   ],
+   "satir_gold_sutun_tahmin": [
+    [
+     282.0,
+     4.0
+    ],
+    [
+     162.0,
+     305.0
+    ]
+   ]
+  },
+  "v4_kal|trec": {
+   "kol": "v4_kal",
+   "birim": "trec",
+   "n_birim": 1,
+   "sinif_ad": [
+    "DESC",
+    "ENTY",
+    "ABBR",
+    "HUM",
+    "NUM",
+    "LOC"
+   ],
+   "satir_gold_sutun_tahmin": [
+    [
+     134.0,
+     0.0,
+     3.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     41.0,
+     39.0,
+     2.0,
+     2.0,
+     2.0,
+     8.0
+    ],
+    [
+     1.0,
+     0.0,
+     8.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     9.0,
+     0.0,
+     52.0,
+     0.0,
+     4.0
+    ],
+    [
+     13.0,
+     6.0,
+     1.0,
+     11.0,
+     67.0,
+     15.0
+    ],
+    [
+     0.0,
+     3.0,
+     0.0,
+     0.0,
+     1.0,
+     77.0
+    ]
+   ]
+  },
+  "v4_kal|agnews_alt1000": {
+   "kol": "v4_kal",
+   "birim": "agnews_alt1000",
+   "n_birim": 1,
+   "sinif_ad": [
+    "World",
+    "Sports",
+    "Business",
+    "Sci/Tech"
+   ],
+   "satir_gold_sutun_tahmin": [
+    [
+     230.0,
+     6.0,
+     10.0,
+     1.0
+    ],
+    [
+     6.0,
+     257.0,
+     0.0,
+     0.0
+    ],
+    [
+     30.0,
+     4.0,
+     200.0,
+     9.0
+    ],
+    [
+     43.0,
+     1.0,
+     28.0,
+     175.0
+    ]
+   ]
+  },
+  "v5_ham|sst2": {
+   "kol": "v5_ham",
+   "birim": "sst2",
+   "n_birim": 1,
+   "sinif_ad": [
+    "negative",
+    "positive"
+   ],
+   "satir_gold_sutun_tahmin": [
+    [
+     896.0,
+     16.0
+    ],
+    [
+     139.0,
+     770.0
+    ]
+   ]
+  },
+  "v5_ham|cr": {
+   "kol": "v5_ham",
+   "birim": "cr",
+   "n_birim": 1,
+   "sinif_ad": [
+    "negative",
+    "positive"
+   ],
+   "satir_gold_sutun_tahmin": [
+    [
+     264.0,
+     22.0
+    ],
+    [
+     53.0,
+     414.0
+    ]
+   ]
+  },
+  "v5_ham|trec": {
+   "kol": "v5_ham",
+   "birim": "trec",
+   "n_birim": 1,
+   "sinif_ad": [
+    "DESC",
+    "ENTY",
+    "ABBR",
+    "HUM",
+    "NUM",
+    "LOC"
+   ],
+   "satir_gold_sutun_tahmin": [
+    [
+     111.0,
+     19.0,
+     2.0,
+     4.0,
+     0.0,
+     2.0
+    ],
+    [
+     7.0,
+     61.0,
+     0.0,
+     6.0,
+     8.0,
+     12.0
+    ],
+    [
+     1.0,
+     0.0,
+     8.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     5.0,
+     0.0,
+     53.0,
+     1.0,
+     6.0
+    ],
+    [
+     0.0,
+     7.0,
+     0.0,
+     3.0,
+     89.0,
+     14.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     80.0
+    ]
+   ]
+  },
+  "v5_ham|agnews_alt1000": {
+   "kol": "v5_ham",
+   "birim": "agnews_alt1000",
+   "n_birim": 1,
+   "sinif_ad": [
+    "World",
+    "Sports",
+    "Business",
+    "Sci/Tech"
+   ],
+   "satir_gold_sutun_tahmin": [
+    [
+     210.0,
+     8.0,
+     28.0,
+     1.0
+    ],
+    [
+     0.0,
+     260.0,
+     2.0,
+     1.0
+    ],
+    [
+     4.0,
+     3.0,
+     231.0,
+     5.0
+    ],
+    [
+     18.0,
+     3.0,
+     54.0,
+     172.0
+    ]
+   ]
+  },
+  "v5_kal|sst2": {
+   "kol": "v5_kal",
+   "birim": "sst2",
+   "n_birim": 1,
+   "sinif_ad": [
+    "negative",
+    "positive"
+   ],
+   "satir_gold_sutun_tahmin": [
+    [
+     886.0,
+     26.0
+    ],
+    [
+     125.0,
+     784.0
+    ]
+   ]
+  },
+  "v5_kal|cr": {
+   "kol": "v5_kal",
+   "birim": "cr",
+   "n_birim": 1,
+   "sinif_ad": [
+    "negative",
+    "positive"
+   ],
+   "satir_gold_sutun_tahmin": [
+    [
+     268.0,
+     18.0
+    ],
+    [
+     61.0,
+     406.0
+    ]
+   ]
+  },
+  "v5_kal|trec": {
+   "kol": "v5_kal",
+   "birim": "trec",
+   "n_birim": 1,
+   "sinif_ad": [
+    "DESC",
+    "ENTY",
+    "ABBR",
+    "HUM",
+    "NUM",
+    "LOC"
+   ],
+   "satir_gold_sutun_tahmin": [
+    [
+     122.0,
+     2.0,
+     11.0,
+     2.0,
+     0.0,
+     1.0
+    ],
+    [
+     24.0,
+     38.0,
+     6.0,
+     3.0,
+     10.0,
+     13.0
+    ],
+    [
+     1.0,
+     0.0,
+     8.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     5.0,
+     0.0,
+     52.0,
+     2.0,
+     6.0
+    ],
+    [
+     2.0,
+     3.0,
+     1.0,
+     1.0,
+     97.0,
+     9.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     79.0
+    ]
+   ]
+  },
+  "v5_kal|agnews_alt1000": {
+   "kol": "v5_kal",
+   "birim": "agnews_alt1000",
+   "n_birim": 1,
+   "sinif_ad": [
+    "World",
+    "Sports",
+    "Business",
+    "Sci/Tech"
+   ],
+   "satir_gold_sutun_tahmin": [
+    [
+     223.0,
+     7.0,
+     14.0,
+     3.0
+    ],
+    [
+     2.0,
+     260.0,
+     1.0,
+     0.0
+    ],
+    [
+     13.0,
+     5.0,
+     216.0,
+     9.0
+    ],
+    [
+     27.0,
+     4.0,
+     31.0,
+     185.0
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,61 @@
+{
+  "set": "trec",
+  "tamam": true,
+  "imza": {
+    "model_rev": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "prompt_sha256": "73a16980f4bf0f9e8d0ab322a862271c731d5378982ce9d75fcf26f329820097",
+    "batch": 8,
+    "dtype": "float32",
+    "test_metin_sha256": "d460cd99cff12aa664bb4f0d5ca3ef6095684f9527c94892ac559456fbc7c8bd",
+    "idx_sha256": "ffe542ecdadbbd6f7d990ff8c6712ca83b1babf9ca572bcfca927a84abbf9060",
+    "n": 500
+  },
+  "sure_sn": 2855.483,
+  "puanlama": "toplam log-olasılık (çok jetonlu etiket var)",
+  "etiketler": [
+    "description and abstract concepts",
+    "entities",
+    "abbreviation",
+    "human beings",
+    "numeric values",
+    "locations"
+  ],
+  "verbalizer": [
+    "Description",
+    "Entity",
+    "Abbreviation",
+    "Person",
+    "Number",
+    "Location"
+  ],
+  "etiket_jeton_ids": [
+    [
+      5009
+    ],
+    [
+      3030
+    ],
+    [
+      80219,
+      7282,
+      7101
+    ],
+    [
+      10680
+    ],
+    [
+      2833
+    ],
+    [
+      4707
+    ]
+  ],
+  "ag_alt1000": false,
+  "test_limit": 0,
+  "dosya_sha256": {
+    "logp_trec_test.npy": "ebb83404d81846eef2914cbffcc32f39cf79ce90437b6ef1a762219191c626d8",
+    "idx_trec_test.npy": "44e9deb4b77534cc2039f5307edb9c19f72ed3d315538db870cd4d582e01e187"
+  },
+  "olusturan_run": "20261023-005612_H05_prompt_v2-test_s0",
+  "val_onbellek": "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\\onbellek\\llm0_p2"
+}

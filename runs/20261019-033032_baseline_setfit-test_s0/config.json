@@ -1,0 +1,38 @@
+{
+  "run_id": "20261019-033032_baseline_setfit-test_s0",
+  "varyant": "baseline_setfit-test",
+  "seed": "0",
+  "etiket": "K5 aşama 1 etiketsiz denetim: SF-8 s0 yeniden eğitim + val yeniden-üretim (sst2, test metni 20/set)",
+  "ebeveyn": "20261018-031643_baseline_setfit_s0",
+  "hipotez": "K5",
+  "kuyruk": "k5-test",
+  "asama": 1,
+  "kural": {
+    "nan_kes": true,
+    "min_adim": 0,
+    "sabit_sn": 3600
+  },
+  "komut": [
+    "<HOME>\\AppData\\Local\\dz\\1-9\\.venv\\Scripts\\python.exe",
+    "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\\varyantlar\\K5_test\\sf_test_kos.py",
+    "--mod",
+    "setfit",
+    "--seed",
+    "0",
+    "--varyant",
+    "baseline_setfit-test",
+    "--test-etiket",
+    "0",
+    "--out",
+    "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\\runs\\20261019-033032_baseline_setfit-test_s0",
+    "--setler",
+    "sst2",
+    "--test-limit",
+    "20",
+    "--ckpt-alt",
+    "duman_k5-test_a1\\baseline_setfit-test"
+  ],
+  "cwd": "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro",
+  "baslangic": "2026-10-19T03:30:32",
+  "makine": "<HOST>"
+}

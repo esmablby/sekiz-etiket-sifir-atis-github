@@ -1,0 +1,306 @@
+set,kirilim,grup,metrik,setfit_ort,setfit_std,llm,n,not
+sst2,genel,tum,accuracy,0.874,0.0399,0.778,500,
+sst2,sinif,negative,recall,0.9079,0.0469,1.0,239,
+sst2,sinif,negative,precision,0.8497,0.0756,0.6829,239,
+sst2,sinif,negative,tahmin_orani,0.516,0.0748,0.7,500,gercek_oran=0.478
+sst2,sinif,positive,recall,0.8429,0.1065,0.5747,261,
+sst2,sinif,positive,precision,0.9129,0.0349,1.0,261,
+sst2,sinif,positive,tahmin_orani,0.484,0.0748,0.3,500,gercek_oran=0.522
+sst2,karisiklik_llm,positive->negative,adet,,,111,500,hatalarin 1.000'i; diger taraf=41.0
+sst2,karisiklik_llm,negative->positive,adet,,,0,500,hatalarin 0.000'i; diger taraf=22.0
+sst2,karisiklik_setfit,positive->negative,adet,41.0,,,500,hatalarin 0.651'i; diger taraf=111.0
+sst2,karisiklik_setfit,negative->positive,adet,22.0,,,500,hatalarin 0.349'i; diger taraf=0.0
+sst2,yanlilik,tum,TV_tahmin_vs_gercek,0.054,0.0612,0.222,500,
+sst2,yanlilik,negative,llm_ortalama_skor,,,0.7048,500,
+sst2,yanlilik,positive,llm_ortalama_skor,,,0.2952,500,
+sst2,kalibrasyon_tani,log_ort_cikarma_2kat_cv,accuracy,,,0.854,500,std=0.0016; skor_sifir_orani=0.000 (yuvarlama artefakti riski)
+sst2,kalibrasyon_tani,log_ort_cikarma_kirpma_duyarliligi,accuracy,,,,500,eps=1e-06:0.8540; eps=1e-07:0.8540; eps=1e-09:0.8540; eps=1e-12:0.8540
+sst2,kalibrasyon_tani,ort_skor_bolme_valici,accuracy,,,0.792,500,"ham=0.7780; in-sample, iyimser"
+sst2,kalibrasyon_tani,ort_skor_bolme_2kat_cv,accuracy,,,0.792,500,std=0.0000; 20 bolme
+sst2,kalibrasyon_tani,log_ort_cikarma_valici,accuracy,,,0.854,500,in-sample
+sst2,kalibrasyon_tani,ort_skor_bolme_valici,cogunluk_tahmin_orani,,,0.686,500,
+sst2,kalibrasyon_tani,negative,recall_duzeltme_sonrasi,,,1.0,239,
+sst2,kalibrasyon_tani,positive,recall_duzeltme_sonrasi,,,0.6015,261,
+sst2,kalibrasyon,tum,ECE,0.0431,0.0225,0.2005,500,
+sst2,kalibrasyon,tum,ortalama_guven,0.8703,0.0282,0.9775,500,
+sst2,seed,seed0,accuracy,0.806,,,500,fs_ort_uzunluk=16.6; fs_tfidf_sim=0.384; cogunluk_tahmin=0.640; recall=0.967/0.659
+sst2,seed,seed1,accuracy,0.894,,,500,fs_ort_uzunluk=19.6; fs_tfidf_sim=0.328; cogunluk_tahmin=0.512; recall=0.925/0.866
+sst2,seed,seed2,accuracy,0.888,,,500,fs_ort_uzunluk=17.9; fs_tfidf_sim=0.378; cogunluk_tahmin=0.562; recall=0.841/0.931
+sst2,seed,seed3,accuracy,0.874,,,500,fs_ort_uzunluk=16.0; fs_tfidf_sim=0.301; cogunluk_tahmin=0.504; recall=0.887/0.862
+sst2,seed,seed4,accuracy,0.908,,,500,fs_ort_uzunluk=21.6; fs_tfidf_sim=0.422; cogunluk_tahmin=0.506; recall=0.921/0.897
+sst2,seed,korelasyon,"r(fs_uzunluk,acc)",0.6785,,,5,"n=5, yalniz betimsel"
+sst2,seed,korelasyon,"r(fs_tfidf_sim,acc)",0.0133,,,5,"n=5, yalniz betimsel"
+sst2,seed,ornek_kararliligi,kararsiz_oran(0<dogru_seed<S),0.298,,,500,
+sst2,seed,ornek_kararliligi,hep_yanlis_oran(dogru_seed=0),0.016,,,500,
+sst2,tamamlayicilik,llm_dogru_setfit_cog_yanlis,oran,,,0.04,500,
+sst2,tamamlayicilik,setfit_cog_dogru_llm_yanlis,oran,,,0.164,500,
+sst2,tamamlayicilik,ikisi_yanlis,oran,,,0.058,500,
+sst2,tamamlayicilik,oracle_seed_basi,accuracy,0.934,0.0354,,500,"max(SetFit_s, LLM) ust sinir"
+sst2,tamamlayicilik,oracle_cogunluk,accuracy,,,0.942,500,
+sst2,tamamlayicilik,setfit_5seed_oy,accuracy,0.902,,,500,ensemble (A9) referansi
+sst2,setfit_guven_ceyregi,Q1,accuracy,0.7088,0.044,0.6816,,llm_std=0.076
+sst2,setfit_guven_ceyregi,Q2,accuracy,0.8848,0.0579,0.736,,llm_std=0.010
+sst2,setfit_guven_ceyregi,Q3,accuracy,0.9376,0.0394,0.8352,,llm_std=0.038
+sst2,setfit_guven_ceyregi,Q4,accuracy,0.9648,0.0318,0.8592,,llm_std=0.039
+sst2,router_sim,dusuk_guven_%10_llm,accuracy,0.8768,0.0392,,500,"delta_vs_setfit=+0.0028; sabit oran, val'de secim yok"
+sst2,router_sim,dusuk_guven_%20_llm,accuracy,0.8704,0.0386,,500,"delta_vs_setfit=-0.0036; sabit oran, val'de secim yok"
+sst2,router_sim,dusuk_guven_%30_llm,accuracy,0.8584,0.0337,,500,"delta_vs_setfit=-0.0156; sabit oran, val'de secim yok"
+sst2,router_sim,olasilik_ort_esit,accuracy,0.8,0.0096,,500,delta_vs_setfit=-0.0740; ayarsiz
+sst2,llm_marj_ceyregi,Q1,accuracy,0.8896,0.0935,0.616,125,"marj=[0.015,0.997]"
+sst2,llm_marj_ceyregi,Q2,accuracy,0.8602,0.075,0.6829,123,"marj=[0.997,1.000]"
+sst2,llm_marj_ceyregi,Q3,accuracy,0.8361,0.0239,0.8525,122,"marj=[1.000,1.000]"
+sst2,llm_marj_ceyregi,Q4,accuracy,0.9077,0.0211,0.9538,130,"marj=[1.000,1.000]"
+sst2,llm_en_guvenli,ust_%25,accuracy,,,0.9538,130,pseudo-label hammaddesi; sinif dagilimi=1.00/0.00
+sst2,llm_en_guvenli,ust_%10,accuracy,,,0.9259,54,pseudo-label hammaddesi; sinif dagilimi=1.00/0.00
+sst2,llm_dengeli_secim,ham_k8,accuracy,,,1.0,16,"sinif basina=1.00/1.00; val uzerinde, transdüktif tani"
+sst2,llm_dengeli_secim,ham_k16,accuracy,,,1.0,32,"sinif basina=1.00/1.00; val uzerinde, transdüktif tani"
+sst2,llm_dengeli_secim,ham_k32,accuracy,,,0.9688,64,"sinif basina=0.94/1.00; val uzerinde, transdüktif tani"
+sst2,llm_dengeli_secim,log_ort_duzeltmeli_k8,accuracy,,,1.0,16,"sinif basina=1.00/1.00; val uzerinde, transdüktif tani"
+sst2,llm_dengeli_secim,log_ort_duzeltmeli_k16,accuracy,,,1.0,32,"sinif basina=1.00/1.00; val uzerinde, transdüktif tani"
+sst2,llm_dengeli_secim,log_ort_duzeltmeli_k32,accuracy,,,0.9688,64,"sinif basina=0.94/1.00; val uzerinde, transdüktif tani"
+sst2,uzunluk_ceyregi,"Q1[2,12]",accuracy,0.8623,0.0443,0.7623,122,
+sst2,uzunluk_ceyregi,"Q2[12,19]",accuracy,0.8567,0.0231,0.7417,120,
+sst2,uzunluk_ceyregi,"Q3[19,26]",accuracy,0.8947,0.0448,0.8271,133,
+sst2,uzunluk_ceyregi,"Q4[26,49]",accuracy,0.88,0.056,0.776,125,
+sst2,maliyet,setfit,egitim_sure_sn,193.426,26.0013,0.0,,etiket=16
+sst2,maliyet,tum,ms_per_ornek,33.9794,0.6558,1362.83,,
+sst2,maliyet,tum,basabas_ornek_sayisi(duvar_saati),145.5589,,,,SetFit egitim / (LLM ms - SetFit ms)
+sst2,llm_yonerge,tum,etiket_kutlesi,,,1.0,500,etiket jetonlarina dusen olasilik kutlesi
+cr,genel,tum,accuracy,0.887,0.0091,0.8073,301,
+cr,sinif,negative,recall,0.8222,0.0987,0.9815,108,
+cr,sinif,negative,precision,0.8694,0.0737,0.6543,108,
+cr,sinif,negative,tahmin_orani,0.3442,0.0716,0.5382,301,gercek_oran=0.359
+cr,sinif,positive,recall,0.9233,0.0573,0.7098,193,
+cr,sinif,positive,precision,0.9066,0.0449,0.9856,193,
+cr,sinif,positive,tahmin_orani,0.6558,0.0716,0.4618,301,gercek_oran=0.641
+cr,karisiklik_llm,positive->negative,adet,,,56,301,hatalarin 0.966'i; diger taraf=14.8
+cr,karisiklik_llm,negative->positive,adet,,,2,301,hatalarin 0.034'i; diger taraf=19.2
+cr,karisiklik_setfit,negative->positive,adet,19.2,,,301,hatalarin 0.565'i; diger taraf=2.0
+cr,karisiklik_setfit,positive->negative,adet,14.8,,,301,hatalarin 0.435'i; diger taraf=56.0
+cr,yanlilik,tum,TV_tahmin_vs_gercek,0.0611,0.0268,0.1794,301,
+cr,yanlilik,negative,llm_ortalama_skor,,,0.5313,301,
+cr,yanlilik,positive,llm_ortalama_skor,,,0.4687,301,
+cr,kalibrasyon_tani,log_ort_cikarma_2kat_cv,accuracy,,,0.8306,301,std=0.0039; skor_sifir_orani=0.000 (yuvarlama artefakti riski)
+cr,kalibrasyon_tani,log_ort_cikarma_kirpma_duyarliligi,accuracy,,,,301,eps=1e-06:0.8306; eps=1e-07:0.8306; eps=1e-09:0.8306; eps=1e-12:0.8306
+cr,kalibrasyon_tani,ort_skor_bolme_valici,accuracy,,,0.8106,301,"ham=0.8073; in-sample, iyimser"
+cr,kalibrasyon_tani,ort_skor_bolme_2kat_cv,accuracy,,,0.8108,301,std=0.0031; 20 bolme
+cr,kalibrasyon_tani,log_ort_cikarma_valici,accuracy,,,0.8306,301,in-sample
+cr,kalibrasyon_tani,ort_skor_bolme_valici,cogunluk_tahmin_orani,,,0.5349,301,
+cr,kalibrasyon_tani,negative,recall_duzeltme_sonrasi,,,0.9815,108,
+cr,kalibrasyon_tani,positive,recall_duzeltme_sonrasi,,,0.715,193,
+cr,kalibrasyon,tum,ECE,0.041,0.0137,0.1669,301,
+cr,kalibrasyon,tum,ortalama_guven,0.902,0.0191,0.9742,301,
+cr,seed,seed0,accuracy,0.8937,,,301,fs_ort_uzunluk=20.6; fs_tfidf_sim=0.439; cogunluk_tahmin=0.608; recall=0.898/0.891
+cr,seed,seed1,accuracy,0.8771,,,301,fs_ort_uzunluk=19.1; fs_tfidf_sim=0.450; cogunluk_tahmin=0.731; recall=0.704/0.974
+cr,seed,seed2,accuracy,0.8937,,,301,fs_ort_uzunluk=20.2; fs_tfidf_sim=0.445; cogunluk_tahmin=0.708; recall=0.759/0.969
+cr,seed,seed3,accuracy,0.8771,,,301,fs_ort_uzunluk=22.8; fs_tfidf_sim=0.417; cogunluk_tahmin=0.558; recall=0.944/0.839
+cr,seed,seed4,accuracy,0.8937,,,301,fs_ort_uzunluk=18.4; fs_tfidf_sim=0.412; cogunluk_tahmin=0.674; recall=0.806/0.943
+cr,seed,korelasyon,"r(fs_uzunluk,acc)",-0.3978,,,5,"n=5, yalniz betimsel"
+cr,seed,korelasyon,"r(fs_tfidf_sim,acc)",-0.0398,,,5,"n=5, yalniz betimsel"
+cr,seed,ornek_kararliligi,kararsiz_oran(0<dogru_seed<S),0.2126,,,301,
+cr,seed,ornek_kararliligi,hep_yanlis_oran(dogru_seed=0),0.0266,,,301,
+cr,tamamlayicilik,llm_dogru_setfit_cog_yanlis,oran,,,0.0532,301,
+cr,tamamlayicilik,setfit_cog_dogru_llm_yanlis,oran,,,0.1595,301,
+cr,tamamlayicilik,ikisi_yanlis,oran,,,0.0332,301,
+cr,tamamlayicilik,oracle_seed_basi,accuracy,0.9502,0.0298,,301,"max(SetFit_s, LLM) ust sinir"
+cr,tamamlayicilik,oracle_cogunluk,accuracy,,,0.9668,301,
+cr,tamamlayicilik,setfit_5seed_oy,accuracy,0.9136,,,301,ensemble (A9) referansi
+cr,setfit_guven_ceyregi,Q1,accuracy,0.704,0.0393,0.6267,,llm_std=0.052
+cr,setfit_guven_ceyregi,Q2,accuracy,0.8933,0.0442,0.8267,,llm_std=0.019
+cr,setfit_guven_ceyregi,Q3,accuracy,0.9599,0.0163,0.8528,,llm_std=0.037
+cr,setfit_guven_ceyregi,Q4,accuracy,0.9895,0.011,0.9213,,llm_std=0.026
+cr,router_sim,dusuk_guven_%10_llm,accuracy,0.8777,0.0144,,301,"delta_vs_setfit=-0.0093; sabit oran, val'de secim yok"
+cr,router_sim,dusuk_guven_%20_llm,accuracy,0.8671,0.0213,,301,"delta_vs_setfit=-0.0199; sabit oran, val'de secim yok"
+cr,router_sim,dusuk_guven_%30_llm,accuracy,0.8684,0.0148,,301,"delta_vs_setfit=-0.0186; sabit oran, val'de secim yok"
+cr,router_sim,olasilik_ort_esit,accuracy,0.8372,0.0081,,301,delta_vs_setfit=-0.0498; ayarsiz
+cr,llm_marj_ceyregi,Q1,accuracy,0.864,0.0577,0.5733,75,"marj=[0.039,0.995]"
+cr,llm_marj_ceyregi,Q2,accuracy,0.9013,0.0223,0.8,75,"marj=[0.995,1.000]"
+cr,llm_marj_ceyregi,Q3,accuracy,0.8486,0.0442,0.8919,74,"marj=[1.000,1.000]"
+cr,llm_marj_ceyregi,Q4,accuracy,0.9325,0.0394,0.961,77,"marj=[1.000,1.000]"
+cr,llm_en_guvenli,ust_%25,accuracy,,,0.961,77,pseudo-label hammaddesi; sinif dagilimi=0.83/0.17
+cr,llm_en_guvenli,ust_%10,accuracy,,,0.9677,31,pseudo-label hammaddesi; sinif dagilimi=0.90/0.10
+cr,llm_dengeli_secim,ham_k8,accuracy,,,1.0,16,"sinif basina=1.00/1.00; val uzerinde, transdüktif tani"
+cr,llm_dengeli_secim,ham_k16,accuracy,,,1.0,32,"sinif basina=1.00/1.00; val uzerinde, transdüktif tani"
+cr,llm_dengeli_secim,ham_k32,accuracy,,,0.9688,64,"sinif basina=0.94/1.00; val uzerinde, transdüktif tani"
+cr,llm_dengeli_secim,log_ort_duzeltmeli_k8,accuracy,,,1.0,16,"sinif basina=1.00/1.00; val uzerinde, transdüktif tani"
+cr,llm_dengeli_secim,log_ort_duzeltmeli_k16,accuracy,,,1.0,32,"sinif basina=1.00/1.00; val uzerinde, transdüktif tani"
+cr,llm_dengeli_secim,log_ort_duzeltmeli_k32,accuracy,,,0.9688,64,"sinif basina=0.94/1.00; val uzerinde, transdüktif tani"
+cr,uzunluk_ceyregi,"Q1[3,12]",accuracy,0.9072,0.013,0.7536,69,
+cr,uzunluk_ceyregi,"Q2[12,19]",accuracy,0.8759,0.0302,0.7722,79,
+cr,uzunluk_ceyregi,"Q3[19,27]",accuracy,0.8676,0.0277,0.8378,74,
+cr,uzunluk_ceyregi,"Q4[27,78]",accuracy,0.8987,0.02,0.8608,79,
+cr,maliyet,setfit,egitim_sure_sn,219.902,29.315,0.0,,etiket=16
+cr,maliyet,tum,ms_per_ornek,36.8198,1.2833,1455.553,,
+cr,maliyet,tum,basabas_ornek_sayisi(duvar_saati),154.9988,,,,SetFit egitim / (LLM ms - SetFit ms)
+cr,llm_yonerge,tum,etiket_kutlesi,,,1.0,301,etiket jetonlarina dusen olasilik kutlesi
+trec,genel,tum,accuracy,0.7664,0.0147,0.638,500,
+trec,sinif,description and abstract concepts,recall,0.6093,0.037,0.8131,107,
+trec,sinif,description and abstract concepts,precision,0.75,0.0396,0.5179,107,
+trec,sinif,description and abstract concepts,tahmin_orani,0.174,0.0091,0.336,500,gercek_oran=0.214
+trec,sinif,entities,recall,0.6776,0.0617,0.4052,116,
+trec,sinif,entities,precision,0.7053,0.0325,0.4608,116,
+trec,sinif,entities,tahmin_orani,0.224,0.03,0.204,500,gercek_oran=0.232
+trec,sinif,abbreviation,recall,0.8,0.1677,0.875,8,
+trec,sinif,abbreviation,precision,0.2368,0.0763,0.875,8,
+trec,sinif,abbreviation,tahmin_orani,0.0576,0.0177,0.016,500,gercek_oran=0.016
+trec,sinif,human beings,recall,0.8071,0.0444,0.6018,113,
+trec,sinif,human beings,precision,0.905,0.0686,0.7907,113,
+trec,sinif,human beings,tahmin_orani,0.2032,0.0277,0.172,500,gercek_oran=0.226
+trec,sinif,numeric values,recall,0.895,0.1037,0.625,80,
+trec,sinif,numeric values,precision,0.9485,0.0466,0.9091,80,
+trec,sinif,numeric values,tahmin_orani,0.1516,0.0218,0.11,500,gercek_oran=0.160
+trec,sinif,locations,recall,0.9237,0.0314,0.7895,76,
+trec,sinif,locations,precision,0.7465,0.0641,0.7407,76,
+trec,sinif,locations,tahmin_orani,0.1896,0.0227,0.162,500,gercek_oran=0.152
+trec,karisiklik_llm,entities->description and abstract concepts,adet,,,58,500,hatalarin 0.320'i; diger taraf=18.0
+trec,karisiklik_llm,human beings->entities,adet,,,40,500,hatalarin 0.221'i; diger taraf=10.4
+trec,karisiklik_llm,numeric values->locations,adet,,,16,500,hatalarin 0.088'i; diger taraf=4.6
+trec,karisiklik_setfit,entities->description and abstract concepts,adet,18.0,,,500,hatalarin 0.154'i; diger taraf=58.0
+trec,karisiklik_setfit,description and abstract concepts->entities,adet,16.8,,,500,hatalarin 0.144'i; diger taraf=7.0
+trec,karisiklik_setfit,description and abstract concepts->abbreviation,adet,16.6,,,500,hatalarin 0.142'i; diger taraf=1.0
+trec,yanlilik,tum,TV_tahmin_vs_gercek,0.0956,0.0185,0.132,500,
+trec,yanlilik,description and abstract concepts,llm_ortalama_skor,,,0.3191,500,
+trec,yanlilik,entities,llm_ortalama_skor,,,0.1968,500,
+trec,yanlilik,abbreviation,llm_ortalama_skor,,,0.0172,500,
+trec,yanlilik,human beings,llm_ortalama_skor,,,0.1976,500,
+trec,yanlilik,numeric values,llm_ortalama_skor,,,0.11,500,
+trec,yanlilik,locations,llm_ortalama_skor,,,0.1594,500,
+trec,kalibrasyon_tani,log_ort_cikarma_2kat_cv,accuracy,,,0.6136,500,std=0.0039; skor_sifir_orani=0.179 (yuvarlama artefakti riski)
+trec,kalibrasyon_tani,log_ort_cikarma_kirpma_duyarliligi,accuracy,,,,500,eps=1e-06:0.6400; eps=1e-07:0.6360; eps=1e-09:0.6140; eps=1e-12:0.5600
+trec,kalibrasyon_tani,ort_skor_bolme_valici,accuracy,,,0.632,500,"ham=0.6380; in-sample, iyimser"
+trec,kalibrasyon_tani,ort_skor_bolme_2kat_cv,accuracy,,,0.6367,500,std=0.0035; 20 bolme
+trec,kalibrasyon_tani,log_ort_cikarma_valici,accuracy,,,0.614,500,in-sample
+trec,kalibrasyon_tani,ort_skor_bolme_valici,cogunluk_tahmin_orani,,,0.298,500,
+trec,kalibrasyon_tani,description and abstract concepts,recall_duzeltme_sonrasi,,,0.7383,107,
+trec,kalibrasyon_tani,entities,recall_duzeltme_sonrasi,,,0.4224,116,
+trec,kalibrasyon_tani,abbreviation,recall_duzeltme_sonrasi,,,0.875,8,
+trec,kalibrasyon_tani,human beings,recall_duzeltme_sonrasi,,,0.6018,113,
+trec,kalibrasyon_tani,numeric values,recall_duzeltme_sonrasi,,,0.65,80,
+trec,kalibrasyon_tani,locations,recall_duzeltme_sonrasi,,,0.8026,76,
+trec,kalibrasyon,tum,ECE,0.0673,0.0137,0.213,500,
+trec,kalibrasyon,tum,ortalama_guven,0.8185,0.0202,0.8452,500,
+trec,seed,seed0,accuracy,0.768,,,500,fs_ort_uzunluk=10.1; fs_tfidf_sim=0.452; cogunluk_tahmin=0.220; recall=0.636/0.629/0.625/0.796/0.938/0.961
+trec,seed,seed1,accuracy,0.746,,,500,fs_ort_uzunluk=9.8; fs_tfidf_sim=0.493; cogunluk_tahmin=0.250; recall=0.561/0.724/0.875/0.867/0.713/0.882
+trec,seed,seed2,accuracy,0.778,,,500,fs_ort_uzunluk=10.3; fs_tfidf_sim=0.384; cogunluk_tahmin=0.250; recall=0.607/0.733/0.625/0.814/0.912/0.908
+trec,seed,seed3,accuracy,0.758,,,500,fs_ort_uzunluk=9.4; fs_tfidf_sim=0.504; cogunluk_tahmin=0.208; recall=0.654/0.595/0.875/0.743/0.963/0.947
+trec,seed,seed4,accuracy,0.782,,,500,fs_ort_uzunluk=9.4; fs_tfidf_sim=0.451; cogunluk_tahmin=0.240; recall=0.589/0.707/1.000/0.814/0.950/0.921
+trec,seed,korelasyon,"r(fs_uzunluk,acc)",0.147,,,5,"n=5, yalniz betimsel"
+trec,seed,korelasyon,"r(fs_tfidf_sim,acc)",-0.7505,,,5,"n=5, yalniz betimsel"
+trec,seed,ornek_kararliligi,kararsiz_oran(0<dogru_seed<S),0.386,,,500,
+trec,seed,ornek_kararliligi,hep_yanlis_oran(dogru_seed=0),0.056,,,500,
+trec,tamamlayicilik,llm_dogru_setfit_cog_yanlis,oran,,,0.08,500,
+trec,tamamlayicilik,setfit_cog_dogru_llm_yanlis,oran,,,0.238,500,
+trec,tamamlayicilik,ikisi_yanlis,oran,,,0.124,500,
+trec,tamamlayicilik,oracle_seed_basi,accuracy,0.876,0.0142,,500,"max(SetFit_s, LLM) ust sinir"
+trec,tamamlayicilik,oracle_cogunluk,accuracy,,,0.876,500,
+trec,tamamlayicilik,setfit_5seed_oy,accuracy,0.808,,,500,ensemble (A9) referansi
+trec,setfit_guven_ceyregi,Q1,accuracy,0.5008,0.0646,0.4976,,llm_std=0.054
+trec,setfit_guven_ceyregi,Q2,accuracy,0.6976,0.0215,0.5344,,llm_std=0.044
+trec,setfit_guven_ceyregi,Q3,accuracy,0.8864,0.0337,0.6528,,llm_std=0.045
+trec,setfit_guven_ceyregi,Q4,accuracy,0.9808,0.0091,0.8672,,llm_std=0.022
+trec,router_sim,dusuk_guven_%10_llm,accuracy,0.7712,0.0152,,500,"delta_vs_setfit=+0.0048; sabit oran, val'de secim yok"
+trec,router_sim,dusuk_guven_%20_llm,accuracy,0.7688,0.0176,,500,"delta_vs_setfit=+0.0024; sabit oran, val'de secim yok"
+trec,router_sim,dusuk_guven_%30_llm,accuracy,0.7632,0.0197,,500,"delta_vs_setfit=-0.0032; sabit oran, val'de secim yok"
+trec,router_sim,olasilik_ort_esit,accuracy,0.7632,0.0206,,500,delta_vs_setfit=-0.0032; ayarsiz
+trec,llm_marj_ceyregi,Q1,accuracy,0.7232,0.0281,0.384,125,"marj=[0.003,0.508]"
+trec,llm_marj_ceyregi,Q2,accuracy,0.7328,0.0091,0.608,125,"marj=[0.508,0.872]"
+trec,llm_marj_ceyregi,Q3,accuracy,0.7344,0.0507,0.648,125,"marj=[0.872,0.980]"
+trec,llm_marj_ceyregi,Q4,accuracy,0.8752,0.0166,0.912,125,"marj=[0.980,1.000]"
+trec,llm_en_guvenli,ust_%25,accuracy,,,0.912,125,pseudo-label hammaddesi; sinif dagilimi=0.23/0.03/0.04/0.02/0.31/0.36
+trec,llm_en_guvenli,ust_%10,accuracy,,,1.0,50,pseudo-label hammaddesi; sinif dagilimi=0.10/0.00/0.00/0.00/0.36/0.54
+trec,llm_dengeli_secim,ham_k8,accuracy,,,0.8542,48,"sinif basina=1.00/0.25/0.88/1.00/1.00/1.00; val uzerinde, transdüktif tani"
+trec,llm_dengeli_secim,ham_k16,accuracy,,,0.7917,96,"sinif basina=0.88/0.44/0.44/1.00/1.00/1.00; val uzerinde, transdüktif tani"
+trec,llm_dengeli_secim,ham_k32,accuracy,,,0.75,192,"sinif basina=0.81/0.47/0.22/1.00/1.00/1.00; val uzerinde, transdüktif tani"
+trec,llm_dengeli_secim,log_ort_duzeltmeli_k8,accuracy,,,0.8542,48,"sinif basina=1.00/0.25/0.88/1.00/1.00/1.00; val uzerinde, transdüktif tani"
+trec,llm_dengeli_secim,log_ort_duzeltmeli_k16,accuracy,,,0.7917,96,"sinif basina=0.88/0.44/0.44/1.00/1.00/1.00; val uzerinde, transdüktif tani"
+trec,llm_dengeli_secim,log_ort_duzeltmeli_k32,accuracy,,,0.75,192,"sinif basina=0.81/0.47/0.22/1.00/1.00/1.00; val uzerinde, transdüktif tani"
+trec,uzunluk_ceyregi,"Q1[3,7]",accuracy,0.7867,0.066,0.72,75,
+trec,uzunluk_ceyregi,"Q2[7,9]",accuracy,0.7579,0.0365,0.6842,114,
+trec,uzunluk_ceyregi,"Q3[9,12]",accuracy,0.7901,0.0312,0.6025,161,
+trec,uzunluk_ceyregi,"Q4[12,24]",accuracy,0.7373,0.018,0.6,150,
+trec,maliyet,setfit,egitim_sure_sn,312.982,32.9321,0.0,,etiket=48
+trec,maliyet,tum,ms_per_ornek,17.6702,0.6848,2104.596,,
+trec,maliyet,tum,basabas_ornek_sayisi(duvar_saati),149.9727,,,,SetFit egitim / (LLM ms - SetFit ms)
+trec,llm_yonerge,tum,etiket_kutlesi,,,0.9057,500,etiket jetonlarina dusen olasilik kutlesi
+trec,kucuk_sinif,abbreviation,n,,,,8,1 ornek=12.5 puan recall; SE~0.177
+agnews,genel,tum,accuracy,0.8468,0.0332,0.572,500,
+agnews,sinif,World,recall,0.8912,0.0472,0.976,125,
+agnews,sinif,World,precision,0.8638,0.1236,0.3987,125,
+agnews,sinif,World,tahmin_orani,0.2644,0.0575,0.612,500,gercek_oran=0.250
+agnews,sinif,Sports,recall,0.9808,0.0091,0.336,125,
+agnews,sinif,Sports,precision,0.9322,0.0244,0.9767,125,
+agnews,sinif,Sports,tahmin_orani,0.2632,0.0087,0.086,500,gercek_oran=0.250
+agnews,sinif,Business,recall,0.7952,0.1183,0.48,125,
+agnews,sinif,Business,precision,0.8028,0.0984,0.7595,125,
+agnews,sinif,Business,tahmin_orani,0.254,0.0668,0.158,500,gercek_oran=0.250
+agnews,sinif,Sci/Tech,recall,0.72,0.1116,0.496,125,
+agnews,sinif,Sci/Tech,precision,0.8292,0.0549,0.8611,125,
+agnews,sinif,Sci/Tech,tahmin_orani,0.2184,0.0413,0.144,500,gercek_oran=0.250
+agnews,karisiklik_llm,Sports->World,adet,,,83,500,hatalarin 0.388'i; diger taraf=0.8
+agnews,karisiklik_llm,Business->World,adet,,,55,500,hatalarin 0.257'i; diger taraf=8.0
+agnews,karisiklik_llm,Sci/Tech->World,adet,,,46,500,hatalarin 0.215'i; diger taraf=12.0
+agnews,karisiklik_setfit,Sci/Tech->Business,adet,19.8,,,500,hatalarin 0.258'i; diger taraf=17.0
+agnews,karisiklik_setfit,Business->Sci/Tech,adet,16.8,,,500,hatalarin 0.219'i; diger taraf=10.0
+agnews,karisiklik_setfit,Sci/Tech->World,adet,12.0,,,500,hatalarin 0.157'i; diger taraf=46.0
+agnews,yanlilik,tum,TV_tahmin_vs_gercek,0.0692,0.0466,0.362,500,
+agnews,yanlilik,World,llm_ortalama_skor,,,0.6054,500,
+agnews,yanlilik,Sports,llm_ortalama_skor,,,0.0944,500,
+agnews,yanlilik,Business,llm_ortalama_skor,,,0.1665,500,
+agnews,yanlilik,Sci/Tech,llm_ortalama_skor,,,0.1337,500,
+agnews,kalibrasyon_tani,log_ort_cikarma_2kat_cv,accuracy,,,0.8573,500,std=0.0056; skor_sifir_orani=0.066 (yuvarlama artefakti riski)
+agnews,kalibrasyon_tani,log_ort_cikarma_kirpma_duyarliligi,accuracy,,,,500,eps=1e-06:0.8460; eps=1e-07:0.8500; eps=1e-09:0.8600; eps=1e-12:0.8440
+agnews,kalibrasyon_tani,ort_skor_bolme_valici,accuracy,,,0.678,500,"ham=0.5720; in-sample, iyimser"
+agnews,kalibrasyon_tani,ort_skor_bolme_2kat_cv,accuracy,,,0.6786,500,std=0.0026; 20 bolme
+agnews,kalibrasyon_tani,log_ort_cikarma_valici,accuracy,,,0.86,500,in-sample
+agnews,kalibrasyon_tani,ort_skor_bolme_valici,cogunluk_tahmin_orani,,,0.494,500,
+agnews,kalibrasyon_tani,World,recall_duzeltme_sonrasi,,,0.96,125,
+agnews,kalibrasyon_tani,Sports,recall_duzeltme_sonrasi,,,0.592,125,
+agnews,kalibrasyon_tani,Business,recall_duzeltme_sonrasi,,,0.576,125,
+agnews,kalibrasyon_tani,Sci/Tech,recall_duzeltme_sonrasi,,,0.584,125,
+agnews,kalibrasyon,tum,ECE,0.0487,0.0167,0.316,500,
+agnews,kalibrasyon,tum,ortalama_guven,0.8253,0.0354,0.8794,500,
+agnews,seed,seed0,accuracy,0.86,,,500,fs_ort_uzunluk=35.2; fs_tfidf_sim=0.364; cogunluk_tahmin=0.276; recall=0.912/0.968/0.720/0.840
+agnews,seed,seed1,accuracy,0.802,,,500,fs_ort_uzunluk=36.7; fs_tfidf_sim=0.374; cogunluk_tahmin=0.364; recall=0.944/0.976/0.632/0.656
+agnews,seed,seed2,accuracy,0.878,,,500,fs_ort_uzunluk=35.9; fs_tfidf_sim=0.390; cogunluk_tahmin=0.276; recall=0.896/0.992/0.864/0.760
+agnews,seed,seed3,accuracy,0.822,,,500,fs_ort_uzunluk=37.5; fs_tfidf_sim=0.343; cogunluk_tahmin=0.348; recall=0.816/0.984/0.928/0.560
+agnews,seed,seed4,accuracy,0.872,,,500,fs_ort_uzunluk=37.0; fs_tfidf_sim=0.344; cogunluk_tahmin=0.276; recall=0.888/0.984/0.832/0.784
+agnews,seed,korelasyon,"r(fs_uzunluk,acc)",-0.4521,,,5,"n=5, yalniz betimsel"
+agnews,seed,korelasyon,"r(fs_tfidf_sim,acc)",0.1328,,,5,"n=5, yalniz betimsel"
+agnews,seed,ornek_kararliligi,kararsiz_oran(0<dogru_seed<S),0.322,,,500,
+agnews,seed,ornek_kararliligi,hep_yanlis_oran(dogru_seed=0),0.03,,,500,
+agnews,tamamlayicilik,llm_dogru_setfit_cog_yanlis,oran,,,0.034,500,
+agnews,tamamlayicilik,setfit_cog_dogru_llm_yanlis,oran,,,0.34,500,
+agnews,tamamlayicilik,ikisi_yanlis,oran,,,0.088,500,
+agnews,tamamlayicilik,oracle_seed_basi,accuracy,0.902,0.0308,,500,"max(SetFit_s, LLM) ust sinir"
+agnews,tamamlayicilik,oracle_cogunluk,accuracy,,,0.912,500,
+agnews,tamamlayicilik,setfit_5seed_oy,accuracy,0.884,,,500,ensemble (A9) referansi
+agnews,setfit_guven_ceyregi,Q1,accuracy,0.6304,0.0723,0.4528,,llm_std=0.099
+agnews,setfit_guven_ceyregi,Q2,accuracy,0.8512,0.0799,0.5808,,llm_std=0.023
+agnews,setfit_guven_ceyregi,Q3,accuracy,0.9296,0.0088,0.624,,llm_std=0.045
+agnews,setfit_guven_ceyregi,Q4,accuracy,0.976,0.016,0.6304,,llm_std=0.113
+agnews,router_sim,dusuk_guven_%10_llm,accuracy,0.8356,0.0264,,500,"delta_vs_setfit=-0.0112; sabit oran, val'de secim yok"
+agnews,router_sim,dusuk_guven_%20_llm,accuracy,0.814,0.0202,,500,"delta_vs_setfit=-0.0328; sabit oran, val'de secim yok"
+agnews,router_sim,dusuk_guven_%30_llm,accuracy,0.7932,0.02,,500,"delta_vs_setfit=-0.0536; sabit oran, val'de secim yok"
+agnews,router_sim,olasilik_ort_esit,accuracy,0.724,0.0132,,500,delta_vs_setfit=-0.1228; ayarsiz
+agnews,llm_marj_ceyregi,Q1,accuracy,0.8288,0.0541,0.472,125,"marj=[0.001,0.616]"
+agnews,llm_marj_ceyregi,Q2,accuracy,0.8448,0.0465,0.496,125,"marj=[0.616,0.917]"
+agnews,llm_marj_ceyregi,Q3,accuracy,0.8,0.0515,0.416,125,"marj=[0.917,0.999]"
+agnews,llm_marj_ceyregi,Q4,accuracy,0.9136,0.0207,0.904,125,"marj=[0.999,1.000]"
+agnews,llm_en_guvenli,ust_%25,accuracy,,,0.904,125,pseudo-label hammaddesi; sinif dagilimi=0.96/0.03/0.00/0.01
+agnews,llm_en_guvenli,ust_%10,accuracy,,,0.98,50,pseudo-label hammaddesi; sinif dagilimi=0.98/0.02/0.00/0.00
+agnews,llm_dengeli_secim,ham_k8,accuracy,,,0.9375,32,"sinif basina=1.00/0.88/0.88/1.00; val uzerinde, transdüktif tani"
+agnews,llm_dengeli_secim,ham_k16,accuracy,,,0.9531,64,"sinif basina=1.00/0.94/0.88/1.00; val uzerinde, transdüktif tani"
+agnews,llm_dengeli_secim,ham_k32,accuracy,,,0.9297,128,"sinif basina=1.00/0.97/0.84/0.91; val uzerinde, transdüktif tani"
+agnews,llm_dengeli_secim,log_ort_duzeltmeli_k8,accuracy,,,0.9375,32,"sinif basina=1.00/0.88/0.88/1.00; val uzerinde, transdüktif tani"
+agnews,llm_dengeli_secim,log_ort_duzeltmeli_k16,accuracy,,,0.9531,64,"sinif basina=1.00/0.94/0.88/1.00; val uzerinde, transdüktif tani"
+agnews,llm_dengeli_secim,log_ort_duzeltmeli_k32,accuracy,,,0.9297,128,"sinif basina=1.00/0.97/0.84/0.91; val uzerinde, transdüktif tani"
+agnews,uzunluk_ceyregi,"Q1[13,31]",accuracy,0.8153,0.0488,0.5932,118,
+agnews,uzunluk_ceyregi,"Q2[31,37]",accuracy,0.8557,0.0362,0.5391,115,
+agnews,uzunluk_ceyregi,"Q3[37,43]",accuracy,0.8698,0.0208,0.5504,129,
+agnews,uzunluk_ceyregi,"Q4[43,171]",accuracy,0.8449,0.0509,0.6014,138,
+agnews,maliyet,setfit,egitim_sure_sn,709.798,87.5066,0.0,,etiket=32
+agnews,maliyet,tum,ms_per_ornek,83.069,2.8181,1824.812,,
+agnews,maliyet,tum,basabas_ornek_sayisi(duvar_saati),407.5217,,,,SetFit egitim / (LLM ms - SetFit ms)
+agnews,llm_yonerge,tum,etiket_kutlesi,,,0.9948,500,etiket jetonlarina dusen olasilik kutlesi
+tum,maliyet,toplam,egitim_sure_sn,1436.106,128.2441,0.0,,
+tum,maliyet,toplam,cikarim_sure_sn,78.442,2.3366,3084.24,,

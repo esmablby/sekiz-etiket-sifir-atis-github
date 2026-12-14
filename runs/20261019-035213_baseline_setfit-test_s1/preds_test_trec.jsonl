@@ -1,0 +1,100 @@
+{"test_index": 2, "text": "Who was Galileo ?", "gold": null, "pred": 3, "pred_ad": "human beings", "skorlar": [0.013724, 0.034216, 0.011989, 0.914419, 0.017096, 0.008556]}
+{"test_index": 3, "text": "What is an atom ?", "gold": null, "pred": 0, "pred_ad": "description and abstract concepts", "skorlar": [0.699437, 0.022859, 0.203838, 0.015106, 0.036385, 0.022375]}
+{"test_index": 7, "text": "What is Australia 's national flower ?", "gold": null, "pred": 1, "pred_ad": "entities", "skorlar": [0.014878, 0.94327, 0.009088, 0.008651, 0.009385, 0.014728]}
+{"test_index": 8, "text": "Why does the moon turn orange ?", "gold": null, "pred": 0, "pred_ad": "description and abstract concepts", "skorlar": [0.817154, 0.03437, 0.051668, 0.047331, 0.029496, 0.019982]}
+{"test_index": 9, "text": "What is autism ?", "gold": null, "pred": 0, "pred_ad": "description and abstract concepts", "skorlar": [0.794839, 0.018163, 0.136326, 0.014733, 0.015417, 0.020522]}
+{"test_index": 13, "text": "Who was the first man to fly across the Pacific Ocean ?", "gold": null, "pred": 3, "pred_ad": "human beings", "skorlar": [0.009069, 0.01081, 0.008202, 0.950741, 0.011418, 0.009761]}
+{"test_index": 15, "text": "What is the life expectancy for crickets ?", "gold": null, "pred": 4, "pred_ad": "numeric values", "skorlar": [0.02039, 0.010744, 0.013007, 0.012187, 0.930329, 0.013343]}
+{"test_index": 17, "text": "Who developed the vaccination against polio ?", "gold": null, "pred": 3, "pred_ad": "human beings", "skorlar": [0.016883, 0.017732, 0.010136, 0.935874, 0.010908, 0.008467]}
+{"test_index": 20, "text": "Who was the first American to walk in space ?", "gold": null, "pred": 3, "pred_ad": "human beings", "skorlar": [0.011347, 0.016293, 0.009967, 0.939984, 0.012788, 0.009621]}
+{"test_index": 23, "text": "What is bipolar disorder ?", "gold": null, "pred": 0, "pred_ad": "description and abstract concepts", "skorlar": [0.795322, 0.031087, 0.113696, 0.017255, 0.02151, 0.02113]}
+{"test_index": 27, "text": "What imaginary line is halfway between the North and South Poles ?", "gold": null, "pred": 5, "pred_ad": "locations", "skorlar": [0.031963, 0.133683, 0.019159, 0.022642, 0.024962, 0.767592]}
+{"test_index": 32, "text": "What are invertebrates ?", "gold": null, "pred": 0, "pred_ad": "description and abstract concepts", "skorlar": [0.677031, 0.151385, 0.10304, 0.015756, 0.022505, 0.030283]}
+{"test_index": 33, "text": "What is the temperature at the center of the earth ?", "gold": null, "pred": 4, "pred_ad": "numeric values", "skorlar": [0.059574, 0.032761, 0.019172, 0.02803, 0.779066, 0.081399]}
+{"test_index": 35, "text": "How old was Elvis Presley when he died ?", "gold": null, "pred": 4, "pred_ad": "numeric values", "skorlar": [0.014509, 0.011449, 0.010369, 0.027142, 0.924544, 0.011987]}
+{"test_index": 36, "text": "Where is the Orinoco River ?", "gold": null, "pred": 5, "pred_ad": "locations", "skorlar": [0.008996, 0.009429, 0.008875, 0.007765, 0.008234, 0.956701]}
+{"test_index": 38, "text": "How much fiber should you have per day ?", "gold": null, "pred": 4, "pred_ad": "numeric values", "skorlar": [0.017259, 0.010476, 0.009209, 0.00839, 0.944557, 0.01011]}
+{"test_index": 39, "text": "How many Great Lakes are there ?", "gold": null, "pred": 4, "pred_ad": "numeric values", "skorlar": [0.008505, 0.007781, 0.006561, 0.007206, 0.958652, 0.011295]}
+{"test_index": 42, "text": "What is amitriptyline ?", "gold": null, "pred": 0, "pred_ad": "description and abstract concepts", "skorlar": [0.686521, 0.048546, 0.21023, 0.019007, 0.017904, 0.017792]}
+{"test_index": 45, "text": "What is a group of turkeys called ?", "gold": null, "pred": 0, "pred_ad": "description and abstract concepts", "skorlar": [0.589057, 0.181599, 0.146304, 0.026873, 0.02625, 0.029918]}
+{"test_index": 46, "text": "How long did Rip Van Winkle sleep ?", "gold": null, "pred": 4, "pred_ad": "numeric values", "skorlar": [0.011636, 0.009363, 0.007946, 0.012676, 0.949399, 0.00898]}
+{"test_index": 50, "text": "What are amphibians ?", "gold": null, "pred": 0, "pred_ad": "description and abstract concepts", "skorlar": [0.80146, 0.071291, 0.07104, 0.014642, 0.018854, 0.022712]}
+{"test_index": 56, "text": "When did Elvis Presley die ?", "gold": null, "pred": 4, "pred_ad": "numeric values", "skorlar": [0.104264, 0.082545, 0.058155, 0.256886, 0.266277, 0.231873]}
+{"test_index": 58, "text": "Where is Milan ?", "gold": null, "pred": 5, "pred_ad": "locations", "skorlar": [0.010278, 0.0096, 0.011577, 0.008066, 0.008497, 0.951982]}
+{"test_index": 59, "text": "What is the speed hummingbirds fly ?", "gold": null, "pred": 4, "pred_ad": "numeric values", "skorlar": [0.024552, 0.016473, 0.011248, 0.015364, 0.91321, 0.019154]}
+{"test_index": 72, "text": "What is the largest city in the world ?", "gold": null, "pred": 5, "pred_ad": "locations", "skorlar": [0.008795, 0.012085, 0.00892, 0.007946, 0.010064, 0.952189]}
+{"test_index": 73, "text": "What American composer wrote the music for `` West Side Story '' ?", "gold": null, "pred": 3, "pred_ad": "human beings", "skorlar": [0.010499, 0.018178, 0.011165, 0.938299, 0.009562, 0.012297]}
+{"test_index": 76, "text": "What type of currency is used in Australia ?", "gold": null, "pred": 1, "pred_ad": "entities", "skorlar": [0.118517, 0.792958, 0.018373, 0.016567, 0.019477, 0.034108]}
+{"test_index": 83, "text": "What is the population of China ?", "gold": null, "pred": 4, "pred_ad": "numeric values", "skorlar": [0.008502, 0.007553, 0.007543, 0.007735, 0.958006, 0.010661]}
+{"test_index": 85, "text": "Why is a ladybug helpful ?", "gold": null, "pred": 0, "pred_ad": "description and abstract concepts", "skorlar": [0.884679, 0.02006, 0.045429, 0.016938, 0.018053, 0.01484]}
+{"test_index": 93, "text": "What year did Canada join the United Nations ?", "gold": null, "pred": 5, "pred_ad": "locations", "skorlar": [0.081837, 0.099103, 0.077751, 0.232038, 0.211987, 0.297284]}
+{"test_index": 102, "text": "How do you measure earthquakes ?", "gold": null, "pred": 0, "pred_ad": "description and abstract concepts", "skorlar": [0.935086, 0.010989, 0.017055, 0.008568, 0.017939, 0.010363]}
+{"test_index": 110, "text": "What color is a poison arrow frog ?", "gold": null, "pred": 4, "pred_ad": "numeric values", "skorlar": [0.128136, 0.176847, 0.02442, 0.074769, 0.568463, 0.027364]}
+{"test_index": 121, "text": "What is the diameter of a golf ball ?", "gold": null, "pred": 4, "pred_ad": "numeric values", "skorlar": [0.010643, 0.009647, 0.009346, 0.008559, 0.95181, 0.009995]}
+{"test_index": 127, "text": "During which season do most thunderstorms occur ?", "gold": null, "pred": 5, "pred_ad": "locations", "skorlar": [0.179111, 0.102724, 0.082958, 0.049508, 0.131503, 0.454196]}
+{"test_index": 136, "text": "Where is the Holland Tunnel ?", "gold": null, "pred": 5, "pred_ad": "locations", "skorlar": [0.010905, 0.012079, 0.011832, 0.009006, 0.009501, 0.946677]}
+{"test_index": 138, "text": "What position did Willie Davis play in baseball ?", "gold": null, "pred": 1, "pred_ad": "entities", "skorlar": [0.108449, 0.3227, 0.029001, 0.238484, 0.055134, 0.246232]}
+{"test_index": 141, "text": "What is the name of Roy Roger 's dog ?", "gold": null, "pred": 3, "pred_ad": "human beings", "skorlar": [0.017581, 0.228039, 0.026993, 0.685083, 0.025915, 0.01639]}
+{"test_index": 154, "text": "What baseball team was the first to make numbers part of their uniform ?", "gold": null, "pred": 3, "pred_ad": "human beings", "skorlar": [0.04074, 0.243809, 0.021427, 0.581496, 0.03234, 0.080188]}
+{"test_index": 156, "text": "What is the capital of Mongolia ?", "gold": null, "pred": 5, "pred_ad": "locations", "skorlar": [0.009767, 0.011864, 0.008941, 0.008001, 0.009101, 0.952326]}
+{"test_index": 170, "text": "What year did the Milwaukee Braves become the Atlanta Braves ?", "gold": null, "pred": 3, "pred_ad": "human beings", "skorlar": [0.050396, 0.112308, 0.064285, 0.597674, 0.103522, 0.071816]}
+{"test_index": 177, "text": "When was the first stamp issued ?", "gold": null, "pred": 3, "pred_ad": "human beings", "skorlar": [0.089487, 0.213596, 0.11419, 0.319692, 0.156539, 0.106496]}
+{"test_index": 181, "text": "What is neuropathy ?", "gold": null, "pred": 0, "pred_ad": "description and abstract concepts", "skorlar": [0.784173, 0.025111, 0.132987, 0.01643, 0.018982, 0.022317]}
+{"test_index": 193, "text": "When was the first Wal-Mart store opened ?", "gold": null, "pred": 5, "pred_ad": "locations", "skorlar": [0.063108, 0.0688, 0.059822, 0.19375, 0.18885, 0.42567]}
+{"test_index": 213, "text": "What New York City structure is also known as the Twin Towers ?", "gold": null, "pred": 5, "pred_ad": "locations", "skorlar": [0.038263, 0.326866, 0.02207, 0.033613, 0.029409, 0.549779]}
+{"test_index": 225, "text": "What is plastic made of ?", "gold": null, "pred": 0, "pred_ad": "description and abstract concepts", "skorlar": [0.718714, 0.0982, 0.106636, 0.030282, 0.021802, 0.024366]}
+{"test_index": 232, "text": "What is phenylalanine ?", "gold": null, "pred": 0, "pred_ad": "description and abstract concepts", "skorlar": [0.659034, 0.088301, 0.177677, 0.029194, 0.024559, 0.021235]}
+{"test_index": 237, "text": "What is phosphorus ?", "gold": null, "pred": 2, "pred_ad": "abbreviation", "skorlar": [0.255395, 0.025607, 0.66435, 0.015777, 0.018961, 0.019909]}
+{"test_index": 238, "text": "What is the location of the Sea of Tranquility ?", "gold": null, "pred": 5, "pred_ad": "locations", "skorlar": [0.008867, 0.0097, 0.008816, 0.009159, 0.008103, 0.955355]}
+{"test_index": 242, "text": "What causes gray hair ?", "gold": null, "pred": 0, "pred_ad": "description and abstract concepts", "skorlar": [0.7669, 0.070263, 0.05294, 0.05256, 0.032251, 0.025086]}
+{"test_index": 246, "text": "What is a parasite ?", "gold": null, "pred": 0, "pred_ad": "description and abstract concepts", "skorlar": [0.866807, 0.026243, 0.068634, 0.010667, 0.013549, 0.0141]}
+{"test_index": 247, "text": "What is home equity ?", "gold": null, "pred": 0, "pred_ad": "description and abstract concepts", "skorlar": [0.548075, 0.021881, 0.340302, 0.020371, 0.037878, 0.031493]}
+{"test_index": 249, "text": "What is the criterion for being legally blind ?", "gold": null, "pred": 0, "pred_ad": "description and abstract concepts", "skorlar": [0.910613, 0.034169, 0.011978, 0.01172, 0.01797, 0.01355]}
+{"test_index": 254, "text": "What is pilates ?", "gold": null, "pred": 0, "pred_ad": "description and abstract concepts", "skorlar": [0.823421, 0.025944, 0.109526, 0.012288, 0.01295, 0.015872]}
+{"test_index": 257, "text": "What is the colorful Korean traditional dress called ?", "gold": null, "pred": 1, "pred_ad": "entities", "skorlar": [0.169264, 0.690111, 0.073801, 0.030929, 0.015566, 0.020328]}
+{"test_index": 260, "text": "Who was the first African American to play for the Brooklyn Dodgers ?", "gold": null, "pred": 3, "pred_ad": "human beings", "skorlar": [0.010262, 0.012094, 0.008943, 0.947751, 0.01121, 0.009741]}
+{"test_index": 263, "text": "What instrument did Glenn Miller play ?", "gold": null, "pred": 1, "pred_ad": "entities", "skorlar": [0.023946, 0.873291, 0.013152, 0.04311, 0.014544, 0.031958]}
+{"test_index": 271, "text": "What is the difference between AM radio stations and FM radio stations ?", "gold": null, "pred": 0, "pred_ad": "description and abstract concepts", "skorlar": [0.798789, 0.035835, 0.073225, 0.016432, 0.046229, 0.029489]}
+{"test_index": 277, "text": "What year did Oklahoma become a state ?", "gold": null, "pred": 5, "pred_ad": "locations", "skorlar": [0.058544, 0.073408, 0.055964, 0.116855, 0.096837, 0.598392]}
+{"test_index": 284, "text": "Where is Hitler buried ?", "gold": null, "pred": 5, "pred_ad": "locations", "skorlar": [0.012129, 0.011863, 0.010402, 0.011474, 0.009891, 0.944241]}
+{"test_index": 285, "text": "What are antacids ?", "gold": null, "pred": 0, "pred_ad": "description and abstract concepts", "skorlar": [0.627626, 0.081788, 0.223559, 0.018452, 0.024298, 0.024277]}
+{"test_index": 296, "text": "What color is indigo ?", "gold": null, "pred": 1, "pred_ad": "entities", "skorlar": [0.125609, 0.76918, 0.025316, 0.02547, 0.030213, 0.024211]}
+{"test_index": 298, "text": "What does a barometer measure ?", "gold": null, "pred": 0, "pred_ad": "description and abstract concepts", "skorlar": [0.46266, 0.021481, 0.444408, 0.014813, 0.035087, 0.02155]}
+{"test_index": 300, "text": "What does USPS stand for ?", "gold": null, "pred": 2, "pred_ad": "abbreviation", "skorlar": [0.00905, 0.007494, 0.958298, 0.009525, 0.006534, 0.009099]}
+{"test_index": 307, "text": "What planet has the strongest magnetic field of all the planets ?", "gold": null, "pred": 5, "pred_ad": "locations", "skorlar": [0.023363, 0.278504, 0.015377, 0.029746, 0.021838, 0.631172]}
+{"test_index": 315, "text": "What is a fuel cell ?", "gold": null, "pred": 0, "pred_ad": "description and abstract concepts", "skorlar": [0.813909, 0.027637, 0.11278, 0.011396, 0.016793, 0.017484]}
+{"test_index": 319, "text": "What is the brightest star ?", "gold": null, "pred": 1, "pred_ad": "entities", "skorlar": [0.015216, 0.91698, 0.0121, 0.024416, 0.01207, 0.019218]}
+{"test_index": 330, "text": "What is mold ?", "gold": null, "pred": 0, "pred_ad": "description and abstract concepts", "skorlar": [0.517142, 0.024978, 0.405863, 0.017427, 0.015481, 0.01911]}
+{"test_index": 331, "text": "What year was Mozart born ?", "gold": null, "pred": 3, "pred_ad": "human beings", "skorlar": [0.036715, 0.038515, 0.032829, 0.482273, 0.210095, 0.199572]}
+{"test_index": 335, "text": "What is the street address of the White House ?", "gold": null, "pred": 5, "pred_ad": "locations", "skorlar": [0.036841, 0.03546, 0.021152, 0.043991, 0.096435, 0.76612]}
+{"test_index": 336, "text": "What is semolina ?", "gold": null, "pred": 0, "pred_ad": "description and abstract concepts", "skorlar": [0.594248, 0.026841, 0.327224, 0.018, 0.01419, 0.019498]}
+{"test_index": 339, "text": "What is the percentage of water content in the human body ?", "gold": null, "pred": 4, "pred_ad": "numeric values", "skorlar": [0.011891, 0.008522, 0.009443, 0.008218, 0.953449, 0.008477]}
+{"test_index": 340, "text": "How much does water weigh ?", "gold": null, "pred": 4, "pred_ad": "numeric values", "skorlar": [0.01004, 0.008466, 0.00901, 0.008177, 0.955798, 0.008508]}
+{"test_index": 341, "text": "What was President Lyndon Johnson 's reform program called ?", "gold": null, "pred": 1, "pred_ad": "entities", "skorlar": [0.025945, 0.926762, 0.013421, 0.012334, 0.008473, 0.013066]}
+{"test_index": 343, "text": "Who is the only president to serve 2 non-consecutive terms ?", "gold": null, "pred": 3, "pred_ad": "human beings", "skorlar": [0.013275, 0.017043, 0.01009, 0.931907, 0.016132, 0.011552]}
+{"test_index": 345, "text": "Who painted the ceiling of the Sistine Chapel ?", "gold": null, "pred": 3, "pred_ad": "human beings", "skorlar": [0.011095, 0.009326, 0.009014, 0.953262, 0.009579, 0.007725]}
+{"test_index": 354, "text": "What is quicksilver ?", "gold": null, "pred": 0, "pred_ad": "description and abstract concepts", "skorlar": [0.626859, 0.105855, 0.209446, 0.021619, 0.015969, 0.020252]}
+{"test_index": 363, "text": "How often does Old Faithful erupt at Yellowstone National Park ?", "gold": null, "pred": 4, "pred_ad": "numeric values", "skorlar": [0.014116, 0.007978, 0.007586, 0.009338, 0.950838, 0.010144]}
+{"test_index": 365, "text": "What is the elevation of St. Louis , MO ?", "gold": null, "pred": 4, "pred_ad": "numeric values", "skorlar": [0.020708, 0.017936, 0.014592, 0.017455, 0.813936, 0.115374]}
+{"test_index": 392, "text": "What is a baby lion called ?", "gold": null, "pred": 0, "pred_ad": "description and abstract concepts", "skorlar": [0.396206, 0.279731, 0.231597, 0.038824, 0.024938, 0.028704]}
+{"test_index": 394, "text": "What is nepotism ?", "gold": null, "pred": 0, "pred_ad": "description and abstract concepts", "skorlar": [0.912118, 0.014425, 0.033612, 0.013721, 0.013383, 0.012741]}
+{"test_index": 398, "text": "Developing nations comprise what percentage of the world 's population ?", "gold": null, "pred": 4, "pred_ad": "numeric values", "skorlar": [0.028744, 0.014979, 0.013636, 0.015605, 0.895401, 0.031635]}
+{"test_index": 403, "text": "What does the acronym NASA stand for ?", "gold": null, "pred": 2, "pred_ad": "abbreviation", "skorlar": [0.006949, 0.009983, 0.95945, 0.010417, 0.006058, 0.007143]}
+{"test_index": 413, "text": "What does NASA stand for ?", "gold": null, "pred": 2, "pred_ad": "abbreviation", "skorlar": [0.008223, 0.006758, 0.962948, 0.00875, 0.006368, 0.006953]}
+{"test_index": 422, "text": "What was the name of the plane Lindbergh flew solo across the Atlantic ?", "gold": null, "pred": 3, "pred_ad": "human beings", "skorlar": [0.033863, 0.283235, 0.020975, 0.510081, 0.045829, 0.106017]}
+{"test_index": 427, "text": "Where is the tallest roller coaster located ?", "gold": null, "pred": 5, "pred_ad": "locations", "skorlar": [0.010527, 0.012736, 0.009875, 0.009819, 0.010771, 0.946273]}
+{"test_index": 432, "text": "Where are the British crown jewels kept ?", "gold": null, "pred": 5, "pred_ad": "locations", "skorlar": [0.022075, 0.025989, 0.011082, 0.012452, 0.013651, 0.914751]}
+{"test_index": 434, "text": "What is an ulcer ?", "gold": null, "pred": 0, "pred_ad": "description and abstract concepts", "skorlar": [0.860784, 0.023255, 0.075467, 0.010505, 0.015171, 0.014816]}
+{"test_index": 435, "text": "What is vertigo ?", "gold": null, "pred": 0, "pred_ad": "description and abstract concepts", "skorlar": [0.695787, 0.024367, 0.225996, 0.016269, 0.016998, 0.020583]}
+{"test_index": 441, "text": "What gasses are in the troposphere ?", "gold": null, "pred": 1, "pred_ad": "entities", "skorlar": [0.063217, 0.601301, 0.016531, 0.022166, 0.036032, 0.260753]}
+{"test_index": 450, "text": "What colors need to be mixed to get the color pink ?", "gold": null, "pred": 1, "pred_ad": "entities", "skorlar": [0.193072, 0.704049, 0.016596, 0.021773, 0.035286, 0.029225]}
+{"test_index": 460, "text": "What did Jesse Jackson organize ?", "gold": null, "pred": 1, "pred_ad": "entities", "skorlar": [0.054369, 0.894072, 0.012524, 0.013695, 0.01225, 0.01309]}
+{"test_index": 466, "text": "What are pediatricians ?", "gold": null, "pred": 0, "pred_ad": "description and abstract concepts", "skorlar": [0.872497, 0.015857, 0.063623, 0.014092, 0.015294, 0.018637]}
+{"test_index": 476, "text": "What is a thermometer ?", "gold": null, "pred": 0, "pred_ad": "description and abstract concepts", "skorlar": [0.845671, 0.025742, 0.090815, 0.010053, 0.014408, 0.01331]}
+{"test_index": 480, "text": "What was the name of the first U.S. satellite sent into space ?", "gold": null, "pred": 1, "pred_ad": "entities", "skorlar": [0.025486, 0.571711, 0.02081, 0.319349, 0.030357, 0.032286]}
+{"test_index": 482, "text": "What kind of gas is in a fluorescent bulb ?", "gold": null, "pred": 0, "pred_ad": "description and abstract concepts", "skorlar": [0.640868, 0.08009, 0.036522, 0.033554, 0.182116, 0.026849]}
+{"test_index": 487, "text": "How far away is the moon ?", "gold": null, "pred": 4, "pred_ad": "numeric values", "skorlar": [0.012953, 0.01008, 0.010822, 0.01056, 0.926957, 0.028627]}
+{"test_index": 491, "text": "What is bio-diversity ?", "gold": null, "pred": 0, "pred_ad": "description and abstract concepts", "skorlar": [0.8783, 0.019613, 0.060195, 0.010376, 0.015509, 0.016007]}
+{"test_index": 492, "text": "What 's the easiest way to remove wallpaper ?", "gold": null, "pred": 1, "pred_ad": "entities", "skorlar": [0.358535, 0.39683, 0.039859, 0.071579, 0.052883, 0.080315]}
+{"test_index": 494, "text": "How much of an apple is water ?", "gold": null, "pred": 4, "pred_ad": "numeric values", "skorlar": [0.011151, 0.008034, 0.008543, 0.007633, 0.956955, 0.007683]}
+{"test_index": 499, "text": "What is e-coli ?", "gold": null, "pred": 0, "pred_ad": "description and abstract concepts", "skorlar": [0.768893, 0.038544, 0.121335, 0.019884, 0.031807, 0.019537]}

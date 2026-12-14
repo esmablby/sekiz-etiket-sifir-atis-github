@@ -1,0 +1,34 @@
+{
+  "run_id": "20261019-175553_H01_llm_kalib_u400-test_s2",
+  "varyant": "H01_llm_kalib_u400-test",
+  "seed": "2",
+  "etiket": "K5 aşama-3 TAM TEST: H01 kalibre U2 (son-işlem, v1 test önbelleği)",
+  "ebeveyn": "20261018-135916_H01_llm_kalib_u400_s2",
+  "hipotez": "H01",
+  "kuyruk": "k5-test-v3",
+  "asama": 3,
+  "kural": {
+    "nan_kes": true,
+    "min_adim": 0,
+    "sabit_sn": 3600
+  },
+  "komut": [
+    "<HOME>\\AppData\\Local\\dz\\1-9\\.venv\\Scripts\\python.exe",
+    "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\\varyantlar\\K5_test\\h01_test.py",
+    "--alt-kume",
+    "2",
+    "--seed",
+    "2",
+    "--varyant",
+    "H01_llm_kalib_u400-test",
+    "--onbellek-test",
+    "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\\onbellek\\llm0_test",
+    "--test-etiket",
+    "1",
+    "--out",
+    "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\\runs\\20261019-175553_H01_llm_kalib_u400-test_s2"
+  ],
+  "cwd": "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro",
+  "baslangic": "2026-10-19T17:55:53",
+  "makine": "<HOST>"
+}

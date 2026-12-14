@@ -1,0 +1,42 @@
+{
+  "run_id": "20261020-141717_H05_prompt_v2-test_s0",
+  "varyant": "H05_prompt_v2-test",
+  "seed": "0",
+  "etiket": "K5 aşama-3 TAM TEST: LLM prompt v2 SST-2/CR/TREC tam + AG alt1000 ham+kal(U0[:100]); val yeniden-üretim 50/set",
+  "ebeveyn": "20261018-213451_H05_prompt_v2_s0",
+  "hipotez": "H05",
+  "kuyruk": "k5-test-v4",
+  "asama": 3,
+  "kural": {
+    "nan_kes": true,
+    "min_adim": 0,
+    "sabit_sn": 3600
+  },
+  "komut": [
+    "<HOME>\\AppData\\Local\\dz\\1-9\\.venv\\Scripts\\python.exe",
+    "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\\varyantlar\\K5_test\\llm_test_skor.py",
+    "--prompt",
+    "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\\varyantlar\\H05_prompt\\prompt_v2.json",
+    "--sha",
+    "73a16980f4bf0f9e8d0ab322a862271c731d5378982ce9d75fcf26f329820097",
+    "--varyant",
+    "H05_prompt_v2-test",
+    "--kol",
+    "p2",
+    "--onbellek-val",
+    "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\\onbellek\\llm0_p2",
+    "--test-etiket",
+    "1",
+    "--val-denetim-n",
+    "50",
+    "--out",
+    "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\\runs\\20261020-141717_H05_prompt_v2-test_s0",
+    "--onbellek-test",
+    "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\\onbellek\\llm0_p2_test",
+    "--ag-alt1000",
+    "--devam"
+  ],
+  "cwd": "<KOK>\\deney_workspace\\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro",
+  "baslangic": "2026-10-20T14:17:17",
+  "makine": "<HOST>"
+}

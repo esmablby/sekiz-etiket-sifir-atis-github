@@ -1,0 +1,271 @@
+2026-10-18T01:38:40 KUYRUK-BAŞLADI k3-baseline toplam=10 paralel=1 pid=19380 kademeli=1,2,3
+2026-10-18T01:38:40 AŞAMA-BAŞLADI k3-baseline asama=1 kosum=2
+2026-10-18T01:38:40 BAŞLADI 20261018-013840_baseline_setfit_s0 pid=15000 varyant=baseline_setfit seed=0
+2026-10-18T01:42:31 BİTTİ 20261018-013840_baseline_setfit_s0 rc=0 sure=230.8s val_acc_sst2=0.85, setfit_val_acc_sst2=0.85, val_f1macro_sst2=0.8400000000000001, egitim_sure_sn_sst2=220.48, ornek_basina_ms_sst2=48.13, n_val_sst2=20
+2026-10-18T01:42:31 BAŞLADI 20261018-014231_baseline_llm0_s0 pid=18164 varyant=baseline_llm0 seed=0
+2026-10-18T01:46:41 BİTTİ 20261018-014231_baseline_llm0_s0 rc=0 sure=249.7s val_acc_sst2=0.75, val_f1macro_sst2=0.715099715099715, ornek_basina_ms_sst2=1691.378, n_val_sst2=20, val_cogunluk_orani_sst2=0.8, val_tahmin_entropi_sst2=0.7219280948873623
+2026-10-18T01:46:41 AŞAMA-GEÇTİ k3-baseline asama=1 rc=0 rapor=<KOK>\deney_workspace\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\sonuclar\beklenti-k3-baseline-asama1.md
+2026-10-18T01:46:41 AŞAMA-BAŞLADI k3-baseline asama=2 kosum=2
+2026-10-18T01:46:41 BAŞLADI 20261018-014641_baseline_setfit_s0 pid=10640 varyant=baseline_setfit seed=0
+2026-10-18T02:14:15 BİTTİ 20261018-014641_baseline_setfit_s0 rc=0 sure=1654.0s val_acc_sst2=0.806, setfit_val_acc_sst2=0.806, val_f1macro_sst2=0.8032606006027934, egitim_sure_sn_sst2=226.1, ornek_basina_ms_sst2=32.849, n_val_sst2=500
+2026-10-18T02:14:15 BAŞLADI 20261018-021415_baseline_llm0_s0 pid=16084 varyant=baseline_llm0 seed=0
+2026-10-18T02:27:01 BİTTİ 20261018-021415_baseline_llm0_s0 rc=0 sure=765.6s val_acc_sst2=0.78, val_f1macro_sst2=0.7726333195535345, ornek_basina_ms_sst2=1381.048, n_val_sst2=100, val_cogunluk_orani_sst2=0.7, val_tahmin_entropi_sst2=0.8812908992306927
+2026-10-18T02:27:01 KUYRUK-DURDU k3-baseline asama=2 beklenti-kapisi rc=2 rapor=<KOK>\deney_workspace\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\sonuclar\beklenti-k3-baseline-asama2.md
+2026-10-18T02:27:01 KUYRUK-BİTTİ k3-baseline DURDURULDU asama=2 basarili=4/10 sure=2900.9s
+2026-10-18T02:28:02 KUYRUK-BAŞLADI k3-baseline-v2 toplam=10 paralel=1 pid=24248 kademeli=1,2,3
+2026-10-18T02:28:02 AŞAMA-BAŞLADI k3-baseline-v2 asama=1 kosum=2
+2026-10-18T02:28:02 BAŞLADI 20261018-022802_baseline_setfit_s0 pid=21756 varyant=baseline_setfit seed=0
+2026-10-18T02:32:11 BİTTİ 20261018-022802_baseline_setfit_s0 rc=0 sure=249.0s val_acc_sst2=0.8, setfit_val_acc_sst2=0.8, val_f1macro_sst2=0.797979797979798, egitim_sure_sn_sst2=235.85, ornek_basina_ms_sst2=50.972, n_val_sst2=20
+2026-10-18T02:32:11 BAŞLADI 20261018-023211_baseline_llm0_s0 pid=4172 varyant=baseline_llm0 seed=0
+2026-10-18T02:36:12 BİTTİ 20261018-023211_baseline_llm0_s0 rc=0 sure=240.9s val_acc_sst2=0.8, val_f1macro_sst2=0.7916666666666665, ornek_basina_ms_sst2=1774.567, n_val_sst2=20, val_cogunluk_orani_sst2=0.7, val_tahmin_entropi_sst2=0.8812908992306927
+2026-10-18T02:36:12 AŞAMA-GEÇTİ k3-baseline-v2 asama=1 rc=0 rapor=<KOK>\deney_workspace\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\sonuclar\beklenti-k3-baseline-v2-asama1.md
+2026-10-18T02:36:12 AŞAMA-BAŞLADI k3-baseline-v2 asama=2 kosum=2
+2026-10-18T02:36:12 BAŞLADI 20261018-023612_baseline_setfit_s0 pid=24388 varyant=baseline_setfit seed=0
+2026-10-18T03:03:57 BİTTİ 20261018-023612_baseline_setfit_s0 rc=0 sure=1664.6s val_acc_sst2=0.806, setfit_val_acc_sst2=0.806, val_f1macro_sst2=0.8032606006027934, egitim_sure_sn_sst2=206.27, ornek_basina_ms_sst2=32.191, n_val_sst2=500
+2026-10-18T03:03:57 BAŞLADI 20261018-030357_baseline_llm0_s0 pid=19996 varyant=baseline_llm0 seed=0
+2026-10-18T03:16:43 BİTTİ 20261018-030357_baseline_llm0_s0 rc=0 sure=766.2s val_acc_sst2=0.77, val_f1macro_sst2=0.7613860358958398, ornek_basina_ms_sst2=1378.425, n_val_sst2=100, val_cogunluk_orani_sst2=0.71, val_tahmin_entropi_sst2=0.8687212463394046
+2026-10-18T03:16:43 AŞAMA-GEÇTİ k3-baseline-v2 asama=2 rc=0 rapor=<KOK>\deney_workspace\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\sonuclar\beklenti-k3-baseline-v2-asama2.md
+2026-10-18T03:16:43 AŞAMA-BAŞLADI k3-baseline-v2 asama=3 kosum=6
+2026-10-18T03:16:43 BAŞLADI 20261018-031643_baseline_setfit_s0 pid=15612 varyant=baseline_setfit seed=0
+2026-10-18T03:45:11 BİTTİ 20261018-031643_baseline_setfit_s0 rc=0 sure=1708.1s val_acc_sst2=0.806, setfit_val_acc_sst2=0.806, val_f1macro_sst2=0.8032606006027934, egitim_sure_sn_sst2=218.45, ornek_basina_ms_sst2=33.76, n_val_sst2=500
+2026-10-18T03:45:12 BAŞLADI 20261018-034512_baseline_setfit_s1 pid=9440 varyant=baseline_setfit seed=1
+2026-10-18T04:09:29 BİTTİ 20261018-034512_baseline_setfit_s1 rc=0 sure=1457.7s val_acc_sst2=0.894, setfit_val_acc_sst2=0.894, val_f1macro_sst2=0.893989398939894, egitim_sure_sn_sst2=198.01, ornek_basina_ms_sst2=34.461, n_val_sst2=500
+2026-10-18T04:09:29 BAŞLADI 20261018-040929_baseline_setfit_s2 pid=4348 varyant=baseline_setfit seed=2
+2026-10-18T04:35:35 BİTTİ 20261018-040929_baseline_setfit_s2 rc=0 sure=1565.9s val_acc_sst2=0.888, setfit_val_acc_sst2=0.888, val_f1macro_sst2=0.8872041122157945, egitim_sure_sn_sst2=170.53, ornek_basina_ms_sst2=32.92, n_val_sst2=500
+2026-10-18T04:35:36 BAŞLADI 20261018-043535_baseline_setfit_s3 pid=4244 varyant=baseline_setfit seed=3
+2026-10-18T04:58:21 BİTTİ 20261018-043535_baseline_setfit_s3 rc=0 sure=1365.2s val_acc_sst2=0.874, setfit_val_acc_sst2=0.874, val_f1macro_sst2=0.8739147663820743, egitim_sure_sn_sst2=162.59, ornek_basina_ms_sst2=34.373, n_val_sst2=500
+2026-10-18T04:58:21 BAŞLADI 20261018-045821_baseline_setfit_s4 pid=20312 varyant=baseline_setfit seed=4
+2026-10-18T05:23:49 BİTTİ 20261018-045821_baseline_setfit_s4 rc=0 sure=1528.4s val_acc_sst2=0.908, setfit_val_acc_sst2=0.908, val_f1macro_sst2=0.9079278154072793, egitim_sure_sn_sst2=217.55, ornek_basina_ms_sst2=34.383, n_val_sst2=500
+2026-10-18T05:23:49 BAŞLADI 20261018-052349_baseline_llm0_s0 pid=10916 varyant=baseline_llm0 seed=0
+2026-10-18T06:16:23 BİTTİ 20261018-052349_baseline_llm0_s0 rc=0 sure=3153.5s val_acc_sst2=0.778, val_f1macro_sst2=0.7707359994051528, ornek_basina_ms_sst2=1362.83, n_val_sst2=500, val_cogunluk_orani_sst2=0.7, val_tahmin_entropi_sst2=0.8812908992306927
+2026-10-18T06:16:23 KUYRUK-BİTTİ k3-baseline-v2 basarili=10/10 sure=13701.2s
+2026-10-18T07:02:44 KUYRUK-BAŞLADI tur1-alt1 toplam=3 paralel=1 pid=17704 kademeli=1,2,3
+2026-10-18T07:02:44 AŞAMA-BAŞLADI tur1-alt1 asama=1 kosum=1
+2026-10-18T07:02:45 BAŞLADI 20261018-070244_alt1_onbellek_s0 pid=8528 varyant=alt1_onbellek seed=0
+2026-10-18T07:09:22 BİTTİ 20261018-070244_alt1_onbellek_s0 rc=0 sure=397.7s val_acc_sst2=0.8, onbellek_val_acc_sst2=0.8, val_f1macro_sst2=0.7916666666666665, n_val_sst2=20, n_u_sst2=20, val_cogunluk_orani_sst2=0.7
+2026-10-18T07:09:22 AŞAMA-GEÇTİ tur1-alt1 asama=1 rc=0 rapor=<KOK>\deney_workspace\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\sonuclar\beklenti-tur1-alt1-asama1.md
+2026-10-18T07:09:22 AŞAMA-BAŞLADI tur1-alt1 asama=2 kosum=1
+2026-10-18T07:09:22 BAŞLADI 20261018-070922_alt1_onbellek_s0 pid=17728 varyant=alt1_onbellek seed=0
+2026-10-18T07:37:55 BİTTİ 20261018-070922_alt1_onbellek_s0 rc=0 sure=1712.2s val_acc_sst2=0.77, onbellek_val_acc_sst2=0.77, val_f1macro_sst2=0.7613860358958398, n_val_sst2=100, n_u_sst2=100, val_cogunluk_orani_sst2=0.71
+2026-10-18T07:37:55 AŞAMA-GEÇTİ tur1-alt1 asama=2 rc=0 rapor=<KOK>\deney_workspace\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\sonuclar\beklenti-tur1-alt1-asama2.md
+2026-10-18T07:37:55 AŞAMA-BAŞLADI tur1-alt1 asama=3 kosum=1
+2026-10-18T07:37:55 BAŞLADI 20261018-073755_alt1_onbellek_s0 pid=10048 varyant=alt1_onbellek seed=0
+2026-10-18T12:40:07 BİTTİ 20261018-073755_alt1_onbellek_s0 rc=0 sure=18132.5s val_acc_sst2=0.778, onbellek_val_acc_sst2=0.778, val_f1macro_sst2=0.7707359994051528, n_val_sst2=500, n_u_sst2=2000, val_cogunluk_orani_sst2=0.7
+2026-10-18T12:40:08 KUYRUK-BİTTİ tur1-alt1 basarili=3/3 sure=20243.1s
+2026-10-18T12:40:19 KUYRUK-BAŞLADI tur1 toplam=22 paralel=1 pid=13568 kademeli=1,2,3
+2026-10-18T12:40:19 AŞAMA-BAŞLADI tur1 asama=1 kosum=3
+2026-10-18T12:40:19 BAŞLADI 20261018-124019_H01_llm_kalib_u400_s0 pid=1628 varyant=H01_llm_kalib_u400 seed=0
+2026-10-18T12:40:19 BİTTİ 20261018-124019_H01_llm_kalib_u400_s0 rc=0 sure=0.4s val_acc_sst2=0.95, h01_val_acc_sst2=0.95, val_f1macro_sst2=0.949874686716792, val_acc_ham_sst2=0.8, h01_delta_sst2=0.1499999999999999, n_val_sst2=20
+2026-10-18T12:40:19 BAŞLADI 20261018-124019_H02_hibrit_pl8_s0 pid=21552 varyant=H02_hibrit_pl8 seed=0
+2026-10-18T12:46:55 BİTTİ 20261018-124019_H02_hibrit_pl8_s0 rc=0 sure=395.3s val_acc_sst2=0.9, h02_val_acc_sst2=0.9, val_f1macro_sst2=0.9, egitim_sure_sn_sst2=384.57, ornek_basina_ms_sst2=42.207, n_val_sst2=20
+2026-10-18T12:46:55 BAŞLADI 20261018-124655_H03_sifir_etiket_pl8_s0 pid=3580 varyant=H03_sifir_etiket_pl8 seed=0
+2026-10-18T12:49:22 BİTTİ 20261018-124655_H03_sifir_etiket_pl8_s0 rc=0 sure=147.2s val_acc_sst2=0.8, h03_val_acc_sst2=0.8, val_f1macro_sst2=0.797979797979798, egitim_sure_sn_sst2=136.74, ornek_basina_ms_sst2=45.831, n_val_sst2=20
+2026-10-18T12:49:22 AŞAMA-GEÇTİ tur1 asama=1 rc=0 rapor=<KOK>\deney_workspace\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\sonuclar\beklenti-tur1-asama1.md
+2026-10-18T12:49:22 AŞAMA-BAŞLADI tur1 asama=2 kosum=4
+2026-10-18T12:49:22 BAŞLADI 20261018-124922_H01_llm_kalib_u400_s0 pid=3292 varyant=H01_llm_kalib_u400 seed=0
+2026-10-18T12:49:23 BİTTİ 20261018-124922_H01_llm_kalib_u400_s0 rc=0 sure=0.4s val_acc_sst2=0.86, h01_val_acc_sst2=0.86, val_f1macro_sst2=0.8586977585427298, val_acc_ham_sst2=0.778, h01_delta_sst2=0.08199999999999996, n_val_sst2=500
+2026-10-18T12:49:23 BAŞLADI 20261018-124923_H01_llm_kalib_u400_s1 pid=10556 varyant=H01_llm_kalib_u400 seed=1
+2026-10-18T12:49:23 BİTTİ 20261018-124923_H01_llm_kalib_u400_s1 rc=0 sure=0.4s val_acc_sst2=0.862, h01_val_acc_sst2=0.862, val_f1macro_sst2=0.860769761613618, val_acc_ham_sst2=0.778, h01_delta_sst2=0.08399999999999996, n_val_sst2=500
+2026-10-18T12:49:23 BAŞLADI 20261018-124923_H02_hibrit_pl8_s0 pid=2408 varyant=H02_hibrit_pl8 seed=0
+2026-10-18T13:38:44 BİTTİ 20261018-124923_H02_hibrit_pl8_s0 rc=0 sure=2960.6s val_acc_sst2=0.85, h02_val_acc_sst2=0.85, val_f1macro_sst2=0.849624060150376, egitim_sure_sn_sst2=387.49, ornek_basina_ms_sst2=43.301, n_val_sst2=100
+2026-10-18T13:38:44 BAŞLADI 20261018-133844_H03_sifir_etiket_pl8_s0 pid=3696 varyant=H03_sifir_etiket_pl8 seed=0
+2026-10-18T13:59:15 BİTTİ 20261018-133844_H03_sifir_etiket_pl8_s0 rc=0 sure=1230.7s val_acc_sst2=0.84, h03_val_acc_sst2=0.84, val_f1macro_sst2=0.8399359743897559, egitim_sure_sn_sst2=132.06, ornek_basina_ms_sst2=42.676, n_val_sst2=100
+2026-10-18T13:59:15 AŞAMA-GEÇTİ tur1 asama=2 rc=0 rapor=<KOK>\deney_workspace\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\sonuclar\beklenti-tur1-asama2.md
+2026-10-18T13:59:15 AŞAMA-BAŞLADI tur1 asama=3 kosum=15
+2026-10-18T13:59:15 BAŞLADI 20261018-135915_H01_llm_kalib_u400_s0 pid=19812 varyant=H01_llm_kalib_u400 seed=0
+2026-10-18T13:59:16 BİTTİ 20261018-135915_H01_llm_kalib_u400_s0 rc=0 sure=0.4s val_acc_sst2=0.86, h01_val_acc_sst2=0.86, val_f1macro_sst2=0.8586977585427298, val_acc_ham_sst2=0.778, h01_delta_sst2=0.08199999999999996, n_val_sst2=500
+2026-10-18T13:59:16 BAŞLADI 20261018-135916_H01_llm_kalib_u400_s1 pid=6032 varyant=H01_llm_kalib_u400 seed=1
+2026-10-18T13:59:16 BİTTİ 20261018-135916_H01_llm_kalib_u400_s1 rc=0 sure=0.4s val_acc_sst2=0.862, h01_val_acc_sst2=0.862, val_f1macro_sst2=0.860769761613618, val_acc_ham_sst2=0.778, h01_delta_sst2=0.08399999999999996, n_val_sst2=500
+2026-10-18T13:59:16 BAŞLADI 20261018-135916_H01_llm_kalib_u400_s2 pid=4568 varyant=H01_llm_kalib_u400 seed=2
+2026-10-18T13:59:17 BİTTİ 20261018-135916_H01_llm_kalib_u400_s2 rc=0 sure=0.4s val_acc_sst2=0.86, h01_val_acc_sst2=0.86, val_f1macro_sst2=0.8586977585427298, val_acc_ham_sst2=0.778, h01_delta_sst2=0.08199999999999996, n_val_sst2=500
+2026-10-18T13:59:17 BAŞLADI 20261018-135917_H01_llm_kalib_u400_s3 pid=16024 varyant=H01_llm_kalib_u400 seed=3
+2026-10-18T13:59:17 BİTTİ 20261018-135917_H01_llm_kalib_u400_s3 rc=0 sure=0.3s val_acc_sst2=0.86, h01_val_acc_sst2=0.86, val_f1macro_sst2=0.8586977585427298, val_acc_ham_sst2=0.778, h01_delta_sst2=0.08199999999999996, n_val_sst2=500
+2026-10-18T13:59:17 BAŞLADI 20261018-135917_H01_llm_kalib_u400_s4 pid=12924 varyant=H01_llm_kalib_u400 seed=4
+2026-10-18T13:59:18 BİTTİ 20261018-135917_H01_llm_kalib_u400_s4 rc=0 sure=0.4s val_acc_sst2=0.858, h01_val_acc_sst2=0.858, val_f1macro_sst2=0.8566230073627115, val_acc_ham_sst2=0.778, h01_delta_sst2=0.07999999999999996, n_val_sst2=500
+2026-10-18T13:59:18 BAŞLADI 20261018-135918_H02_hibrit_pl8_s0 pid=12464 varyant=H02_hibrit_pl8 seed=0
+2026-10-18T14:49:27 BİTTİ 20261018-135918_H02_hibrit_pl8_s0 rc=0 sure=3009.6s val_acc_sst2=0.876, h02_val_acc_sst2=0.876, val_f1macro_sst2=0.8757594703345677, egitim_sure_sn_sst2=358.77, ornek_basina_ms_sst2=31.395, n_val_sst2=500
+2026-10-18T14:49:27 BAŞLADI 20261018-144927_H02_hibrit_pl8_s1 pid=6200 varyant=H02_hibrit_pl8 seed=1
+2026-10-18T15:33:05 BİTTİ 20261018-144927_H02_hibrit_pl8_s1 rc=0 sure=2617.8s val_acc_sst2=0.882, h02_val_acc_sst2=0.882, val_f1macro_sst2=0.8817042606516291, egitim_sure_sn_sst2=362.98, ornek_basina_ms_sst2=34.679, n_val_sst2=500
+2026-10-18T15:33:05 BAŞLADI 20261018-153305_H02_hibrit_pl8_s2 pid=9908 varyant=H02_hibrit_pl8 seed=2
+2026-10-18T16:20:31 BİTTİ 20261018-153305_H02_hibrit_pl8_s2 rc=0 sure=2845.3s val_acc_sst2=0.878, h02_val_acc_sst2=0.878, val_f1macro_sst2=0.8779760833123293, egitim_sure_sn_sst2=313.86, ornek_basina_ms_sst2=32.482, n_val_sst2=500
+2026-10-18T16:20:31 BAŞLADI 20261018-162031_H02_hibrit_pl8_s3 pid=22356 varyant=H02_hibrit_pl8 seed=3
+2026-10-18T17:03:18 BİTTİ 20261018-162031_H02_hibrit_pl8_s3 rc=0 sure=2567.2s val_acc_sst2=0.864, h02_val_acc_sst2=0.864, val_f1macro_sst2=0.8630335648334649, egitim_sure_sn_sst2=294.92, ornek_basina_ms_sst2=32.973, n_val_sst2=500
+2026-10-18T17:03:18 BAŞLADI 20261018-170318_H02_hibrit_pl8_s4 pid=11104 varyant=H02_hibrit_pl8 seed=4
+2026-10-18T17:48:18 BİTTİ 20261018-170318_H02_hibrit_pl8_s4 rc=0 sure=2699.4s val_acc_sst2=0.88, h02_val_acc_sst2=0.88, val_f1macro_sst2=0.8797228815190199, egitim_sure_sn_sst2=396.29, ornek_basina_ms_sst2=34.434, n_val_sst2=500
+2026-10-18T17:48:18 BAŞLADI 20261018-174818_H03_sifir_etiket_pl8_s0 pid=16288 varyant=H03_sifir_etiket_pl8 seed=0
+2026-10-18T18:09:34 BİTTİ 20261018-174818_H03_sifir_etiket_pl8_s0 rc=0 sure=1276.0s val_acc_sst2=0.896, h03_val_acc_sst2=0.896, val_f1macro_sst2=0.8959184000256201, egitim_sure_sn_sst2=127.73, ornek_basina_ms_sst2=31.846, n_val_sst2=500
+2026-10-18T18:09:34 BAŞLADI 20261018-180934_H03_sifir_etiket_pl8_s1 pid=9648 varyant=H03_sifir_etiket_pl8 seed=1
+2026-10-18T18:31:35 BİTTİ 20261018-180934_H03_sifir_etiket_pl8_s1 rc=0 sure=1321.6s val_acc_sst2=0.85, h03_val_acc_sst2=0.85, val_f1macro_sst2=0.8474214220323467, egitim_sure_sn_sst2=102.75, ornek_basina_ms_sst2=31.037, n_val_sst2=500
+2026-10-18T18:31:36 BAŞLADI 20261018-183136_H03_sifir_etiket_pl8_s2 pid=5444 varyant=H03_sifir_etiket_pl8 seed=2
+2026-10-18T18:52:18 BİTTİ 20261018-183136_H03_sifir_etiket_pl8_s2 rc=0 sure=1242.0s val_acc_sst2=0.88, h03_val_acc_sst2=0.88, val_f1macro_sst2=0.8799308401639344, egitim_sure_sn_sst2=119.34, ornek_basina_ms_sst2=33.304, n_val_sst2=500
+2026-10-18T18:52:18 BAŞLADI 20261018-185218_H03_sifir_etiket_pl8_s3 pid=2624 varyant=H03_sifir_etiket_pl8 seed=3
+2026-10-18T19:11:54 BİTTİ 20261018-185218_H03_sifir_etiket_pl8_s3 rc=0 sure=1176.4s val_acc_sst2=0.872, h03_val_acc_sst2=0.872, val_f1macro_sst2=0.8713329902213073, egitim_sure_sn_sst2=106.89, ornek_basina_ms_sst2=31.115, n_val_sst2=500
+2026-10-18T19:11:54 BAŞLADI 20261018-191154_H03_sifir_etiket_pl8_s4 pid=16128 varyant=H03_sifir_etiket_pl8 seed=4
+2026-10-18T19:31:53 BİTTİ 20261018-191154_H03_sifir_etiket_pl8_s4 rc=0 sure=1198.8s val_acc_sst2=0.87, h03_val_acc_sst2=0.87, val_f1macro_sst2=0.86998699869987, egitim_sure_sn_sst2=122.6, ornek_basina_ms_sst2=32.042, n_val_sst2=500
+2026-10-18T19:31:54 KUYRUK-BİTTİ tur1 basarili=22/22 sure=24694.5s
+2026-10-18T20:02:33 BAŞLADI 20261018-200233_H04_router_q10_s0 pid=23616 varyant=H04_router_q10 seed=0
+2026-10-18T20:02:33 BİTTİ 20261018-200233_H04_router_q10_s0 rc=0 sure=0.3s val_acc_sst2=0.83, h04_val_acc_sst2=0.83, val_f1macro_sst2=0.8280681740030987, n_val_sst2=500, val_cogunluk_orani_sst2=0.628, val_tahmin_entropi_sst2=0.9521953766259578
+2026-10-18T20:02:39 BAŞLADI 20261018-200239_H04_denetim_q0_s0 pid=7216 varyant=H04_denetim_q0 seed=0
+2026-10-18T20:02:39 BAŞLADI 20261018-200239_H04_denetim_q1_s0 pid=19676 varyant=H04_denetim_q1 seed=0
+2026-10-18T20:02:52 BAŞLADI 20261018-200252_H04_denetim_q0_s0 pid=9012 varyant=H04_denetim_q0 seed=0
+2026-10-18T20:02:52 BİTTİ 20261018-200252_H04_denetim_q0_s0 rc=0 sure=0.3s val_acc_sst2=0.806, h04_val_acc_sst2=0.806, val_f1macro_sst2=0.8032606006027934, n_val_sst2=500, val_cogunluk_orani_sst2=0.64, val_tahmin_entropi_sst2=0.9426831892554923
+2026-10-18T20:02:52 BAŞLADI 20261018-200252_H04_denetim_q1_s0 pid=5420 varyant=H04_denetim_q1 seed=0
+2026-10-18T20:02:53 BİTTİ 20261018-200252_H04_denetim_q1_s0 rc=0 sure=0.4s val_acc_sst2=0.86, h04_val_acc_sst2=0.86, val_f1macro_sst2=0.8586977585427298, n_val_sst2=500, val_cogunluk_orani_sst2=0.618, val_tahmin_entropi_sst2=0.9594423211075277
+2026-10-18T20:02:59 YETİM-DAMGA 20261018-200239_H04_denetim_q0_s0 rc=96
+2026-10-18T20:02:59 YETİM-DAMGA 20261018-200239_H04_denetim_q1_s0 rc=96
+2026-10-18T20:03:12 BAŞLADI 20261018-200311_H04_router_q10_s0 pid=4144 varyant=H04_router_q10 seed=0
+2026-10-18T20:03:12 BİTTİ 20261018-200311_H04_router_q10_s0 rc=0 sure=0.3s val_acc_sst2=0.83, h04_val_acc_sst2=0.83, val_f1macro_sst2=0.8280681740030987, n_val_sst2=500, val_cogunluk_orani_sst2=0.628, val_tahmin_entropi_sst2=0.9521953766259578
+2026-10-18T20:03:12 BAŞLADI 20261018-200312_H04_denetim_q0_s0 pid=896 varyant=H04_denetim_q0 seed=0
+2026-10-18T20:03:12 BİTTİ 20261018-200312_H04_denetim_q0_s0 rc=0 sure=0.3s val_acc_sst2=0.806, h04_val_acc_sst2=0.806, val_f1macro_sst2=0.8032606006027934, n_val_sst2=500, val_cogunluk_orani_sst2=0.64, val_tahmin_entropi_sst2=0.9426831892554923
+2026-10-18T20:03:12 BAŞLADI 20261018-200312_H04_denetim_q1_s0 pid=15340 varyant=H04_denetim_q1 seed=0
+2026-10-18T20:03:13 BİTTİ 20261018-200312_H04_denetim_q1_s0 rc=0 sure=0.4s val_acc_sst2=0.86, h04_val_acc_sst2=0.86, val_f1macro_sst2=0.8586977585427298, n_val_sst2=500, val_cogunluk_orani_sst2=0.618, val_tahmin_entropi_sst2=0.9594423211075277
+2026-10-18T20:03:20 BAŞLADI 20261018-200320_H04_router_q10_s0 pid=6520 varyant=H04_router_q10 seed=0
+2026-10-18T20:03:20 BİTTİ 20261018-200320_H04_router_q10_s0 rc=0 sure=0.3s val_acc_sst2=0.83, h04_val_acc_sst2=0.83, val_f1macro_sst2=0.8280681740030987, n_val_sst2=500, val_cogunluk_orani_sst2=0.628, val_tahmin_entropi_sst2=0.9521953766259578
+2026-10-18T20:03:30 BAŞLADI 20261018-200330_H04_router_q10_s0 pid=7888 varyant=H04_router_q10 seed=0
+2026-10-18T20:03:30 BİTTİ 20261018-200330_H04_router_q10_s0 rc=0 sure=0.3s val_acc_sst2=0.83, h04_val_acc_sst2=0.83, val_f1macro_sst2=0.8280681740030987, n_val_sst2=500, val_cogunluk_orani_sst2=0.628, val_tahmin_entropi_sst2=0.9521953766259578
+2026-10-18T20:03:30 BAŞLADI 20261018-200330_H04_router_q10_s1 pid=4980 varyant=H04_router_q10 seed=1
+2026-10-18T20:03:31 BİTTİ 20261018-200330_H04_router_q10_s1 rc=0 sure=0.3s val_acc_sst2=0.894, h04_val_acc_sst2=0.894, val_f1macro_sst2=0.8939656448689375, n_val_sst2=500, val_cogunluk_orani_sst2=0.54, val_tahmin_entropi_sst2=0.9953784388202258
+2026-10-18T20:03:31 BAŞLADI 20261018-200331_H04_router_q10_s2 pid=6892 varyant=H04_router_q10 seed=2
+2026-10-18T20:03:31 BİTTİ 20261018-200331_H04_router_q10_s2 rc=0 sure=0.3s val_acc_sst2=0.908, h04_val_acc_sst2=0.908, val_f1macro_sst2=0.9077105803800719, n_val_sst2=500, val_cogunluk_orani_sst2=0.534, val_tahmin_entropi_sst2=0.9966619137320387
+2026-10-18T20:03:31 BAŞLADI 20261018-200331_H04_router_q10_s3 pid=15548 varyant=H04_router_q10 seed=3
+2026-10-18T20:03:32 BİTTİ 20261018-200331_H04_router_q10_s3 rc=0 sure=0.4s val_acc_sst2=0.874, h04_val_acc_sst2=0.874, val_f1macro_sst2=0.8739954638366981, n_val_sst2=500, val_cogunluk_orani_sst2=0.516, val_tahmin_entropi_sst2=0.9992612140227842
+2026-10-18T20:03:32 BAŞLADI 20261018-200332_H04_router_q10_s4 pid=7240 varyant=H04_router_q10 seed=4
+2026-10-18T20:03:32 BİTTİ 20261018-200332_H04_router_q10_s4 rc=0 sure=0.4s val_acc_sst2=0.91, h04_val_acc_sst2=0.91, val_f1macro_sst2=0.9099996399985599, n_val_sst2=500, val_cogunluk_orani_sst2=0.52, val_tahmin_entropi_sst2=0.9988455359952018
+2026-10-18T20:08:30 BAŞLADI 20261018-200830_H05_prompt_v1_tekrar_s0 pid=12276 varyant=H05_prompt_v1_tekrar seed=0
+2026-10-18T20:09:27 BİTTİ 20261018-200830_H05_prompt_v1_tekrar_s0 rc=0 sure=57.8s val_acc_sst2=0.75, onbellek_val_acc_sst2=0.75, val_f1macro_sst2=0.7333333333333334, n_val_sst2=8, n_u_sst2=4, val_cogunluk_orani_sst2=0.75
+2026-10-18T20:09:40 BAŞLADI 20261018-200940_H05_prompt_v2_s0 pid=8560 varyant=H05_prompt_v2 seed=0
+2026-10-18T20:12:29 BİTTİ 20261018-200940_H05_prompt_v2_s0 rc=0 sure=169.8s val_acc_agnews=0.5, onbellek_val_acc_agnews=0.5, val_f1macro_agnews=0.375, n_val_agnews=8, n_u_agnews=4, val_cogunluk_orani_agnews=0.75
+2026-10-18T20:12:30 BAŞLADI 20261018-201230_H05_prompt_v3_s0 pid=22384 varyant=H05_prompt_v3 seed=0
+2026-10-18T20:13:13 BİTTİ 20261018-201230_H05_prompt_v3_s0 rc=0 sure=43.7s val_acc_trec=0.625, onbellek_val_acc_trec=0.625, val_f1macro_trec=0.42000000000000004, n_val_trec=8, n_u_trec=4, val_cogunluk_orani_trec=0.375
+2026-10-18T20:14:37 BAŞLADI 20261018-201437_H05_prompt_v4_s0 pid=16712 varyant=H05_prompt_v4 seed=0
+2026-10-18T20:15:41 BİTTİ 20261018-201437_H05_prompt_v4_s0 rc=0 sure=64.3s val_acc_cr=0.625, onbellek_val_acc_cr=0.625, val_f1macro_cr=0.6190476190476191, n_val_cr=8, n_u_cr=4, val_cogunluk_orani_cr=0.75
+2026-10-18T20:15:42 BAŞLADI 20261018-201542_H05_prompt_v5_s0 pid=23392 varyant=H05_prompt_v5 seed=0
+2026-10-18T20:16:33 BİTTİ 20261018-201542_H05_prompt_v5_s0 rc=0 sure=51.2s val_acc_sst2=1.0, onbellek_val_acc_sst2=1.0, val_f1macro_sst2=1.0, n_val_sst2=8, n_u_sst2=4, val_cogunluk_orani_sst2=0.5
+2026-10-18T20:20:30 KUYRUK-BAŞLADI tur2 toplam=13 paralel=1 pid=20060 kademeli=1,2,3
+2026-10-18T20:20:30 AŞAMA-BAŞLADI tur2 asama=1 kosum=5
+2026-10-18T20:20:30 BAŞLADI 20261018-202030_H05_prompt_v1_tekrar_s0 pid=11532 varyant=H05_prompt_v1_tekrar seed=0
+2026-10-18T20:25:30 BİTTİ 20261018-202030_H05_prompt_v1_tekrar_s0 rc=0 sure=300.0s val_acc_sst2=0.8, onbellek_val_acc_sst2=0.8, val_f1macro_sst2=0.7916666666666665, n_val_sst2=20, n_u_sst2=10, val_cogunluk_orani_sst2=0.7
+2026-10-18T20:25:31 BAŞLADI 20261018-202531_H05_prompt_v2_s0 pid=2636 varyant=H05_prompt_v2 seed=0
+2026-10-18T20:36:54 BİTTİ 20261018-202531_H05_prompt_v2_s0 rc=0 sure=683.0s val_acc_sst2=0.95, onbellek_val_acc_sst2=0.95, val_f1macro_sst2=0.949874686716792, n_val_sst2=20, n_u_sst2=10, val_cogunluk_orani_sst2=0.55
+2026-10-18T20:36:54 BAŞLADI 20261018-203654_H05_prompt_v3_s0 pid=8916 varyant=H05_prompt_v3 seed=0
+2026-10-18T20:40:19 BİTTİ 20261018-203654_H05_prompt_v3_s0 rc=0 sure=205.3s val_acc_sst2=0.95, onbellek_val_acc_sst2=0.95, val_f1macro_sst2=0.949874686716792, n_val_sst2=20, n_u_sst2=10, val_cogunluk_orani_sst2=0.55
+2026-10-18T20:40:19 BAŞLADI 20261018-204019_H05_prompt_v4_s0 pid=23584 varyant=H05_prompt_v4 seed=0
+2026-10-18T20:45:02 BİTTİ 20261018-204019_H05_prompt_v4_s0 rc=0 sure=283.2s val_acc_sst2=0.8, onbellek_val_acc_sst2=0.8, val_f1macro_sst2=0.7916666666666665, n_val_sst2=20, n_u_sst2=10, val_cogunluk_orani_sst2=0.7
+2026-10-18T20:45:03 BAŞLADI 20261018-204503_H05_prompt_v5_s0 pid=2388 varyant=H05_prompt_v5 seed=0
+2026-10-18T20:48:44 BİTTİ 20261018-204503_H05_prompt_v5_s0 rc=0 sure=221.7s val_acc_sst2=1.0, onbellek_val_acc_sst2=1.0, val_f1macro_sst2=1.0, n_val_sst2=20, n_u_sst2=10, val_cogunluk_orani_sst2=0.5
+2026-10-18T20:48:44 AŞAMA-GEÇTİ tur2 asama=1 rc=0 rapor=<KOK>\deney_workspace\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\sonuclar\beklenti-tur2-asama1.md
+2026-10-18T20:48:44 AŞAMA-BAŞLADI tur2 asama=2 kosum=4
+2026-10-18T20:48:45 BAŞLADI 20261018-204845_H05_prompt_v2_s0 pid=12132 varyant=H05_prompt_v2 seed=0
+2026-10-18T21:12:04 BİTTİ 20261018-204845_H05_prompt_v2_s0 rc=0 sure=1398.9s val_acc_sst2=0.9, onbellek_val_acc_sst2=0.9, val_f1macro_sst2=0.8999599839935976, n_val_sst2=50, n_u_sst2=20, val_cogunluk_orani_sst2=0.54
+2026-10-18T21:12:04 BAŞLADI 20261018-211204_H05_prompt_v3_s0 pid=1776 varyant=H05_prompt_v3 seed=0
+2026-10-18T21:18:17 BİTTİ 20261018-211204_H05_prompt_v3_s0 rc=0 sure=373.7s val_acc_sst2=0.9, onbellek_val_acc_sst2=0.9, val_f1macro_sst2=0.8996386993175431, n_val_sst2=50, n_u_sst2=20, val_cogunluk_orani_sst2=0.58
+2026-10-18T21:18:17 BAŞLADI 20261018-211817_H05_prompt_v4_s0 pid=18572 varyant=H05_prompt_v4 seed=0
+2026-10-18T21:27:06 BİTTİ 20261018-211817_H05_prompt_v4_s0 rc=0 sure=528.7s val_acc_sst2=0.78, onbellek_val_acc_sst2=0.78, val_f1macro_sst2=0.7726333195535345, n_val_sst2=50, n_u_sst2=20, val_cogunluk_orani_sst2=0.7
+2026-10-18T21:27:06 BAŞLADI 20261018-212706_H05_prompt_v5_s0 pid=10492 varyant=H05_prompt_v5 seed=0
+2026-10-18T21:33:50 BİTTİ 20261018-212706_H05_prompt_v5_s0 rc=0 sure=403.2s val_acc_sst2=0.92, onbellek_val_acc_sst2=0.92, val_f1macro_sst2=0.9199999999999999, n_val_sst2=50, n_u_sst2=20, val_cogunluk_orani_sst2=0.52
+2026-10-18T21:33:50 KUYRUK-DURDU tur2 asama=2 beklenti-kapisi rc=2 rapor=<KOK>\deney_workspace\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\sonuclar\beklenti-tur2-asama2.md
+2026-10-18T21:33:50 KUYRUK-BİTTİ tur2 DURDURULDU asama=2 basarili=9/13 sure=4399.4s
+2026-10-18T21:34:50 KUYRUK-BAŞLADI tur2-v2 toplam=4 paralel=1 pid=14104 kademeli=3
+2026-10-18T21:34:50 AŞAMA-BAŞLADI tur2-v2 asama=3 kosum=4
+2026-10-18T21:34:51 BAŞLADI 20261018-213451_H05_prompt_v2_s0 pid=8688 varyant=H05_prompt_v2 seed=0
+2026-10-19T00:14:13 BİTTİ 20261018-213451_H05_prompt_v2_s0 rc=0 sure=9562.6s val_acc_sst2=0.91, onbellek_val_acc_sst2=0.91, val_f1macro_sst2=0.9099189270343309, n_val_sst2=500, n_u_sst2=100, val_cogunluk_orani_sst2=0.552
+2026-10-19T00:14:13 BAŞLADI 20261019-001413_H05_prompt_v3_s0 pid=19136 varyant=H05_prompt_v3 seed=0
+2026-10-19T00:56:27 BİTTİ 20261019-001413_H05_prompt_v3_s0 rc=0 sure=2533.3s val_acc_sst2=0.88, onbellek_val_acc_sst2=0.88, val_f1macro_sst2=0.8793028532805485, n_val_sst2=500, n_u_sst2=100, val_cogunluk_orani_sst2=0.598
+2026-10-19T00:56:27 BAŞLADI 20261019-005627_H05_prompt_v4_s0 pid=10556 varyant=H05_prompt_v4 seed=0
+2026-10-19T01:55:40 BİTTİ 20261019-005627_H05_prompt_v4_s0 rc=0 sure=3553.5s val_acc_sst2=0.75, onbellek_val_acc_sst2=0.75, val_f1macro_sst2=0.7389208449774636, n_val_sst2=500, n_u_sst2=100, val_cogunluk_orani_sst2=0.728
+2026-10-19T01:55:41 BAŞLADI 20261019-015540_H05_prompt_v5_s0 pid=6256 varyant=H05_prompt_v5 seed=0
+2026-10-19T02:42:23 BİTTİ 20261019-015540_H05_prompt_v5_s0 rc=0 sure=2802.6s val_acc_sst2=0.896, onbellek_val_acc_sst2=0.896, val_f1macro_sst2=0.8958650410932569, n_val_sst2=500, n_u_sst2=100, val_cogunluk_orani_sst2=0.558
+2026-10-19T02:42:24 KUYRUK-BİTTİ tur2-v2 basarili=4/4 sure=18452.7s
+2026-10-19T03:30:32 KUYRUK-BAŞLADI k5-test toplam=36 paralel=1 pid=20332 kademeli=1,2,3
+2026-10-19T03:30:32 AŞAMA-BAŞLADI k5-test asama=1 kosum=5
+2026-10-19T03:30:32 BAŞLADI 20261019-033032_baseline_setfit-test_s0 pid=24328 varyant=baseline_setfit-test seed=0
+2026-10-19T03:34:28 BİTTİ 20261019-033032_baseline_setfit-test_s0 rc=0 sure=235.8s val_acc_sst2=0.806, setfit_val_acc_sst2=0.806, val_f1macro_sst2=0.8032606006027934, egitim_sure_sn_sst2=206.51, ornek_basina_ms_sst2=34.967, n_val_sst2=500
+2026-10-19T03:34:28 BAŞLADI 20261019-033428_H03_sifir_etiket_pl8-test_s0 pid=11284 varyant=H03_sifir_etiket_pl8-test seed=0
+2026-10-19T03:37:05 BİTTİ 20261019-033428_H03_sifir_etiket_pl8-test_s0 rc=0 sure=156.4s val_acc_sst2=0.896, h03_val_acc_sst2=0.896, val_f1macro_sst2=0.8959184000256201, egitim_sure_sn_sst2=128.45, ornek_basina_ms_sst2=31.497, n_val_sst2=500
+2026-10-19T03:37:05 BAŞLADI 20261019-033705_baseline_llm0-test_s0 pid=2392 varyant=baseline_llm0-test seed=0
+2026-10-19T03:39:38 BİTTİ 20261019-033705_baseline_llm0-test_s0 rc=0 sure=153.2s valrep_uyum_sst2=1.0, valrep_maxdlogp_sst2=3.0517578125e-05, valrep_n_sst2=8, val_acc_sst2=0.75, valrep_acc_fark_sst2=0.0, kal_val_acc_sst2=0.875
+2026-10-19T03:39:38 BAŞLADI 20261019-033938_H01_llm_kalib_u400-test_s0 pid=12352 varyant=H01_llm_kalib_u400-test seed=0
+2026-10-19T03:39:39 BİTTİ 20261019-033938_H01_llm_kalib_u400-test_s0 rc=0 sure=0.4s valrep_uyum_sst2=1.0, val_acc_sst2=0.86, kalib_onsel_n_sst2=400, kalib_onsel_sst2_0=-1.5147116042021684, kalib_onsel_sst2_1=-7.515162345153439, testmetin_n_sst2=8
+2026-10-19T03:39:39 BAŞLADI 20261019-033939_H05_prompt_v2-test_s0 pid=4820 varyant=H05_prompt_v2-test seed=0
+2026-10-19T03:42:19 BİTTİ 20261019-033939_H05_prompt_v2-test_s0 rc=0 sure=160.4s valrep_uyum_sst2=1.0, valrep_maxdlogp_sst2=1.52587890625e-05, valrep_n_sst2=4, val_acc_sst2=1.0, valrep_acc_fark_sst2=0.0, kal_val_acc_sst2=1.0
+2026-10-19T03:42:19 AŞAMA-GEÇTİ k5-test asama=1 rc=0 rapor=<KOK>\deney_workspace\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\sonuclar\beklenti-k5-test-asama1.md
+2026-10-19T03:42:19 AŞAMA-BAŞLADI k5-test asama=2 kosum=11
+2026-10-19T03:42:19 BAŞLADI 20261019-034219_baseline_setfit-test_s0 pid=328 varyant=baseline_setfit-test seed=0
+2026-10-19T03:52:13 BİTTİ 20261019-034219_baseline_setfit-test_s0 rc=0 sure=593.1s val_acc_cr=0.893687707641196, setfit_val_acc_cr=0.893687707641196, val_f1macro_cr=0.8866503483336472, egitim_sure_sn_cr=219.87, ornek_basina_ms_cr=35.779, n_val_cr=301
+2026-10-19T03:52:13 BAŞLADI 20261019-035213_baseline_setfit-test_s1 pid=21432 varyant=baseline_setfit-test seed=1
+2026-10-19T04:00:37 BİTTİ 20261019-035213_baseline_setfit-test_s1 rc=0 sure=504.6s val_acc_cr=0.8770764119601329, setfit_val_acc_cr=0.8770764119601329, val_f1macro_cr=0.8573222132544167, egitim_sure_sn_cr=176.65, ornek_basina_ms_cr=35.335, n_val_cr=301
+2026-10-19T04:00:38 BAŞLADI 20261019-040037_H03_sifir_etiket_pl8-test_s0 pid=4448 varyant=H03_sifir_etiket_pl8-test seed=0
+2026-10-19T04:08:29 BİTTİ 20261019-040037_H03_sifir_etiket_pl8-test_s0 rc=0 sure=471.3s val_acc_cr=0.8870431893687708, h03_val_acc_cr=0.8870431893687708, val_f1macro_cr=0.8777475152905199, egitim_sure_sn_cr=141.86, ornek_basina_ms_cr=37.931, n_val_cr=301
+2026-10-19T04:08:29 BAŞLADI 20261019-040829_H03_sifir_etiket_pl8-test_s1 pid=13588 varyant=H03_sifir_etiket_pl8-test seed=1
+2026-10-19T04:16:47 BİTTİ 20261019-040829_H03_sifir_etiket_pl8-test_s1 rc=0 sure=498.2s val_acc_cr=0.8903654485049833, h03_val_acc_cr=0.8903654485049833, val_f1macro_cr=0.8811059907834101, egitim_sure_sn_cr=143.09, ornek_basina_ms_cr=38.704, n_val_cr=301
+2026-10-19T04:16:47 BAŞLADI 20261019-041647_baseline_llm0-test_s0 pid=14840 varyant=baseline_llm0-test seed=0
+2026-10-19T04:25:46 BİTTİ 20261019-041647_baseline_llm0-test_s0 rc=0 sure=539.0s valrep_uyum_sst2=1.0, valrep_maxdlogp_sst2=6.103515625e-05, valrep_n_sst2=50, val_acc_sst2=0.78, valrep_acc_fark_sst2=0.0, kal_val_acc_sst2=0.88
+2026-10-19T04:25:47 BAŞLADI 20261019-042547_H01_llm_kalib_u400-test_s0 pid=17880 varyant=H01_llm_kalib_u400-test seed=0
+2026-10-19T04:25:47 BİTTİ 20261019-042547_H01_llm_kalib_u400-test_s0 rc=0 sure=0.4s valrep_uyum_sst2=1.0, val_acc_sst2=0.86, kalib_onsel_n_sst2=400, kalib_onsel_sst2_0=-1.5147116042021684, kalib_onsel_sst2_1=-7.515162345153439, testmetin_n_sst2=25
+2026-10-19T04:25:47 BAŞLADI 20261019-042547_H01_llm_kalib_u400-test_s1 pid=20976 varyant=H01_llm_kalib_u400-test seed=1
+2026-10-19T04:25:48 BİTTİ 20261019-042547_H01_llm_kalib_u400-test_s1 rc=0 sure=0.4s valrep_uyum_sst2=1.0, val_acc_sst2=0.862, kalib_onsel_n_sst2=400, kalib_onsel_sst2_0=-1.5682458804084558, kalib_onsel_sst2_1=-7.7201938822260265, testmetin_n_sst2=25
+2026-10-19T04:25:48 BAŞLADI 20261019-042548_H05_prompt_v3-test_s0 pid=17172 varyant=H05_prompt_v3-test seed=0
+2026-10-19T04:29:04 BİTTİ 20261019-042548_H05_prompt_v3-test_s0 rc=0 sure=196.2s valrep_uyum_sst2=1.0, valrep_maxdlogp_sst2=1.6689300537109375e-05, valrep_n_sst2=12, val_acc_sst2=0.9166666666666666, valrep_acc_fark_sst2=0.0, kal_val_acc_sst2=1.0
+2026-10-19T04:29:04 BAŞLADI 20261019-042904_H05_prompt_v5-test_s0 pid=9092 varyant=H05_prompt_v5-test seed=0
+2026-10-19T04:32:24 BİTTİ 20261019-042904_H05_prompt_v5-test_s0 rc=0 sure=200.3s valrep_uyum_sst2=1.0, valrep_maxdlogp_sst2=1.71661376953125e-05, valrep_n_sst2=12, val_acc_sst2=1.0, valrep_acc_fark_sst2=0.0, kal_val_acc_sst2=1.0
+2026-10-19T04:32:25 BAŞLADI 20261019-043224_H05_prompt_v4-test_s0 pid=17880 varyant=H05_prompt_v4-test seed=0
+2026-10-19T04:36:44 BİTTİ 20261019-043224_H05_prompt_v4-test_s0 rc=0 sure=259.8s valrep_uyum_sst2=1.0, valrep_maxdlogp_sst2=4.0531158447265625e-05, valrep_n_sst2=12, val_acc_sst2=0.75, valrep_acc_fark_sst2=0.0, kal_val_acc_sst2=0.8333333333333334
+2026-10-19T04:36:44 BAŞLADI 20261019-043644_H05_prompt_v2-test_s0 pid=1608 varyant=H05_prompt_v2-test seed=0
+2026-10-19T04:47:50 BİTTİ 20261019-043644_H05_prompt_v2-test_s0 rc=0 sure=665.1s valrep_uyum_sst2=1.0, valrep_maxdlogp_sst2=2.7894973754882812e-05, valrep_n_sst2=12, val_acc_sst2=0.9166666666666666, valrep_acc_fark_sst2=0.0, kal_val_acc_sst2=0.9166666666666666
+2026-10-19T04:47:50 KUYRUK-DURDU k5-test asama=2 beklenti-kapisi rc=2 rapor=<KOK>\deney_workspace\1-9-8-labels-or-zero-setfit-versus-zero-shot-llm-pro\sonuclar\beklenti-k5-test-asama2.md
+2026-10-19T04:47:50 KUYRUK-BİTTİ k5-test DURDURULDU asama=2 basarili=16/36 sure=4637.4s
+2026-10-19T04:49:23 KUYRUK-BAŞLADI k5-test-v2 toplam=20 paralel=1 pid=3104 kademeli=3
+2026-10-19T04:49:23 AŞAMA-BAŞLADI k5-test-v2 asama=3 kosum=20
+2026-10-19T04:49:23 BAŞLADI 20261019-044923_baseline_setfit-test_s0 pid=17040 varyant=baseline_setfit-test seed=0
+2026-10-19T05:26:45 BİTTİ 20261019-044923_baseline_setfit-test_s0 rc=0 sure=2241.6s val_acc_sst2=0.806, setfit_val_acc_sst2=0.806, val_f1macro_sst2=0.8032606006027934, egitim_sure_sn_sst2=209.14, ornek_basina_ms_sst2=34.509, n_val_sst2=500
+2026-10-19T05:26:45 BAŞLADI 20261019-052645_baseline_setfit-test_s1 pid=5028 varyant=baseline_setfit-test seed=1
+2026-10-19T06:01:28 BİTTİ 20261019-052645_baseline_setfit-test_s1 rc=0 sure=2083.2s val_acc_sst2=0.894, setfit_val_acc_sst2=0.894, val_f1macro_sst2=0.893989398939894, egitim_sure_sn_sst2=198.82, ornek_basina_ms_sst2=34.589, n_val_sst2=500
+2026-10-19T06:01:29 BAŞLADI 20261019-060128_baseline_setfit-test_s2 pid=22572 varyant=baseline_setfit-test seed=2
+2026-10-19T06:37:55 BİTTİ 20261019-060128_baseline_setfit-test_s2 rc=0 sure=2186.5s val_acc_sst2=0.888, setfit_val_acc_sst2=0.888, val_f1macro_sst2=0.8872041122157945, egitim_sure_sn_sst2=179.2, ornek_basina_ms_sst2=33.176, n_val_sst2=500
+2026-10-19T06:37:55 BAŞLADI 20261019-063755_baseline_setfit-test_s3 pid=21612 varyant=baseline_setfit-test seed=3
+2026-10-19T07:09:31 BİTTİ 20261019-063755_baseline_setfit-test_s3 rc=0 sure=1895.6s val_acc_sst2=0.874, setfit_val_acc_sst2=0.874, val_f1macro_sst2=0.8739147663820743, egitim_sure_sn_sst2=160.55, ornek_basina_ms_sst2=34.189, n_val_sst2=500
+2026-10-19T07:09:31 BAŞLADI 20261019-070931_baseline_setfit-test_s4 pid=22256 varyant=baseline_setfit-test seed=4
+2026-10-19T07:43:21 BİTTİ 20261019-070931_baseline_setfit-test_s4 rc=0 sure=2030.4s val_acc_sst2=0.908, setfit_val_acc_sst2=0.908, val_f1macro_sst2=0.9079278154072793, egitim_sure_sn_sst2=214.2, ornek_basina_ms_sst2=34.289, n_val_sst2=500
+2026-10-19T07:43:22 BAŞLADI 20261019-074322_H03_sifir_etiket_pl8-test_s0 pid=23460 varyant=H03_sifir_etiket_pl8-test seed=0
+2026-10-19T07:52:21 YETİM-DAMGA 20261019-074322_H03_sifir_etiket_pl8-test_s0 rc=96
+2026-10-19T10:02:35 KUYRUK-BAŞLADI k5-test-v3 toplam=15 paralel=1 pid=16024 kademeli=3
+2026-10-19T10:02:35 AŞAMA-BAŞLADI k5-test-v3 asama=3 kosum=15
+2026-10-19T10:02:35 BAŞLADI 20261019-100235_H03_sifir_etiket_pl8-test_s0 pid=7424 varyant=H03_sifir_etiket_pl8-test seed=0
+2026-10-19T10:34:50 BİTTİ 20261019-100235_H03_sifir_etiket_pl8-test_s0 rc=0 sure=1934.3s val_acc_sst2=0.896, h03_val_acc_sst2=0.896, val_f1macro_sst2=0.8959184000256201, egitim_sure_sn_sst2=130.09, ornek_basina_ms_sst2=33.124, n_val_sst2=500
+2026-10-19T10:34:50 BAŞLADI 20261019-103450_H03_sifir_etiket_pl8-test_s1 pid=5476 varyant=H03_sifir_etiket_pl8-test seed=1
+2026-10-19T11:06:03 BİTTİ 20261019-103450_H03_sifir_etiket_pl8-test_s1 rc=0 sure=1872.7s val_acc_sst2=0.85, h03_val_acc_sst2=0.85, val_f1macro_sst2=0.8474214220323467, egitim_sure_sn_sst2=109.48, ornek_basina_ms_sst2=34.088, n_val_sst2=500
+2026-10-19T11:06:03 BAŞLADI 20261019-110603_H03_sifir_etiket_pl8-test_s2 pid=16028 varyant=H03_sifir_etiket_pl8-test seed=2
+2026-10-19T11:36:18 BİTTİ 20261019-110603_H03_sifir_etiket_pl8-test_s2 rc=0 sure=1815.3s val_acc_sst2=0.88, h03_val_acc_sst2=0.88, val_f1macro_sst2=0.8799308401639344, egitim_sure_sn_sst2=115.83, ornek_basina_ms_sst2=32.801, n_val_sst2=500
+2026-10-19T11:36:18 BAŞLADI 20261019-113618_H03_sifir_etiket_pl8-test_s3 pid=3276 varyant=H03_sifir_etiket_pl8-test seed=3
+2026-10-19T12:05:09 BİTTİ 20261019-113618_H03_sifir_etiket_pl8-test_s3 rc=0 sure=1730.5s val_acc_sst2=0.872, h03_val_acc_sst2=0.872, val_f1macro_sst2=0.8713329902213073, egitim_sure_sn_sst2=109.81, ornek_basina_ms_sst2=32.618, n_val_sst2=500
+2026-10-19T12:05:09 BAŞLADI 20261019-120509_H03_sifir_etiket_pl8-test_s4 pid=11272 varyant=H03_sifir_etiket_pl8-test seed=4
+2026-10-19T12:34:53 BİTTİ 20261019-120509_H03_sifir_etiket_pl8-test_s4 rc=0 sure=1784.5s val_acc_sst2=0.87, h03_val_acc_sst2=0.87, val_f1macro_sst2=0.86998699869987, egitim_sure_sn_sst2=119.48, ornek_basina_ms_sst2=30.563, n_val_sst2=500
+2026-10-19T12:34:54 BAŞLADI 20261019-123454_baseline_llm0-test_s0 pid=21992 varyant=baseline_llm0-test seed=0
+2026-10-19T17:55:51 BİTTİ 20261019-123454_baseline_llm0-test_s0 rc=0 sure=19257.2s valrep_uyum_sst2=1.0, valrep_maxdlogp_sst2=0.00010919570922851562, valrep_n_sst2=100, val_acc_sst2=0.77, valrep_acc_fark_sst2=0.0, kal_val_acc_sst2=0.87
+2026-10-19T17:55:51 BAŞLADI 20261019-175551_H01_llm_kalib_u400-test_s0 pid=6228 varyant=H01_llm_kalib_u400-test seed=0
+2026-10-19T17:55:52 BİTTİ 20261019-175551_H01_llm_kalib_u400-test_s0 rc=0 sure=1.0s valrep_uyum_sst2=1.0, val_acc_sst2=0.86, kalib_onsel_n_sst2=400, kalib_onsel_sst2_0=-1.5147116042021684, kalib_onsel_sst2_1=-7.515162345153439, testmetin_n_sst2=1821
+2026-10-19T17:55:52 BAŞLADI 20261019-175552_H01_llm_kalib_u400-test_s1 pid=2564 varyant=H01_llm_kalib_u400-test seed=1
+2026-10-19T17:55:53 BİTTİ 20261019-175552_H01_llm_kalib_u400-test_s1 rc=0 sure=0.6s valrep_uyum_sst2=1.0, val_acc_sst2=0.862, kalib_onsel_n_sst2=400, kalib_onsel_sst2_0=-1.5682458804084558, kalib_onsel_sst2_1=-7.7201938822260265, testmetin_n_sst2=1821
+2026-10-19T17:55:53 BAŞLADI 20261019-175553_H01_llm_kalib_u400-test_s2 pid=19604 varyant=H01_llm_kalib_u400-test seed=2
+2026-10-19T17:55:54 BİTTİ 20261019-175553_H01_llm_kalib_u400-test_s2 rc=0 sure=0.6s valrep_uyum_sst2=1.0, val_acc_sst2=0.86, kalib_onsel_n_sst2=400, kalib_onsel_sst2_0=-1.5820892055694502, kalib_onsel_sst2_1=-7.519788119317427, testmetin_n_sst2=1821
+2026-10-19T17:55:54 BAŞLADI 20261019-175554_H01_llm_kalib_u400-test_s3 pid=15552 varyant=H01_llm_kalib_u400-test seed=3
+2026-10-19T17:55:54 BİTTİ 20261019-175554_H01_llm_kalib_u400-test_s3 rc=0 sure=0.6s valrep_uyum_sst2=1.0, val_acc_sst2=0.86, kalib_onsel_n_sst2=400, kalib_onsel_sst2_0=-1.5713756717102114, kalib_onsel_sst2_1=-7.505670289254331, testmetin_n_sst2=1821
+2026-10-19T17:55:55 BAŞLADI 20261019-175555_H01_llm_kalib_u400-test_s4 pid=19416 varyant=H01_llm_kalib_u400-test seed=4
+2026-10-19T17:55:55 BİTTİ 20261019-175555_H01_llm_kalib_u400-test_s4 rc=0 sure=0.6s valrep_uyum_sst2=1.0, val_acc_sst2=0.858, kalib_onsel_n_sst2=400, kalib_onsel_sst2_0=-1.7233155533796594, kalib_onsel_sst2_1=-7.536506123686645, testmetin_n_sst2=1821
+2026-10-19T17:55:55 BAŞLADI 20261019-175555_H05_prompt_v3-test_s0 pid=4480 varyant=H05_prompt_v3-test seed=0
+2026-10-20T09:49:35 KUYRUK-BAŞLADI k5-test-v4 toplam=4 paralel=1 pid=17720 kademeli=3
+2026-10-20T09:49:35 AŞAMA-BAŞLADI k5-test-v4 asama=3 kosum=4
+2026-10-20T09:49:35 BAŞLADI 20261020-094935_H05_prompt_v3-test_s0 pid=16388 varyant=H05_prompt_v3-test seed=0
+2026-10-20T11:02:39 BİTTİ 20261020-094935_H05_prompt_v3-test_s0 rc=0 sure=4383.6s valrep_uyum_sst2=1.0, valrep_maxdlogp_sst2=6.103515625e-05, valrep_n_sst2=50, val_acc_sst2=0.9, valrep_acc_fark_sst2=0.0, kal_val_acc_sst2=0.92
+2026-10-20T11:02:39 BAŞLADI 20261020-110239_H05_prompt_v5-test_s0 pid=11424 varyant=H05_prompt_v5-test seed=0
+2026-10-20T12:29:02 BİTTİ 20261020-110239_H05_prompt_v5-test_s0 rc=0 sure=5183.0s valrep_uyum_sst2=1.0, valrep_maxdlogp_sst2=4.5299530029296875e-05, valrep_n_sst2=50, val_acc_sst2=0.92, valrep_acc_fark_sst2=0.0, kal_val_acc_sst2=0.94
+2026-10-20T12:29:02 BAŞLADI 20261020-122902_H05_prompt_v4-test_s0 pid=12700 varyant=H05_prompt_v4-test seed=0
+2026-10-20T14:17:17 BİTTİ 20261020-122902_H05_prompt_v4-test_s0 rc=0 sure=6495.0s valrep_uyum_sst2=1.0, valrep_maxdlogp_sst2=7.43865966796875e-05, valrep_n_sst2=50, val_acc_sst2=0.78, valrep_acc_fark_sst2=0.0, kal_val_acc_sst2=0.86
+2026-10-20T14:17:17 BAŞLADI 20261020-141717_H05_prompt_v2-test_s0 pid=11956 varyant=H05_prompt_v2-test seed=0
+2026-10-20T16:42:44 BİTTİ 20261020-141717_H05_prompt_v2-test_s0 rc=4294967295 sure=8726.4s METRİK YOK
+2026-10-23T00:56:12 KUYRUK-BAŞLADI k5-test-v5 toplam=1 paralel=1 pid=12964 kademeli=3
+2026-10-23T00:56:12 AŞAMA-BAŞLADI k5-test-v5 asama=3 kosum=1
+2026-10-23T00:56:12 BAŞLADI 20261023-005612_H05_prompt_v2-test_s0 pid=6576 varyant=H05_prompt_v2-test seed=0
+2026-10-23T03:22:56 BİTTİ 20261023-005612_H05_prompt_v2-test_s0 rc=0 sure=8803.7s valrep_uyum_sst2=1.0, valrep_maxdlogp_sst2=7.43865966796875e-05, valrep_n_sst2=50, val_acc_sst2=0.9, valrep_acc_fark_sst2=0.0, kal_val_acc_sst2=0.9
+2026-10-23T03:22:58 KUYRUK-BİTTİ k5-test-v5 basarili=1/1 sure=8803.9s
+2026-10-23T03:41:13 YETİM-DAMGA 20261019-175555_H05_prompt_v3-test_s0 rc=96

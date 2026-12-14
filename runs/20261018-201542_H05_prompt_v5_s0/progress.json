@@ -1,0 +1,7 @@
+{
+  "adim": 15,
+  "set": "sst2",
+  "asama": "set_bitti",
+  "val_acc": 1.0,
+  "val_sans_ustu": 0.5
+}

@@ -1,0 +1,7 @@
+data/**/*.jsonl
+runs/*/ckpt/
+__pycache__/
+*.pyc
+*.pt
+*.pth
+*.ckpt
