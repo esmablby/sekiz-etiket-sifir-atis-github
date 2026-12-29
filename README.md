@@ -2,7 +2,7 @@
 
 SetFit (sınıf başına 8 etiket) ile kalibre sıfır-atış dil modelinin (Qwen2.5-1.5B-Instruct) ön-kayıtlı karşılaştırması. Görevler: SST-2, CR, TREC-6, AG News.
 
-**Yazarlar:** Esmanur Balıbey, Ufuk Asil (Ostim Teknik Üniversitesi)
+**Yazarlar:** Esmanur Balıbey, Ufuk Asıl (Ostim Teknik Üniversitesi)
 
 ## İçerik
 
